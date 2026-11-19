@@ -1,0 +1,143 @@
+category,base,method,event,time_s,start_s,end_s,status,reason,mode,route,macro_budget_s
+modal_restoration,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-thr_v3,planner_decision,0.152913635,,,ACTION,deadline_service_witness,GROUND,"[{""x"": 2, ""y"": 7, ""z"": 0.0}, {""x"": 4.0, ""y"": 7.0, ""z"": 0.0}]",2.161386207
+modal_restoration,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-thr_v3,execution_result,2.33934149,0.191747841,2.33934149,,,,null,
+modal_restoration,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-thr_v3,planner_decision,2.33935265,,,ACTION,deadline_service_witness,AIR,"[{""x"": 4.0, ""y"": 7.0, ""z"": 3.0}]",2.166666667
+modal_restoration,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-thr_v3,execution_result,4.540228833,2.373562166,4.540228833,,,,null,
+modal_restoration,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-thr_v3,planner_decision,4.540239403,,,ACTION,deadline_service_witness,AIR,"[{""x"": 4, ""y"": 7, ""z"": 3.0}, {""x"": 24.0, ""y"": 7.0, ""z"": 3.0}]",5.25
+modal_restoration,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-thr_v3,execution_result,9.827357151,4.577357151,9.827357151,,,,null,
+modal_restoration,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-thr_v3,planner_decision,9.827370222,,,ACTION,deadline_service_witness,GROUND,"[{""x"": 24.0, ""y"": 7.0, ""z"": 0.0}]",2.166666667
+modal_restoration,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-thr_v3,execution_result,12.002378899,9.835712232,12.002378899,,,,null,
+modal_restoration,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-thr_v3,planner_decision,12.002389795,,,ACTION,deadline_service_witness,GROUND,"[{""x"": 24, ""y"": 7, ""z"": 0.0}, {""x"": 26.0, ""y"": 7.0, ""z"": 0.0}]",2.661386207
+modal_restoration,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-thr_v3,execution_result,14.664517333,12.009402796,14.664517333,,,,null,
+modal_restoration,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-forward,planner_decision,0.150007617,,,ACTION,forward_plan_without_deadline_certificate,GROUND,"[{""x"": 2, ""y"": 7, ""z"": 0.0}, {""x"": 4.0, ""y"": 7.0, ""z"": 0.0}]",2.161386207
+modal_restoration,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-forward,execution_result,2.356512605,0.235977846,2.356512605,,,,null,
+modal_restoration,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-forward,planner_decision,2.356526313,,,ACTION,forward_plan_without_deadline_certificate,GROUND,"[{""x"": 4, ""y"": 7, ""z"": 0.0}, {""x"": 24.0, ""y"": 7.0, ""z"": 0.0}]",15.575401822
+modal_restoration,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-bm_mcts,planner_decision,0.154097421,,,ACTION,best_complete_mcts_sample,GROUND,"[{""x"": 2, ""y"": 7, ""z"": 0.0}, {""x"": 4.0, ""y"": 7.0, ""z"": 0.0}]",2.161386207
+modal_restoration,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-bm_mcts,execution_result,2.561460734,0.459381545,2.561460734,,,,null,
+modal_restoration,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-bm_mcts,planner_decision,2.561472978,,,ACTION,best_complete_mcts_sample,AIR,"[{""x"": 4.0, ""y"": 7.0, ""z"": 3.0}]",2.166666667
+modal_restoration,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-bm_mcts,execution_result,4.903977364,2.737310697,4.903977364,,,,null,
+modal_restoration,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-bm_mcts,planner_decision,4.903989425,,,ACTION,best_complete_mcts_sample,AIR,"[{""x"": 4, ""y"": 7, ""z"": 3.0}, {""x"": 24.0, ""y"": 7.0, ""z"": 3.0}]",5.25
+modal_restoration,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-bm_mcts,execution_result,10.267078322,5.017078322,10.267078322,,,,null,
+modal_restoration,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-bm_mcts,planner_decision,10.267092216,,,ACTION,best_complete_mcts_sample,GROUND,"[{""x"": 24.0, ""y"": 7.0, ""z"": 0.0}]",2.166666667
+modal_restoration,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-bm_mcts,execution_result,12.45099511,10.284328443,12.45099511,,,,null,
+modal_restoration,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-bm_mcts,planner_decision,12.451005784,,,ACTION,best_complete_mcts_sample,GROUND,"[{""x"": 24, ""y"": 7, ""z"": 0.0}, {""x"": 26.0, ""y"": 7.0, ""z"": 0.0}]",2.661386207
+modal_restoration,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-bm_mcts,execution_result,15.102649661,12.461136104,15.102649661,,,,null,
+modal_restoration,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-thr_v3_air_disabled,planner_decision,0.155526549,,,NOT_VIABLE,no_feasible_sequence_in_route_graph,,null,
+deadline_dispatch,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-thr_v3,planner_decision,0.152913635,,,ACTION,deadline_service_witness,GROUND,"[{""x"": 2, ""y"": 7, ""z"": 0.0}, {""x"": 4.0, ""y"": 7.0, ""z"": 0.0}]",2.161386207
+deadline_dispatch,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-thr_v3,execution_result,2.33934149,0.191747841,2.33934149,,,,null,
+deadline_dispatch,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-thr_v3,planner_decision,2.33935265,,,ACTION,deadline_service_witness,AIR,"[{""x"": 4.0, ""y"": 7.0, ""z"": 3.0}]",2.166666667
+deadline_dispatch,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-thr_v3,execution_result,4.540228833,2.373562166,4.540228833,,,,null,
+deadline_dispatch,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-thr_v3,planner_decision,4.540239403,,,ACTION,deadline_service_witness,AIR,"[{""x"": 4, ""y"": 7, ""z"": 3.0}, {""x"": 24.0, ""y"": 7.0, ""z"": 3.0}]",5.25
+deadline_dispatch,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-thr_v3,execution_result,9.827357151,4.577357151,9.827357151,,,,null,
+deadline_dispatch,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-thr_v3,planner_decision,9.827370222,,,ACTION,deadline_service_witness,GROUND,"[{""x"": 24.0, ""y"": 7.0, ""z"": 0.0}]",2.166666667
+deadline_dispatch,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-thr_v3,execution_result,12.002378899,9.835712232,12.002378899,,,,null,
+deadline_dispatch,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-thr_v3,planner_decision,12.002389795,,,ACTION,deadline_service_witness,GROUND,"[{""x"": 24, ""y"": 7, ""z"": 0.0}, {""x"": 26.0, ""y"": 7.0, ""z"": 0.0}]",2.661386207
+deadline_dispatch,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-thr_v3,execution_result,14.664517333,12.009402796,14.664517333,,,,null,
+deadline_dispatch,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-forward,planner_decision,0.150007617,,,ACTION,forward_plan_without_deadline_certificate,GROUND,"[{""x"": 2, ""y"": 7, ""z"": 0.0}, {""x"": 4.0, ""y"": 7.0, ""z"": 0.0}]",2.161386207
+deadline_dispatch,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-forward,execution_result,2.356512605,0.235977846,2.356512605,,,,null,
+deadline_dispatch,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-forward,planner_decision,2.356526313,,,ACTION,forward_plan_without_deadline_certificate,GROUND,"[{""x"": 4, ""y"": 7, ""z"": 0.0}, {""x"": 24.0, ""y"": 7.0, ""z"": 0.0}]",15.575401822
+deadline_dispatch,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-bm_mcts,planner_decision,0.154097421,,,ACTION,best_complete_mcts_sample,GROUND,"[{""x"": 2, ""y"": 7, ""z"": 0.0}, {""x"": 4.0, ""y"": 7.0, ""z"": 0.0}]",2.161386207
+deadline_dispatch,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-bm_mcts,execution_result,2.561460734,0.459381545,2.561460734,,,,null,
+deadline_dispatch,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-bm_mcts,planner_decision,2.561472978,,,ACTION,best_complete_mcts_sample,AIR,"[{""x"": 4.0, ""y"": 7.0, ""z"": 3.0}]",2.166666667
+deadline_dispatch,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-bm_mcts,execution_result,4.903977364,2.737310697,4.903977364,,,,null,
+deadline_dispatch,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-bm_mcts,planner_decision,4.903989425,,,ACTION,best_complete_mcts_sample,AIR,"[{""x"": 4, ""y"": 7, ""z"": 3.0}, {""x"": 24.0, ""y"": 7.0, ""z"": 3.0}]",5.25
+deadline_dispatch,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-bm_mcts,execution_result,10.267078322,5.017078322,10.267078322,,,,null,
+deadline_dispatch,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-bm_mcts,planner_decision,10.267092216,,,ACTION,best_complete_mcts_sample,GROUND,"[{""x"": 24.0, ""y"": 7.0, ""z"": 0.0}]",2.166666667
+deadline_dispatch,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-bm_mcts,execution_result,12.45099511,10.284328443,12.45099511,,,,null,
+deadline_dispatch,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-bm_mcts,planner_decision,12.451005784,,,ACTION,best_complete_mcts_sample,GROUND,"[{""x"": 24, ""y"": 7, ""z"": 0.0}, {""x"": 26.0, ""y"": 7.0, ""z"": 0.0}]",2.661386207
+deadline_dispatch,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-bm_mcts,execution_result,15.102649661,12.461136104,15.102649661,,,,null,
+deadline_dispatch,paper1-thr-v3-adoption-v1/nominal/control/0006,charged-thr_v3_air_disabled,planner_decision,0.155526549,,,NOT_VIABLE,no_feasible_sequence_in_route_graph,,null,
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-thr_v3,planner_decision,0.166424901,,,ACTION,deadline_service_witness,GROUND,"[{""x"": 2, ""y"": 7, ""z"": 0.0}, {""x"": 4.0, ""y"": 7.0, ""z"": 0.0}]",2.1300388
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-thr_v3,execution_result,2.327890239,0.225225896,2.327890239,,,,null,
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-thr_v3,planner_decision,2.327901527,,,ACTION,deadline_service_witness,GROUND,"[{""x"": 4, ""y"": 7, ""z"": 0.0}, {""x"": 6.0, ""y"": 7.0, ""z"": 0.0}]",2.1300388
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-thr_v3,execution_result,4.490297716,2.382174394,4.490297716,,,,null,
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-thr_v3,planner_decision,4.490309872,,,ACTION,deadline_service_witness,AIR,"[{""x"": 6.0, ""y"": 7.0, ""z"": 3.0}]",2.166666667
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-thr_v3,execution_result,6.678048225,4.511381558,6.678048225,,,,null,
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-thr_v3,planner_decision,6.678059712,,,ACTION,deadline_service_witness,AIR,"[{""x"": 6.0, ""y"": 7, ""z"": 3.0}, {""x"": 22.0, ""y"": 7.0, ""z"": 3.0}]",4.45
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-thr_v3,execution_result,11.153281048,6.703281048,11.153281048,,,,null,
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-thr_v3,planner_decision,11.153292602,,,ACTION,deadline_service_witness,GROUND,"[{""x"": 22.0, ""y"": 7.0, ""z"": 0.0}]",2.166666667
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-thr_v3,execution_result,13.331370147,11.16470348,13.331370147,,,,null,
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-thr_v3,planner_decision,13.331382166,,,ACTION,deadline_service_witness,GROUND,"[{""x"": 22.0, ""y"": 7, ""z"": 0.0}, {""x"": 24.0, ""y"": 7.0, ""z"": 0.0}]",2.1300388
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-thr_v3,execution_result,15.438658434,13.341221041,15.438658434,,,,null,
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-thr_v3,planner_decision,15.438670589,,,ACTION,deadline_service_witness,GROUND,"[{""x"": 24, ""y"": 7, ""z"": 0.0}, {""x"": 26.0, ""y"": 7.0, ""z"": 0.0}]",2.6300388
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-thr_v3,execution_result,18.058219614,15.446506341,18.058219614,,,,null,
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-forward,planner_decision,0.178836288,,,ACTION,forward_plan_without_deadline_certificate,GROUND,"[{""x"": 2, ""y"": 7, ""z"": 0.0}, {""x"": 4.0, ""y"": 7.0, ""z"": 0.0}]",2.1300388
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-forward,execution_result,2.714974059,0.598501197,2.714974059,,,,null,
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-forward,planner_decision,2.714985371,,,ACTION,forward_plan_without_deadline_certificate,GROUND,"[{""x"": 4, ""y"": 7, ""z"": 0.0}, {""x"": 6.0, ""y"": 7.0, ""z"": 0.0}]",2.1300388
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-forward,execution_result,5.069528681,2.982669767,5.069528681,,,,null,
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-forward,planner_decision,5.06954047,,,ACTION,forward_plan_without_deadline_certificate,AIR,"[{""x"": 6.0, ""y"": 7.0, ""z"": 3.0}]",2.166666667
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-forward,execution_result,7.28920204,5.122535373,7.28920204,,,,null,
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-forward,planner_decision,7.289213613,,,ACTION,forward_plan_without_deadline_certificate,AIR,"[{""x"": 6.0, ""y"": 7, ""z"": 3.0}, {""x"": 22.0, ""y"": 7.0, ""z"": 3.0}]",4.45
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-forward,execution_result,11.791416217,7.341416217,11.791416217,,,,null,
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-forward,planner_decision,11.791428269,,,ACTION,forward_plan_without_deadline_certificate,GROUND,"[{""x"": 22.0, ""y"": 7.0, ""z"": 0.0}]",2.166666667
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-forward,execution_result,13.978829729,11.812163062,13.978829729,,,,null,
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-forward,planner_decision,13.978841105,,,ACTION,forward_plan_without_deadline_certificate,GROUND,"[{""x"": 22.0, ""y"": 7, ""z"": 0.0}, {""x"": 24.0, ""y"": 7.0, ""z"": 0.0}]",2.1300388
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-forward,execution_result,16.096936487,13.98896394,16.096936487,,,,null,
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-forward,planner_decision,16.096947738,,,ACTION,forward_plan_without_deadline_certificate,GROUND,"[{""x"": 24, ""y"": 7, ""z"": 0.0}, {""x"": 26.0, ""y"": 7.0, ""z"": 0.0}]",2.6300388
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-forward,execution_result,18.688470543,16.103223983,18.688470543,,,,null,
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-bm_mcts,planner_decision,0.171322146,,,ACTION,best_complete_mcts_sample,GROUND,"[{""x"": 2, ""y"": 7, ""z"": 0.0}, {""x"": 4.0, ""y"": 7.0, ""z"": 0.0}]",2.1300388
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-bm_mcts,execution_result,3.482521342,1.352827386,3.482521342,,,,null,
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-bm_mcts,planner_decision,3.482533625,,,ACTION,best_complete_mcts_sample,GROUND,"[{""x"": 4, ""y"": 7, ""z"": 0.0}, {""x"": 6.0, ""y"": 7.0, ""z"": 0.0}]",2.1300388
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-bm_mcts,execution_result,6.273409941,4.155928149,6.273409941,,,,null,
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-bm_mcts,planner_decision,6.273422401,,,ACTION,best_complete_mcts_sample,AIR,"[{""x"": 6.0, ""y"": 7.0, ""z"": 3.0}]",2.166666667
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-bm_mcts,execution_result,6.416209707,6.416209707,6.416209707,,,,null,
+THR_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0002,charged-thr_v3_air_disabled,planner_decision,0.166804836,,,NOT_VIABLE,no_feasible_sequence_in_route_graph,,null,
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-thr_v3,planner_decision,0.14949257,,,ACTION,deadline_service_witness,GROUND,"[{""x"": 2, ""y"": 7, ""z"": 0.0}, {""x"": 4.0, ""y"": 7.0, ""z"": 0.0}]",2.128712683
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-thr_v3,execution_result,2.313568297,0.215826382,2.313568297,,,,null,
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-thr_v3,planner_decision,2.313580102,,,ACTION,deadline_service_witness,AIR,"[{""x"": 4.0, ""y"": 7.0, ""z"": 3.0}]",2.166666667
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-thr_v3,execution_result,4.541892734,2.375226067,4.541892734,,,,null,
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-thr_v3,planner_decision,4.541905722,,,ACTION,deadline_service_witness,AIR,"[{""x"": 4, ""y"": 7, ""z"": 3.0}, {""x"": 20.0, ""y"": 7.0, ""z"": 3.0}]",4.45
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-thr_v3,execution_result,9.049102103,4.599102103,9.049102103,,,,null,
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-thr_v3,planner_decision,9.04911424,,,ACTION,deadline_service_witness,GROUND,"[{""x"": 20.0, ""y"": 7.0, ""z"": 0.0}]",2.166666667
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-thr_v3,execution_result,9.06000756,9.06000756,9.06000756,,,,null,
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-forward,planner_decision,0.144972825,,,ACTION,forward_plan_without_deadline_certificate,GROUND,"[{""x"": 2, ""y"": 7, ""z"": 0.0}, {""x"": 4.0, ""y"": 7.0, ""z"": 0.0}]",2.128712683
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-forward,execution_result,2.719202708,0.626306079,2.719202708,,,,null,
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-forward,planner_decision,2.719214374,,,ACTION,forward_plan_without_deadline_certificate,AIR,"[{""x"": 4.0, ""y"": 7.0, ""z"": 3.0}]",2.166666667
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-forward,execution_result,5.221957212,3.055290545,5.221957212,,,,null,
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-forward,planner_decision,5.221969088,,,ACTION,forward_plan_without_deadline_certificate,AIR,"[{""x"": 4, ""y"": 7, ""z"": 3.0}, {""x"": 20.0, ""y"": 7.0, ""z"": 3.0}]",4.45
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-forward,execution_result,9.886103974,5.436103974,9.886103974,,,,null,
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-forward,planner_decision,9.88611618,,,ACTION,forward_plan_without_deadline_certificate,GROUND,"[{""x"": 20.0, ""y"": 7.0, ""z"": 0.0}]",2.166666667
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-forward,execution_result,12.065271199,9.898604532,12.065271199,,,,null,
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-forward,planner_decision,12.065281733,,,ACTION,forward_plan_without_deadline_certificate,GROUND,"[{""x"": 20, ""y"": 7, ""z"": 0.0}, {""x"": 22.0, ""y"": 7.0, ""z"": 0.0}]",2.628712683
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-forward,execution_result,14.671681958,12.071767771,14.671681958,,,,null,
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-bm_mcts,planner_decision,0.147264886,,,ACTION,best_complete_mcts_sample,GROUND,"[{""x"": 2, ""y"": 7, ""z"": 0.0}, {""x"": 4.0, ""y"": 7.0, ""z"": 0.0}]",2.128712683
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-bm_mcts,execution_result,4.27095955,2.157955678,4.27095955,,,,null,
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-bm_mcts,planner_decision,4.270971781,,,ACTION,best_complete_mcts_sample,AIR,"[{""x"": 4.0, ""y"": 7.0, ""z"": 3.0}]",2.166666667
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-bm_mcts,execution_result,7.592327113,5.425660446,7.592327113,,,,null,
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-bm_mcts,planner_decision,7.592339017,,,ACTION,best_complete_mcts_sample,AIR,"[{""x"": 4, ""y"": 7, ""z"": 3.0}, {""x"": 20.0, ""y"": 7.0, ""z"": 3.0}]",4.45
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-bm_mcts,execution_result,12.977616264,8.527616264,12.977616264,,,,null,
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-bm_mcts,planner_decision,12.977627964,,,ACTION,best_complete_mcts_sample,GROUND,"[{""x"": 20.0, ""y"": 7.0, ""z"": 0.0}]",2.166666667
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-bm_mcts,execution_result,15.183246439,13.016579772,15.183246439,,,,null,
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-bm_mcts,planner_decision,15.183257926,,,ACTION,best_complete_mcts_sample,GROUND,"[{""x"": 20, ""y"": 7, ""z"": 0.0}, {""x"": 22.0, ""y"": 7.0, ""z"": 0.0}]",2.628712683
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-bm_mcts,execution_result,17.804372675,15.215677718,17.804372675,,,,null,
+MCTS_only_delivery,paper1-thr-v3-adoption-v1/nominal/cross_modal/0015,charged-thr_v3_air_disabled,planner_decision,0.155353896,,,NOT_VIABLE,no_feasible_sequence_in_route_graph,,null,
+common_transition_failure,paper1-thr-v3-adoption-v1/stress/transition_constrained/0000,charged-thr_v3,planner_decision,0.229336834,,,NOT_VIABLE,no_feasible_sequence_in_route_graph,,null,
+common_transition_failure,paper1-thr-v3-adoption-v1/stress/transition_constrained/0000,charged-forward,planner_decision,0.230148862,,,NOT_VIABLE,no_feasible_sequence_in_route_graph,,null,
+common_transition_failure,paper1-thr-v3-adoption-v1/stress/transition_constrained/0000,charged-bm_mcts,planner_decision,0.227474567,,,UNKNOWN,no_complete_sequence_sampled,,null,
+common_transition_failure,paper1-thr-v3-adoption-v1/stress/transition_constrained/0000,charged-thr_v3_air_disabled,planner_decision,0.22892964,,,NOT_VIABLE,no_feasible_sequence_in_route_graph,,null,
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-thr_v3,planner_decision,0.370599774,,,ACTION,deadline_service_witness,GROUND,"[{""x"": 2, ""y"": 7, ""z"": 0.0}, {""x"": 4.0, ""y"": 7.0, ""z"": 0.0}]",2.18930077
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-thr_v3,execution_result,2.546377306,0.422632932,2.546377306,,,,null,
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-thr_v3,planner_decision,2.546388633,,,ACTION,deadline_service_witness,AIR,"[{""x"": 4.0, ""y"": 7.0, ""z"": 3.0}]",2.166666667
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-thr_v3,execution_result,4.758393446,2.591726779,4.758393446,,,,null,
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-thr_v3,planner_decision,4.758405168,,,ACTION,deadline_service_witness,AIR,"[{""x"": 4, ""y"": 7, ""z"": 3.0}, {""x"": 64.0, ""y"": 7.0, ""z"": 3.0}]",13.25
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-thr_v3,execution_result,18.071982064,4.821982064,18.071982064,,,,null,
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-thr_v3,planner_decision,18.0719946,,,ACTION,deadline_service_witness,GROUND,"[{""x"": 64.0, ""y"": 7.0, ""z"": 0.0}]",2.166666667
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-thr_v3,execution_result,20.259887964,18.093221297,20.259887964,,,,null,
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-thr_v3,planner_decision,20.259897713,,,ACTION,deadline_service_witness,GROUND,"[{""x"": 64, ""y"": 7, ""z"": 0.0}, {""x"": 66.0, ""y"": 7.0, ""z"": 0.0}]",2.68930077
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-thr_v3,execution_result,22.968904364,20.279603594,22.968904364,,,,null,
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-forward,planner_decision,0.35921429,,,ACTION,forward_plan_without_deadline_certificate,GROUND,"[{""x"": 2, ""y"": 7, ""z"": 0.0}, {""x"": 4.0, ""y"": 7.0, ""z"": 0.0}]",2.18930077
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-forward,execution_result,6.692399024,4.584085284,6.692399024,,,,null,
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-forward,planner_decision,6.692411242,,,ACTION,forward_plan_without_deadline_certificate,AIR,"[{""x"": 4.0, ""y"": 7.0, ""z"": 3.0}]",2.166666667
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-forward,execution_result,11.559406969,9.392740302,11.559406969,,,,null,
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-forward,planner_decision,11.559419011,,,ACTION,forward_plan_without_deadline_certificate,AIR,"[{""x"": 4, ""y"": 7, ""z"": 3.0}, {""x"": 64.0, ""y"": 7.0, ""z"": 3.0}]",13.25
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-bm_mcts,planner_decision,0.361875533,,,ACTION,best_complete_mcts_sample,GROUND,"[{""x"": 2, ""y"": 7, ""z"": 0.0}, {""x"": 4.0, ""y"": 7.0, ""z"": 0.0}]",2.18930077
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-bm_mcts,execution_result,3.06404204,0.973174208,3.06404204,,,,null,
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-bm_mcts,planner_decision,3.06405378,,,ACTION,best_complete_mcts_sample,AIR,"[{""x"": 4.0, ""y"": 7.0, ""z"": 3.0}]",2.166666667
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-bm_mcts,execution_result,5.54607213,3.379405463,5.54607213,,,,null,
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-bm_mcts,planner_decision,5.546083618,,,ACTION,best_complete_mcts_sample,AIR,"[{""x"": 4, ""y"": 7, ""z"": 3.0}, {""x"": 64.0, ""y"": 7.0, ""z"": 3.0}]",13.25
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-bm_mcts,execution_result,18.980164264,5.730164264,18.980164264,,,,null,
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-bm_mcts,planner_decision,18.980179809,,,ACTION,best_complete_mcts_sample,GROUND,"[{""x"": 64.0, ""y"": 7.0, ""z"": 0.0}]",2.166666667
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-bm_mcts,execution_result,21.16112994,18.994463273,21.16112994,,,,null,
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-bm_mcts,planner_decision,21.161141037,,,ACTION,best_complete_mcts_sample,GROUND,"[{""x"": 64, ""y"": 7, ""z"": 0.0}, {""x"": 66.0, ""y"": 7.0, ""z"": 0.0}]",2.68930077
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-bm_mcts,execution_result,23.773513792,21.165751412,23.773513792,,,,null,
+THR_service_timeout,paper1-thr-v3-adoption-v1/stress/cross_modal/0043,charged-thr_v3_air_disabled,planner_decision,0.367650486,,,NOT_VIABLE,no_feasible_sequence_in_route_graph,,null,

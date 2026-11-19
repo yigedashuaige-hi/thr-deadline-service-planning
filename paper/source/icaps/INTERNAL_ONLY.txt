@@ -1,0 +1,1 @@
+Local review source alternative. Not submitted. Complete author declarations, release permissions and target-specific packaging before any submission. Use a complete TeX distribution including the official required fonts/packages.

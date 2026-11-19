@@ -1,0 +1,233 @@
+\documentclass[letterpaper]{article}
+\usepackage[submission]{aaai2027}
+\usepackage[hyphens]{url}
+\usepackage{graphicx}
+\urlstyle{rm}
+\def\UrlFont{\rm}
+\usepackage{natbib}
+\usepackage{caption}
+\usepackage{amsmath,amssymb}
+\usepackage{algorithm,algorithmic}
+\usepackage{booktabs}
+\nocopyright % Anonymous-submission instructions exclude a first-page footer.
+\frenchspacing
+\pdfinfo{/TemplateVersion (2027.1)}
+\setcounter{secnumdepth}{2}
+\newcommand{\runin}[1]{\paragraph{#1.}}
+\newcommand{\Ground}{\mathrm{G}}
+\newcommand{\Air}{\mathrm{A}}
+\newcommand{\NV}{\textsc{NotViable}}
+\newcommand{\Unk}{\textsc{Unknown}}
+\newcommand{\Via}{\textsc{Viable}}
+\title{Departure-Window Compilation for Deadline--Service Ground--Air Rescue}
+\author{Anonymous Submission}
+\affiliations{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Rescue under evolving hazards requires a complete temporal opportunity: a hybrid vehicle must traverse safe routes, land, and finish stationary Ground service before its deadline. We propose Time-Dependent Hybrid Reachability (THR), integrating Ground/Air motion, transitions, energy reserve and terminal service. Its core mechanism compiles whole macro-action swept occupancy into exact legal departure windows. Forecast masks are converted to allowed runs, shifted by occupancy offsets, verified at discrete boundaries and intersected into a reusable temporal-feasibility representation. We establish occupancy identity and completed-search optimality under the stated finite-model assumptions. Two independent studies charge control computation to mission time. E0 evaluates 480 seeded bases and 4,320 runs. In E1, THR and independent TD-A*-Windows each complete 522/576 missions, versus 263 for Forward and 223 for Ground-only THR. Fixed-input compilation raises marginal median latency but reduces measured p90 from 280--282 to 158--159\,ms across both searchers. The results demonstrate deadline--service hybrid planning and a transferable build-cost/query-reuse mechanism for dynamic rescue.
+\end{abstract}
+
+\section{Introduction}
+A rescue vehicle reaches its goal only after completing delivery service. Flight can restore access when a Ground route closes, but takeoff, airspace traversal, landing, and stationary Ground service must all remain feasible at their respective times. A safe arrival can therefore be too late, and a low-energy route can consume a later rescue opportunity. Planning must evaluate the complete sequence against the evolving hazard, energy reserve, and mission deadline.
+
+Evaluating a candidate sequence repeatedly tests entire macro-actions against the forecast. A single move sweeps many footprint cells over time; takeoff and landing add Air-column and Ground-pad constraints. Search revisits these checks at different arrivals, making temporal feasibility a computational bottleneck. The public forecast has reusable structure: each footprint constraint permits runs of times, and a primitive is legal when all shifted requirements overlap.
+
+We develop THR around this structure. Its compiler transforms sampled swept-occupancy constraints into exact legal departure windows, reused throughout one issued-forecast decision. Exact-arrival resource search combines these windows with deadline--service completion bounds. Paid dispatch rechecks the chosen macro before execution, connecting the forecast witness to the evolving task.
+
+Our contributions are threefold. \emph{Deadline--service hybrid reachability} unifies Ground/Air motion, transitions, reserve and terminal stationary service in a complete temporal task. \emph{Exact swept-occupancy departure-window compilation} provides a reusable temporal-feasibility interface through forecast masks, shifted runs, intersections and verified discrete boundaries. We establish its finite-model identity and completed-search properties, and use it in THR and independent TD-A*. \emph{Computation-charged closed-loop planning and evaluation} links forecast, decision and execution feedback to task success. E0 measures temporal reasoning, modal restoration and search components; E1 studies correlated hazards, non-monotone availability and independent temporal controls. Together they reveal when complete service reasoning matters and how compilation changes repeated-query cost.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{../figures/Figure3_Departure_Windows.png}
+\caption{From issued public forecasts to legal primitive departures. Swept footprint requirements induce allowed runs; shifting them by occupancy offsets and intersecting their departure sets compiles whole-action feasibility. The schematic half-open $[8,22)$\,s is $[8000000000,21999999999]\cap\mathbb Z$ in the stored inclusive-nanosecond representation. Actual numerical boundaries are verified as in Eq.~\ref{eq:index}.}\label{fig:windows}
+\end{figure*}
+
+\section{Related Work}
+Time-dependent shortest paths exploit travel-time structure such as FIFO \citep{deanFIFO}. SIPP compresses configuration safety into intervals \citep{sipp2011}; generalized, kinodynamic, multi-objective, and real-time variants address costs, dynamics, and online computation \citep{gsipp2012,ali2023,ren2022,thomas2024}. THR compiles departures of \emph{whole swept primitives} and retains exact arrivals in a wait-free, energy-first model. SI-RRT combines safe intervals with bidirectional randomized manipulator planning and accelerates collision checking \citep{kerimov2025}. Lattice SIPP also represents swept primitive cells in time \citep{agranovskiy2026}. We develop a forecast-mask departure-window compiler for deadline--service hybrid search and evaluate its reuse across independent searchers.
+
+Time-varying reach-avoid methods and temporal logic express dynamic constraints and bounded holds \citep{fisac2015,vasile2017}. Platform-Aware Mission Planning reasons about mission plans and safe executability over nondeterministic platform behavior \citep{pamp2025,pamp2026}. StochSIPP plans contingent policies for locally revealed probabilistic interval statuses \citep{kemisetti2026}. THR resolves a forecast-conditioned service sequence in a finite hybrid model, followed by paid dispatch and feedback.
+
+Hybrid autonomy exploits complementary Ground/Air mobility \citep{fan2020}; resource-constrained Hybrid A* handles dynamic obstacles and cumulative loading \citep{cortez2023}. Dynamics-aware aerial--ground RRT* integrates hybrid paths and velocity references for inspection \citep{caballero2026}. Our focus is the conjunction of changing forecast occupancy, deadline, reserve, and terminal Ground service. Gao et al.'s bimodal exploration system includes FUEL comparisons, UAV-only/UGV-only/UGV-cross ablations, NBV/TSP comparisons, and simulation/real-platform validation \citep{gao2025,gaosupp2025}. Our BM-MCTS-style comparator adapts tree sampling to the shared delivery task; it does not reproduce that complete exploration system.
+
+\section{Deadline--Service Hybrid Reachability}\label{sec:problem}
+A decision receives a stopped public state, a finite directed route graph $G=(V,E)$, remaining battery $B$, reserve $R$, target region, mission deadline $D$, and an immutable forecast $F_I$ issued at $I$, valid through $H$. The backend retains realized future hazards and random seeds. Primitive actions are Ground/Air moves, takeoff, landing, and terminal Ground service. Each has duration $\tau_e$, nonnegative energy $c_e$, legal geometry, and finite sampled swept occupancy. Motion is rest-to-rest; transitions check both the Air column and projected Ground pad. The primitive set has no controllable waiting or recharge action.
+
+The temporal state is $x=(v,m,z)$, with mode $m\in\{\Ground,\Air\}$ and integer-nanosecond arrival $z$. Traversal advances it by $q_e=\operatorname{round}(10^9\tau_e)$. A service edge leads from the Ground target to an absorbing delivered state. It requires a hold $h_{\rm req}$; only service at the literal current root can reuse credited hold $h_0$, reducing its duration to $\max(0,h_{\rm req}-h_0)$. A complete sequence $\pi$ must satisfy
+\begin{align}
+ &\pi\text{ ends with Ground service},\quad T_\pi\leq D+\epsilon_t,\label{eq:task}\\
+ &\operatorname{RN}_{64}\!\left(\sum_{e\in\pi}c_e\right)\leq B-R+\epsilon_E,\nonumber\\
+ &\Phi_{F_I}(e,z_e/10^9)=\mathrm{true}\quad\forall e\in\pi.\nonumber
+\end{align}
+Here $T_\pi=(z_0+\sum_e q_e)/10^9$, $\epsilon_t=10^{-7}$\,s, $\epsilon_E=10^{-7}$\,J, and $\operatorname{RN}_{64}$ is the correctly rounded path sum implemented with \texttt{math.fsum}. The three-valued predicate $\Phi$ returns unresolved outside forecast coverage. Within coverage it tests static geometry and mode/site thresholds on footprint cells at both temporal endpoints of every swept spatial subdivision. Forecast queries use componentwise maxima of adjacent frames. These definitions specify the sampled action model.
+
+THR orders completions by exact summed edge energy, completion tick, then the lexicographic sequence of original local action indices. Battery admission uses the rounded sum in Eq.~\ref{eq:task}. Operational delivery requires safe stationary Ground occupancy inside the target for $h_{\rm req}$ before $D$. Actual integration checks the previous and current speed and displacement ($10^{-8}$ tolerances); its hold/time tolerances are $10^{-8}$\,s. Thus the primary outcome is executed service, not forecast witness availability.
+
+\section{Swept-Occupancy Compilation and Search}\label{sec:method}
+\subsection{Exact Swept-Occupancy Departure-Window Compilation}
+A temporal search can examine the same primitive at many arrival times. Direct evaluation repeats its footprint and forecast checks at each departure. We introduce a compilation interface that performs this work once per primitive in a decision under one issued forecast, then answers repeated queries by membership in a legal departure set (Figure~\ref{fig:windows}).
+
+For edge $e$, let $\mathcal Q_e$ contain its finite occupancy requirements $(\delta,c,\mu)$: time offset, footprint cell, and mode/site predicate. Write $\chi_e$ for static legality. The covered departure domain and legal departure set are
+\begin{equation}
+ \mathcal D_e=\left\{z\in\mathbb Z:\begin{array}{l}
+ z/10^9\geq I-\epsilon_t,\\
+ z/10^9+\tau_e\leq H+\epsilon_t
+ \end{array}\right\}.\label{eq:domain}
+\end{equation}
+\begin{equation}
+ \begin{aligned}
+ W_e=\bigl\{z\in\mathcal D_e:\ &\chi_e\ \land\!\\
+ &\bigwedge_{(\delta,c,\mu)\in\mathcal Q_e}
+ P_\mu(c,k_I(z/10^9+\delta))\bigr\}.
+ \end{aligned}\label{eq:windows}
+\end{equation}
+$P_\mu$ is the adjacent-frame threshold predicate. For each requirement, the compiler forms an allowed-frame mask, groups accepted frames into runs, and shifts their boundaries by the occupancy offset $\delta$. Intersecting these allowed departure sets with $\mathcal D_e$ and static legality gives $W_e$. This construction accounts for the \emph{whole primitive}: traversal footprints, Air columns, projected Ground pads, and final service occupancy contribute their own requirements. E1 road, site and airspace predicates enter the same conjunction.
+
+Stored windows are inclusive integer sets $[a,b]\cap\mathbb Z$. Verified boundaries retain exactly the last accepted tick before a rejected run; they implement the sampled predicate rather than an idealized real-time subtraction. Coverage is tested before membership, so uncovered departures remain unresolved. The mission deadline $D$ constrains the \emph{complete service sequence}; the forecast endpoint $H$ bounds local action queries. For example, an 18\,s mission can use a 60\,s forecast, but a locally legal departure after $D$ is not a feasible rescue.
+
+\begin{algorithm}[t]
+\caption{Compile a primitive's legal departure windows}\label{alg:compile}
+\begin{algorithmic}[1]
+\REQUIRE Primitive $e$, immutable forecast $F_I$, domain $\mathcal D_e$
+\STATE Return a completed cached result for this retained edge, if present
+\STATE Set $W\gets\mathcal D_e$; intersect static legality $\chi_e$
+\FOR{each swept requirement $(\delta,c,\mu)\in\mathcal Q_e$}
+ \STATE Form adjacent-frame allowed mask $P_\mu(c,\cdot)$
+ \STATE Group allowed runs; shift to departure-time boundaries
+ \STATE Verify discrete boundaries using the original index expression
+ \STATE $W\gets W\cap$ verified allowed departures
+\ENDFOR
+\STATE Publish only the completed window set $W$
+\end{algorithmic}
+\end{algorithm}
+
+The interface serves THR and independently implemented TD-A*: a searcher supplies a primitive and departure, and receives true, false, or unresolved without changing its search order. Completed edge windows are reused within the decision. A new issued-forecast decision rebuilds them. Exceptional timing/cache cases use the original ordered Direct evaluator; interrupted builds are never published.
+
+\subsection{Exact-Time Resource Search}
+Reverse shortest paths on the relaxed mode graph give separate nonnegative time and energy lower bounds $h_T,h_E$. This graph includes every modeled primitive, possibly including statically illegal transitions. A label stores exact state $x$, spent energy $g$, and action-rank sequence $\rho$. Only equal $(v,m,z)$ keys compete: THR retains the least $(g,\rho)$ and reopens improved labels. An earlier arrival is a different state because waiting is unavailable. Heap priority is
+\begin{equation}
+ (g+h_E,\ z+h_T,\ \rho,\ g,\ x).
+\end{equation}
+The relaxed finish rejects impossible deadlines, including final service. A completed witness updates the incumbent by $(g,z,\rho)$; before one exists, $g_J=+\infty$. Incumbent pruning is strict in energy, preserving equal-energy timing and rank alternatives (Algorithm~\ref{alg:thr}). Rounded battery admission is applied to the final minimum-energy completion rather than used as a floating prefix heuristic.
+
+\begin{algorithm}[t]
+\caption{THR at one issued forecast}\label{alg:thr}
+\begin{algorithmic}[1]
+\STATE Validate root; build model, relaxed bounds and empty window cache
+\STATE Reject impossible relaxed root finish; initialize labels and heap
+\STATE Set incumbent $J\gets\varnothing$ and unresolved flag $u\gets0$
+\WHILE{a nonstale heap label remains}
+ \STATE Pop least key; stop if its energy lower bound exceeds $g_J$
+ \STATE Return \Unk{} at expansion cap; otherwise count expansion
+ \STATE If delivered, update $J$ by $(g,z,\rho)$ and continue
+ \FOR{original-order outgoing primitives}
+  \STATE Reject impossible relaxed finish, strict incumbent bound, or dominated exact key
+  \STATE Query occupancy via Algorithm~\ref{alg:compile}; flag unresolved
+  \STATE If true, retain improved exact key and enqueue its path
+ \ENDFOR
+\ENDWHILE
+\STATE Return affordable $J$ as \Via{}; else \Unk{} if $u$, otherwise \NV{}
+\end{algorithmic}
+\end{algorithm}
+
+\runin{Certificates and dispatch}
+\Via{} supports an affordable complete forecast witness. Resolved absence gives \NV{} for the finite graph, forecast, resource and service model. Uncovered relevant branches without an affordable witness, unsupported roots, or computational interruption give \Unk{}; interrupted incumbents are discarded. The runner pays measured control work, revalidates the first macro against the updated clock, reserve, forecast and departure set, then executes it. Forecast replacement during payment triggers rebuilding, up to 32 attempts. An immediately following terminal service is included in the macro budget once. A later actuator rejection or service timeout remains an execution failure.
+
+\subsection{Properties and Computational Cost}\label{sec:properties}
+\runin{Proposition 1 (occupancy identity)}
+For a fixed validated forecast, covered representable timings, and the history-free sampled predicate away from rounded-cache aliases, $z\in W_e$ if and only if the Direct swept predicate is true. Each verified forecast-index boundary partitions the integer line into constant-predicate runs; shifting these runs and intersecting their sets implements the same conjunction. Exceptional calls retain Direct evaluation. The supplement details the boundary and cache premises.
+
+\runin{Proposition 2 (completed search)}
+Assume history-independent suffix feasibility, nonnegative energies, positive nonterminal integer durations, sufficient coverage for relevant sequences, and uninterrupted search. THR returns the lexicographically optimal covered completion under Eq.~\ref{eq:task}, or a resolved negative result. Equal exact states admit the same suffixes, so lower spent energy dominates. For equal energy, appending a common suffix preserves rank order: positive-duration cycles exclude a proper-prefix tie at equal time. Reverse distances lower-bound feasible suffix cost/time; deadline and strict incumbent pruning preserve every improving completion. Reopening retains improved keys. Monotone final rounding preserves battery admission of the exact minimum. These are finite-model properties; replanning and executed success are evaluated separately.
+
+\runin{Numerical and cache implementation}
+For $f\geq2$ uniformly spaced forecast frames with step $\Delta$, the implemented index is
+\begin{equation}
+ k_I(t)=\min\!\left(\left\lfloor
+ \frac{\mathrm{clip}_{[I,H]}(t)-I}{\Delta}+10^{-8}
+ \right\rfloor,f-1\right).\label{eq:index}
+\end{equation}
+Boundary verification evaluates this expression in the original binary64 order, using integer binary search when needed. Its dimensionless offset differs from the admission tolerances. Nonrepresentable timings and critical rounded-cache aliases delegate to Direct. Cache entries retain edge identity and belong to one decision/forecast. Binary64 energies are summed exactly as integer multiples of $2^{-1074}$ before rounded battery admission. The supplement gives the full search procedure and numerical premises.
+
+Let $N,M$ be relaxed mode-graph sizes, $K$ effective expansions, $A$ outgoing examinations, $Q$ queued entries, $L$ retained path length, and $d$ maximum outdegree. Under bounded-cost arithmetic, cost is
+\begin{equation}
+ \begin{aligned}
+ &C_{\rm model}+C_{\rm win}+O((N+M)\log N)\\
+ &\qquad+O(Kd+AL+Q\log Q\,L).
+ \end{aligned}\label{eq:complexity}
+\end{equation}
+Tuple copying/comparison accounts for $L$; exact integers add bit-width costs. Memory includes model/windows and $O((K_u+Q)L)$ path/rank storage for retained keys $K_u$. Exact-time growth can be large even in a modest route graph. The expansion cap bounds effective pops, not allocations or wall time.
+
+The compiler's explanatory cost balance is
+\begin{align}
+ C_{\rm direct}&\approx N_q C_q,\nonumber\\
+ C_{\rm compiled}&\approx C_{\rm build}+N_q C_{\rm lookup}+C_{\rm refresh}.\label{eq:amortization}
+\end{align}
+Build work is repaid through repeated queries; new forecasts require refresh. This accounting motivates the fixed-input experiment rather than predicting measured runtime from fitted constants.
+
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{../figures/Figure5_Main_Results.png}
+\caption{E0 delivery and complete-decision cost. Paired differences preserve nominal and stress strata; delivery and latency use bases and calls, respectively. BM-MCTS-style remains the strong sampling comparator. Original confirmatory tests and all component outcomes are retained separately.}\label{fig:e0}
+\end{figure*}
+
+\section{Experimental Design}\label{sec:setup}
+E0 (\texttt{dynamic-hybrid-rescue-v2}) has 192 nominal and 288 stress seeded bases. Each balances four families, two topologies and three deadline indices; stress balances scales 2 and 3. Nine conditions yield 4,320 runs: four main planners, three independent search-component removals, and two registered implementation references. The main methods are THR, Arrival-Time-Aware Forward, BM-MCTS-style, and same-core Ground-only THR. Nominal deadline windows are 18/30/45\,s, with a frozen geometry-based stress compensation rule.
+
+E1 (\texttt{e1-public-dynamic-hazard-v1}) uses a fresh namespace: $4$ hazard categories $\times2$ topologies $\times3$ deadlines $\times3$ scales $\times2$ intensities $\times4$ realizations = 576 bases. Categories span low-risk dynamics, correlated fire/suppression/recovery, temporary road/pad closures with irreversible collapse, and compound Ground/Air constraints. Its seven conditions produce 4,032 episodes. In addition to the four main planners, THR-Direct, TD-A*-Direct and TD-A*-Windows separate search organization from occupancy evaluation. TD-A* is independently implemented on the common exact-time resource task. Direct evaluates occupancy pointwise; Windows uses compiled departure sets. THR uses Windows (THR-Full in retained figure/raw labels); TD-Astar in those figures denotes TD-A*. Within each searcher, Direct/Windows changes only the occupancy interface. Ground-only uses the same final THR core in both studies; older version-mixed ablations are separate historical evidence.
+
+\noindent\textbf{Shared model and costs.}
+Ground/Air speed caps are 1.5/5\,m/s, acceleration 2/4\,m/s$^2$, and powers 25/180\,W; transition power is 210\,W. Battery/reserve is 5000/50\,J, footprint 0.15\,m, target radius 0.25\,m, and service hold 0.5\,s. Forecast horizon/step/issue period is 60/0.5/1\,s. Ground/Air fire limits are 0.55/0.9, Air smoke 0.8, landing fire 0.3 and collapse 0.5. E1 road/site/airspace thresholds are 0.5. No planner receives future truth. The two graph templates span 10--25 spatial vertices and 12--51 arcs across scales; their mode-time search spaces are larger.
+
+Both studies use the same FAST clock: measured wall nanoseconds for preparation, forecast access, complete planning, and dispatch are explicitly paid as stationary mission time, evolving hazards and consuming mode power without service credit. Simulation-engine integration, periodic forecast-production CPU, and logging/serialization are declared exclusions. Path estimates omit future unmeasured computation; dispatch pays and rechecks it. These are computation-charged fast-simulator outcomes. Hazards are normalized synthetic processes over two graph templates; energy and exposure are model proxies.
+
+\noindent\textbf{Budgets and fairness.}
+All methods share graph, estimator, forecast access, backend, dispatch guard and success predicate. Deterministic searches retain 3,000 expansions; BM-MCTS-style uses 256 simulations and depth 64, UCT~$\sqrt{2}$, rollout exploration/temperature 0.15/0.25, energy/time penalties 0.1/0.05, progress cap 0.2 and geometric weight 0.5. Its search seed is 1729. Forward searches forecast occupancy and energy without search-time deadline viability; its search organization also differs. All decisions have a 5\,s safety guard; episodes stop at first execution failure or 64 macros. MCTS can retain a validated incumbent on interruption; deterministic interrupted search returns \Unk{}. Work units are algorithm-specific. Code, data and reproduction commands are linked in the technical supplement.
+
+Fresh processes run serially with rotated condition order on an Intel i7-14650HX, 24 logical CPUs and approximately 15\,GiB RAM, using frozen Ubuntu 22.04/Python 3.10.12/NumPy 1.21.5 Docker execution. No process memory limit is imposed. Complete-decision latency measures one full planner call, including model construction, bounds, occupancy evaluation and search; episode planning time sums these calls. Paid control time also includes preparation, forecast access and dispatch. THR uses \texttt{thr-v3-admissible-exact-time-v1}, TD-A* the independent \texttt{v1-r2} kernel, and Forward/MCTS \texttt{paper1-baselines-v1}; source mappings accompany the supplement.
+
+\noindent\textbf{Analysis.}
+Each seeded base is one paired unit, executed once per condition. E0 and E1 retain independent protocols and are not pooled. Success has 95\% Wilson intervals. Each study retains its own original three-test exact McNemar/Holm family at .05: E0's nominal Forward/Ground-only and stress implementation-reference contrast; E1's THR versus Forward/Ground-only/TD-A*-Windows. Other comparisons are descriptive. Paired 95\% intervals use each protocol's 10,000 fixed-seed stratified bootstrap draws. Failure delivery time remains null; time comparisons condition on joint success. A separate E1 forecast study has 96 new bases, two forecast settings and three methods (576 episodes). Fixed-input computation uses 24 further bases at three declared observation-prefix times: 72 inputs, four conditions, three process repeats (864 timings). Input medians summarize repeats; uncertainty clusters all three times within their base.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{../figures/Figure9_E1_ICAPS_Refined.pdf}
+\caption{E1 main study: 576 paired bases per method. Success uses 95\% Wilson intervals; open/filled latency markers are complete-decision median/p90. The Calls column counts repeated decisions within episodes, not independent samples. All complete calls, including failed episodes, contribute to latency.}\label{fig:e1results}
+\end{figure*}
+
+\section{Results}\label{sec:results}
+\runin{E0: deadline reasoning and mode restoration}
+THR delivers on 147/192 nominal and 211/288 stress bases, Forward on 116/106, BM-MCTS-style on 143/209, and Ground-only on 72/41 (Figure~\ref{fig:e0}). The nominal THR--Forward difference is 16.15 percentage points (95\% CI 10.94--21.35; 32/1 discordance; original Holm $p=7.92\times10^{-9}$). Against same-core Ground-only it is 39.06 points (33.85--44.27; 75/0; $p=1.59\times10^{-22}$). THR uses Air in every one of its 75 nominal and 170 stress exclusive deliveries against Ground-only. Forward's dispatch deadline accounts for 25/32 nominal and 95/107 stress THR-only deliveries, consistent with the value of complete service feasibility.
+
+THR--BM-MCTS-style paired differences are 2.08 points nominal ($-1.56$--5.73) and 0.69 stress ($-1.74$--3.13). Complete-decision p90 is 59.6/123.6\,ms versus 1421.0/1691.5\,ms; mean episode planning time is 0.112/0.218\,s versus 2.005/2.170\,s. The gap persists on joint successes (138/204 pairs). Neither interval supports a success superiority or equivalence claim.
+
+All 72 stress transition-constrained bases fail for every main method. A post-hoc public-forecast diagnostic finds a mandatory merge cut blocked in both modes by the optimistic earliest arrival, with no later reopening in the issued frames. All 72 THR results are finite-model negative, with no cap or execution; MCTS records 72 sampling-UNKNOWN endpoints. Component removals increase search work, but also expose closed-loop reversals: removing bounds or incumbent pruning gives 148 or 151 nominal deliveries versus 147, while the latter reduces stress delivery to 185 versus 211. The supplement preserves every family, component and failure category.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{../figures/Figure10_E1_ICAPS_Refined.pdf}
+\caption{Fixed-input E1 computation. Each point summarizes three process timings for one input; the 72 inputs are clustered within 24 independent bases. Open/filled markers report marginal median/p90, whereas the paired panel subtracts Windows minus Direct \emph{within each input}. Positive paired values mean compilation costs more. Fixed-input timings isolate evaluator cost from closed-loop trajectories.}\label{fig:mechanism}
+\end{figure*}
+
+\runin{E1: strong temporal controls}
+Figure~\ref{fig:e1results} reports all seven methods. THR and TD-A*-Windows each deliver on 522/576 bases (90.6\%); their discordances are 26/26, difference 0 points (95\% CI $-2.08$--2.08; registered Holm $p=1$). TD-A*-Direct delivers on 521, THR-Direct on 511, BM-MCTS-style on 508, Forward on 263 and Ground-only on 223. THR's registered differences against Forward and Ground-only are 44.97 points (42.36--47.57) and 51.91 (49.31--54.51), passing Holm. Against MCTS, the descriptive difference is 2.43 points (0.00--4.86; 42/28 discordance). 
+
+THR's E1 complete-decision p50/p90 is 52.17/181.93\,ms, TD-A*-Windows 51.64/178.24\,ms, and MCTS 200.81/1468.31\,ms. THR has 29 negative certificates, no search \Unk{}, 23 execution failures and two dispatch failures. MCTS has 39 sampling \Unk{}, 18 execution failures and 11 dispatch failures; Forward has 262 dispatch-deadline endpoints, 18 wall caps and one horizon \Unk{}. No deterministic state cap occurs. Forecast witnesses and runtime delivery remain separate: in case 0432, THR's safety-approved landing is rejected by the actuator at 10.398\,s while MCTS and both TD-A* variants deliver. The supplement reconstructs this lexicographically first compound-category base, selected without outcome filtering.
+
+\runin{Transferable compilation and tail cost}
+On 72 fixed inputs, all four searcher/evaluator conditions record 1,573 effective expansions (summing once per input) and matched noncap decisions. THR Direct/Windows marginal medians are 43.85/63.33\,ms, but p90 falls from 282.39 to 157.73\,ms. TD-A* shows the same pattern: medians 43.35/62.91\,ms and p90 280.51/158.91\,ms (Figure~\ref{fig:mechanism}). Median \emph{within-input} Windows-minus-Direct differences are $+0.084$/$+0.094$\,ms; these are not differences of marginal medians. Windows is faster on 30/72 THR and 32/72 TD inputs; clustered median speedup intervals include one. Post-hoc base-cluster bootstrap intervals for the p90 differences span zero; the supplement reports the full estimates and procedure. Compilation changes the cost structure across searchers: building windows costs more on many inputs while reducing the measured expensive tail.
+
+\runin{Forecast quality}
+In the separate 96-base paired forecast study, delivery changes from 86 to 74 for THR, 87 to 78 for TD-A*-Windows, and 85 to 75 for MCTS under the registered degradation operator. Default-minus-degraded descriptive differences are 12.50, 9.38 and 10.42 points. These descriptive paired changes characterize each system under degraded prediction.
+
+\section{Discussion}
+The complete rescue opportunity is the relevant planning object. Arrival alone omits the time and legality of landing and stationary service. E0 shows how Ground/Air alternatives recover deadline-feasible opportunities, while the common-failure cut shows that transitions and dynamic occupancy can close both modes. Positive witnesses, finite-model negative certificates and sampling \Unk{} expose distinct causes of task outcomes.
+
+Compilation reorganizes temporal computation rather than changing the task. The independent temporal control attains the same aggregate E1 delivery, and fixed-input measurements locate a shared build-cost/tail-cost trade-off. Repeated expensive occupancy queries can amortize compilation; short searches and forecast refresh pay its construction cost. Once computation advances the mission clock, these costs also affect dispatch time, subsequent predictions and feedback. Forecast degradation and recorded execution failures show why successful planning and successful delivery must be evaluated together.
+
+\section{Conclusion}
+We introduce THR for deadline--service Ground/Air rescue and an exact swept-occupancy departure-window compiler. The compiler turns public forecast structure into reusable whole-action feasibility, with occupancy identity and completed-search properties in the stated finite model. Complementary E0/E1 studies connect temporal reasoning, cross-modal restoration and charged execution to mission completion. Its transfer to independent TD-A* demonstrates a reusable algorithmic mechanism, with a measured construction-cost/query-reuse trade-off that informs computation-aware rescue planning.
+
+\bibliography{references}
+\end{document}

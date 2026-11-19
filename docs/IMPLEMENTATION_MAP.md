@@ -25,7 +25,7 @@ E0 uses internal study `paper1-thr-v3-adoption-v1`; E1 uses `phase9-e1-public-v1
 
 Planner inputs are immutable public observations. They contain robot state, task parameters, route layout, issued forecast frames and recorded history. The backend owns realized hazards and action outcomes. No release wrapper passes realized-hazard evidence to the planner.
 
-Deadline is an absolute mission time. Forecast coverage is the local issued prediction domain: for E1 it spans 60s from issue. An18s mission deadline does not become60s because the forecast is longer. Departure-window endpoints are inclusive integer nanoseconds; source threshold and exceptional-boundary fallbacks retain the frozen floating-point arithmetic.
+Deadline is an absolute mission time. Forecast coverage is the local issued prediction domain: for E1 it spans 60s from issue. An 18 s mission deadline does not become 60 s because the forecast is longer. Departure-window endpoints are inclusive integer nanoseconds; source threshold and exceptional-boundary fallbacks retain the frozen floating-point arithmetic.
 
 Control costs are measured PREPARATION, FORECAST_ACCESS, PLANNING and DISPATCH intervals, charged as stationary mission holds. Simulation-engine integration and record serialization remain infrastructure. A complete-decision measurement covers the full `decide` call; episode planning time sums its calls.
 

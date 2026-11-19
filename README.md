@@ -6,14 +6,14 @@ This repository accompanies **Departure-Window Compilation for Deadline–Servic
 
 <p align="center"><img src="figures/assets/Figure2_THR_Architecture.png" width="760" alt="THR planning and feedback architecture"></p>
 
-## Start in five minutes
+## Quick start
 
 Python 3.10.12 runs the FAST planning core with the standard library. For analysis and plotting, install the pinned dependencies in a separate environment:
 
 ```bash
 python3 -m venv .venv
 . .venv/bin/activate
-python3 -m pip install -r environment/requirements.txt
+python3 -m pip install -r environment/requirements-lock.txt
 python3 -m experiments.run_missions --demo \
   --output results/reproductions/demo
 ```
@@ -80,15 +80,15 @@ python3 -m experiments.run_missions --study e1 --suite degradation \
 python3 -m experiments.reproduce_timing --output outputs/timing
 ```
 
-For targeted execution, use `--base`, `--method` or `--limit` with the mission runner; the complete design is saved before execution. Recorded files stay in `data/`; new missions are written under `results/reproductions/`. Deterministic searches retain 3,000 expansions, BM-MCTS-style retains 256 simulations and depth64, and all methods retain the 5s decision guard and 64-macro episode ceiling. Full serial studies should be scheduled as CPU batch jobs; the released resource tables provide per-episode computation and memory measurements.
+For targeted execution, use `--base`, `--method` or `--limit` with the mission runner; the complete design is saved before execution. Recorded files stay in `data/`; new missions are written under `results/reproductions/`. Deterministic searches retain 3,000 expansions, BM-MCTS-style retains 256 simulations and depth 64, and all methods retain the 5 s decision guard and 64-macro episode ceiling. Full serial studies should be scheduled as CPU batch jobs; the released resource tables provide per-episode computation and memory measurements. The original4,608 E1 missions consumed 3.43 aggregate fresh-process hours on the recorded host.
 
 ## Inspect original execution and public forecasts
 
-`data/raw/` contains a 32-part, approximately 1.5GiB lossless compressed stream covering every recorded mission and the fixed-input study. Install the standard `zstd` command to extract records. A case prefix keeps the extracted selection small:
+`data/raw/` contains a 32-part, approximately 1.5GiB lossless compressed stream covering every recorded mission and the fixed-input study. Install the standard `zstd` command to extract records. A base selector or raw-path prefix keeps the extracted selection small. The base-to-cell mapping is in `data/raw/INDEX.csv`:
 
 ```bash
 # The E1/main/0432 forecast-window and LAND-rejection case used in Figure8.
-python3 -m experiments.unpack_raw --prefix e1/main/0432/ \
+python3 -m experiments.unpack_raw --e1-base 432 \
   --output outputs/case-0432
 
 # Complete release: events, manifests, summaries, public inputs and resource records.
@@ -121,4 +121,4 @@ THR is the paper name. Internal identifiers such as `thr_v3` and `THR-Full` reta
 bash environment/check.sh
 ```
 
-This runs the 62 original tests included with the E0/E1 snapshots: finite-model search and component properties, public-input separation, occupancy/window agreement, statistical fixtures, charged dispatch, interruption persistence and output protection. The release validation also exercises the fixed development demo, original-statistics reconstruction and data-driven plotting.
+Allow at least 2 GB free space in the test filesystem for the original runner-storage checks. This runs the 62 original tests included with the E0/E1 snapshots: finite-model search and component properties, public-input separation, occupancy/window agreement, statistical fixtures, charged dispatch, interruption persistence and output protection. The release validation also exercises the fixed development demo, original-statistics reconstruction and data-driven plotting.

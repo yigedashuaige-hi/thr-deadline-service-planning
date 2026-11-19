@@ -1,0 +1,115 @@
+\begin{thebibliography}{18}
+\providecommand{\natexlab}[1]{#1}
+
+\bibitem[{Agranovskiy(2026)}]{agranovskiy2026}
+Agranovskiy, M. 2026.
+\newblock {Path Planning with Motion Primitives in Dynamic Environments: SIPP
+  on Lattices}.
+\newblock arXiv:2609.31803v1.
+
+\bibitem[{Ali and Yakovlev(2023)}]{ali2023}
+Ali, Z.~A.; and Yakovlev, K. 2023.
+\newblock {Safe Interval Path Planning with Kinodynamic Constraints}.
+\newblock In \emph{Proceedings of the AAAI Conference on Artificial
+  Intelligence}, volume~37, 12330--12337.
+
+\bibitem[{Caballero et~al.(2026)Caballero, Bejar, Heredia, and
+  Ollero}]{caballero2026}
+Caballero, A.; Bejar, M.; Heredia, G.; and Ollero, A. 2026.
+\newblock {Hybrid motion planning with dynamics awareness for aerial-ground
+  robots in industrial inspection and maintenance}.
+\newblock \emph{Robotics and Autonomous Systems}, 201: 105433.
+
+\bibitem[{Cortez et~al.(2023)Cortez, Ford, Nayak, Narayanan, and
+  Kumar}]{cortez2023}
+Cortez, A.; Ford, B.; Nayak, I.; Narayanan, S.; and Kumar, M. 2023.
+\newblock {Hybrid A* path search with resource constraints and dynamic
+  obstacles}.
+\newblock \emph{Frontiers in Aerospace Engineering}, 1: 1076271.
+
+\bibitem[{Dean(n.d.)}]{deanFIFO}
+Dean, B.~C. n.d.
+\newblock {Shortest Paths in FIFO Time-Dependent Networks: Theory and
+  Algorithms}.
+\newblock MIT-hosted technical manuscript.
+
+\bibitem[{Fan et~al.(2020)Fan, Thakker, Bartlett, {Ben Miled}, Kim, Theodorou,
+  and {Agha-mohammadi}}]{fan2020}
+Fan, D.~D.; Thakker, R.; Bartlett, T.; {Ben Miled}, M.; Kim, L.; Theodorou, E.;
+  and {Agha-mohammadi}, A.-a. 2020.
+\newblock {Autonomous Hybrid Ground/Aerial Mobility in Unknown Environments}.
+\newblock arXiv:2009.05631v1.
+
+\bibitem[{Fisac et~al.(2015)Fisac, Chen, Tomlin, and Sastry}]{fisac2015}
+Fisac, J.~F.; Chen, M.; Tomlin, C.~J.; and Sastry, S.~S. 2015.
+\newblock {Reach-Avoid Problems with Time-Varying Dynamics, Targets and
+  Constraints}.
+\newblock In \emph{Hybrid Systems: Computation and Control}, 11--20.
+
+\bibitem[{Gao(2025)}]{gaosupp2025}
+Gao, Y. 2025.
+\newblock {Supplementary Materials for Autonomous Exploration with
+  Terrestrial-Aerial Bimodal Vehicles}.
+\newblock Zenodo v2.
+
+\bibitem[{Gao et~al.(2025)Gao, Zhang, Lai, Cao, Xu, and Gao}]{gao2025}
+Gao, Y.; Zhang, R.; Lai, T.; Cao, Y.; Xu, C.; and Gao, F. 2025.
+\newblock {Autonomous Exploration with Terrestrial-Aerial Bimodal Vehicles}.
+\newblock arXiv:2507.21338v1.
+
+\bibitem[{Gonzalez, Dornbush, and Likhachev(2012)}]{gsipp2012}
+Gonzalez, J.~P.; Dornbush, A.; and Likhachev, M. 2012.
+\newblock {Using State Dominance for Path Planning in Dynamic Environments with
+  Moving Obstacles}.
+\newblock In \emph{IEEE International Conference on Robotics and Automation},
+  4009--4015.
+
+\bibitem[{Kemisetti, Shperberg, and Sung(2026)}]{kemisetti2026}
+Kemisetti, A.; Shperberg, S.~S.; and Sung, Y. 2026.
+\newblock {StochSIPP: Safe Interval Path Planning in Stochastic Dynamic
+  Environments}.
+\newblock arXiv:2608.00792v1.
+
+\bibitem[{Kerimov, Onegin, and Yakovlev(2025)}]{kerimov2025}
+Kerimov, N.; Onegin, A.; and Yakovlev, K. 2025.
+\newblock {Safe Interval Randomized Path Planning For Manipulators}.
+\newblock In \emph{Proceedings of the International Conference on Automated
+  Planning and Scheduling}, volume~35, 213--217.
+
+\bibitem[{Panjkovic et~al.(2026)Panjkovic, Cimatti, Incer, Micheli, and
+  Tonetta}]{pamp2026}
+Panjkovic, S.; Cimatti, A.; Incer, I.; Micheli, A.; and Tonetta, S. 2026.
+\newblock {Platform-Aware Mission Planning with Task-Level Contracts}.
+\newblock In \emph{Proceedings of the International Joint Conference on
+  Artificial Intelligence}, 6191--6198.
+
+\bibitem[{Panjkovic et~al.(2025)Panjkovic, Cimatti, Micheli, and
+  Tonetta}]{pamp2025}
+Panjkovic, S.; Cimatti, A.; Micheli, A.; and Tonetta, S. 2025.
+\newblock {Platform-Aware Mission Planning}.
+\newblock In \emph{Proceedings of the International Conference on Automated
+  Planning and Scheduling}, volume~35, 93--101.
+
+\bibitem[{Phillips and Likhachev(2011)}]{sipp2011}
+Phillips, M.; and Likhachev, M. 2011.
+\newblock {SIPP: Safe Interval Path Planning for Dynamic Environments}.
+\newblock In \emph{IEEE International Conference on Robotics and Automation},
+  5628--5635.
+
+\bibitem[{Ren et~al.(2022)Ren, Rathinam, Likhachev, and Choset}]{ren2022}
+Ren, Z.; Rathinam, S.; Likhachev, M.; and Choset, H. 2022.
+\newblock {Multi-Objective Safe-Interval Path Planning with Dynamic Obstacles}.
+\newblock \emph{IEEE Robotics and Automation Letters}, 7: 8154--8161.
+
+\bibitem[{Vasile, Aksaray, and Belta(2017)}]{vasile2017}
+Vasile, C.-I.; Aksaray, D.; and Belta, C. 2017.
+\newblock {Time window temporal logic}.
+\newblock \emph{Theoretical Computer Science}, 691: 27--54.
+
+\bibitem[{Wild~Thomas, Ruml, and Shimony(2024)}]{thomas2024}
+Wild~Thomas, D.; Ruml, W.; and Shimony, S.~E. 2024.
+\newblock {Real-time Safe Interval Path Planning}.
+\newblock In \emph{Proceedings of the International Symposium on Combinatorial
+  Search}, volume~17, 161--169.
+
+\end{thebibliography}

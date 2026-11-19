@@ -1,0 +1,3 @@
+# Existing-data tail-cost analysis
+
+Descriptive post-hoc analysis, selected before this revision computes intervals. No new performance measurement or hypothesis test. For each of the four conditions, reduce the three process repeats of each input to a median complete-decision time. Resample the 24 independent bases with replacement, retaining their three inputs and the same draws for every condition. Use 10,000 PCG64 draws, seed 771119; NumPy linear quantiles; report the 2.5/97.5 percentile interval of p90(Windows) minus p90(Direct). The 72 inputs and 864 timings are not independent episodes. Original registered statistics are unchanged.

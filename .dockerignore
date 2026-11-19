@@ -1,0 +1,5 @@
+**
+!environment/
+!environment/Dockerfile
+!environment/requirements.txt
+!environment/requirements-lock.txt

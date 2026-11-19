@@ -1,0 +1,29 @@
+{
+  "label": "post-hoc descriptive; existing data only",
+  "seed": 771119,
+  "replicates": 10000,
+  "clusters": 24,
+  "inputs": 72,
+  "timings": 864,
+  "statistic": "p90(Windows) - p90(Direct)",
+  "quantile": "linear",
+  "interval": "95% percentile paired base-cluster bootstrap",
+  "results": [
+    {
+      "searcher": "THR",
+      "p90_windows_ms": 157.7342719,
+      "p90_direct_ms": 282.38521959999986,
+      "difference_ms": -124.65094769999985,
+      "ci_low_ms": -536.481151,
+      "ci_high_ms": 25.94533139999993
+    },
+    {
+      "searcher": "TD-A*",
+      "p90_windows_ms": 158.91071319999998,
+      "p90_direct_ms": 280.51108709999994,
+      "difference_ms": -121.60037389999997,
+      "ci_low_ms": -548.8257719999999,
+      "ci_high_ms": 24.5698237
+    }
+  ]
+}

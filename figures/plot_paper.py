@@ -24,5 +24,16 @@ def main():
  lo,hi=.1,2000;ax.plot([lo,hi],[lo,hi],':',color='gray');ax.set(xscale='log',yscale='log',xlabel='Direct complete-decision latency (ms)',ylabel='Windows complete-decision latency (ms)',title='72 fixed inputs; median of 3 process repeats');ax.legend(frameon=False)
  for ext in ('pdf','svg','png'):fig.savefig(a.output/f'fixed_input_windows.{ext}',dpi=200)
  plt.close(fig)
+ e0=json.loads((ROOT/'data/e0/analysis.json').read_text())['statistics']
+ e0names=['charged-thr_v3','charged-forward','charged-bm_mcts','charged-thr_v3_air_disabled']
+ fig,axes=plt.subplots(1,2,figsize=(9,3),layout='constrained')
+ for ax,suite in zip(axes,('nominal','stress')):
+  group=[next(r for r in e0 if r['suite']==suite and r['condition']==m) for m in e0names]
+  y=np.array([r['rate'] for r in group])*100
+  ax.barh(['THR','Forward','BM-MCTS-style','Ground-only THR'],y,color=[colors[i] for i in (0,3,2,4)])
+  ax.errorbar(y,range(4),xerr=[[100*(r['rate']-r['ci95'][0]) for r in group],[100*(r['ci95'][1]-r['rate']) for r in group]],fmt='none',ecolor='#303030',capsize=2)
+  ax.invert_yaxis();ax.set(xlim=(0,100),xlabel='Delivery success (%)',title=f"E0 {suite}: {group[0]['n']} matched bases")
+ for ext in ('pdf','svg','png'):fig.savefig(a.output/f'e0_delivery.{ext}',dpi=200)
+ plt.close(fig)
  print('Plots written to',a.output)
 if __name__=='__main__':main()

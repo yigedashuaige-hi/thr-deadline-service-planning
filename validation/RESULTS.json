@@ -12,5 +12,13 @@
   "plots": "E1 outcomes/compute and fixed-input Direct/Windows, PDF/SVG/PNG",
   "runtime_validation_environment": "original Ubuntu22.04.5/Python3.10.12 standard Docker",
   "recorded_analysis_validation_environment": "Python3.12,NumPy1.26.4; original estimates reproduced within1e-10",
-  "registered_matrices_match": true
+  "registered_matrices_match": true,
+  "raw_case_roundtrip": "All7methods for E1 base432; manifest/summary/resources/event/public-input/realized-hazard logical bytes identical",
+  "frozen_source_byte_equality": "E0:88 scientific/test files;E1:109 scientific/test files; all match original snapshots",
+  "pdfs": "ICAPS8pages/4figures;Supplement15pages;RAS11pages;all fonts embedded,no Type3,no undefined refs,no overfull",
+  "reproduction_docker": "Built isolated Python3.10.12 image; resolved packages in environment/requirements-lock.txt",
+  "clean_docker_statistics": "Original E0/E1 statistics and existing p90 bootstrap reproduced",
+  "clean_docker_tests": "62/62 original tests pass in a fresh source copy on3GiB ephemeral test filesystem",
+  "storage_note": "Original preformal guard test requires more than2GB free in its current working filesystem; no frozen assertion changed",
+  "clean_docker_plotting": "Data-driven E0/E1 and fixed-input PDF/SVG/PNG generated"
 }
