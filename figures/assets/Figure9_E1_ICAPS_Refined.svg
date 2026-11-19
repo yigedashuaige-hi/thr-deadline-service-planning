@@ -152,7 +152,7 @@ L -2.5 0
       </g>
      </g>
      <g id="text_8">
-      <text style="font-size: 8.3px; font-family: 'Liberation Sans'; text-anchor: end; fill: #273842" x="96.02" y="104.677962" transform="rotate(-0 96.02 104.677962)">TD-Astar-Windows</text>
+      <text style="font-size: 8.3px; font-family: 'Liberation Sans'; text-anchor: end; fill: #273842" x="96.02" y="104.677962" transform="rotate(-0 96.02 104.677962)">TD-A*-Windows</text>
      </g>
     </g>
     <g id="ytick_4">
@@ -162,7 +162,7 @@ L -2.5 0
       </g>
      </g>
      <g id="text_9">
-      <text style="font-size: 8.3px; font-family: 'Liberation Sans'; text-anchor: end; fill: #273842" x="96.02" y="126.847453" transform="rotate(-0 96.02 126.847453)">TD-Astar-Direct</text>
+      <text style="font-size: 8.3px; font-family: 'Liberation Sans'; text-anchor: end; fill: #273842" x="96.02" y="126.847453" transform="rotate(-0 96.02 126.847453)">TD-A*-Direct</text>
      </g>
     </g>
     <g id="ytick_5">
