@@ -4,6 +4,8 @@
 
 This repository accompanies **Departure-Window Compilation for Deadline–Service Ground–Air Rescue**. It contains the frozen algorithms, the computation-charged FAST simulator, E0/E1 generators and seeds, recorded outcomes and public observations, and the statistical and visualization tools used to study delivery, modal restoration and computation.
 
+[Paper](paper/ICAPS_Paper.pdf) · [Technical supplement](paper/Technical_Supplement.pdf) · [Evidence map](docs/PAPER_MAP.md)
+
 <p align="center"><img src="figures/assets/Figure2_THR_Architecture.png" width="760" alt="THR planning and feedback architecture"></p>
 
 ## Quick start
@@ -80,7 +82,7 @@ python3 -m experiments.run_missions --study e1 --suite degradation \
 python3 -m experiments.reproduce_timing --output outputs/timing
 ```
 
-For targeted execution, use `--base`, `--method` or `--limit` with the mission runner; the complete design is saved before execution. Recorded files stay in `data/`; new missions are written under `results/reproductions/`. Deterministic searches retain 3,000 expansions, BM-MCTS-style retains 256 simulations and depth 64, and all methods retain the 5 s decision guard and 64-macro episode ceiling. Full serial studies should be scheduled as CPU batch jobs; the released resource tables provide per-episode computation and memory measurements. The original4,608 E1 missions consumed 3.43 aggregate fresh-process hours on the recorded host.
+For targeted execution, use `--base`, `--method` or `--limit` with the mission runner; the complete design is saved before execution. Recorded files stay in `data/`; new missions are written under `results/reproductions/`. Deterministic searches retain 3,000 expansions, BM-MCTS-style retains 256 simulations and depth 64, and all methods retain the 5 s decision guard and 64-macro episode ceiling. Full serial studies should be scheduled as CPU batch jobs; the released resource tables provide per-episode computation and memory measurements. The original 4,608 E1 missions consumed 3.43 aggregate fresh-process hours on the recorded host.
 
 ## Inspect original execution and public forecasts
 
