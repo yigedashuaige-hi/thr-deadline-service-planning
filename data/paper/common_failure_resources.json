@@ -1,0 +1,52 @@
+[
+  {
+    "condition": "charged-thr_v3",
+    "n": 72,
+    "success": 0,
+    "reasons": {
+      "no_feasible_sequence_in_route_graph": 72
+    },
+    "calls": 72,
+    "expanded": 35308,
+    "simulations": 0,
+    "mean_planning_s": 0.118860179
+  },
+  {
+    "condition": "charged-forward",
+    "n": 72,
+    "success": 0,
+    "reasons": {
+      "no_feasible_sequence_in_route_graph": 11,
+      "planning_wall_time_cap": 36,
+      "forecast_horizon_insufficient": 25
+    },
+    "calls": 72,
+    "expanded": 13306,
+    "simulations": 0,
+    "mean_planning_s": 3.327705779527778
+  },
+  {
+    "condition": "charged-bm_mcts",
+    "n": 72,
+    "success": 0,
+    "reasons": {
+      "no_complete_sequence_sampled": 72
+    },
+    "calls": 72,
+    "expanded": 12904,
+    "simulations": 18432,
+    "mean_planning_s": 1.429594782375
+  },
+  {
+    "condition": "charged-thr_v3_air_disabled",
+    "n": 72,
+    "success": 0,
+    "reasons": {
+      "no_feasible_sequence_in_route_graph": 72
+    },
+    "calls": 72,
+    "expanded": 362,
+    "simulations": 0,
+    "mean_planning_s": 0.02301519809722222
+  }
+]

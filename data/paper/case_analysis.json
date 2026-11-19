@@ -1,0 +1,45 @@
+{
+  "n": 72,
+  "mandatory_merge_fire_cut": 72,
+  "one_call_no_execution": true,
+  "expanded_min": 5,
+  "expanded_max": 2272,
+  "cases": [
+    {
+      "category": "modal_restoration",
+      "candidates": 245,
+      "base": "paper1-thr-v3-adoption-v1/nominal/control/0006",
+      "selection": "lexicographically first canonical base among all matching paired records"
+    },
+    {
+      "category": "deadline_dispatch",
+      "candidates": 120,
+      "base": "paper1-thr-v3-adoption-v1/nominal/control/0006",
+      "selection": "lexicographically first canonical base among all matching paired records"
+    },
+    {
+      "category": "THR_only_delivery",
+      "candidates": 16,
+      "base": "paper1-thr-v3-adoption-v1/nominal/cross_modal/0002",
+      "selection": "lexicographically first canonical base among all matching paired records"
+    },
+    {
+      "category": "MCTS_only_delivery",
+      "candidates": 10,
+      "base": "paper1-thr-v3-adoption-v1/nominal/cross_modal/0015",
+      "selection": "lexicographically first canonical base among all matching paired records"
+    },
+    {
+      "category": "common_transition_failure",
+      "candidates": 72,
+      "base": "paper1-thr-v3-adoption-v1/stress/transition_constrained/0000",
+      "selection": "lexicographically first canonical base among all matching paired records"
+    },
+    {
+      "category": "THR_service_timeout",
+      "candidates": 1,
+      "base": "paper1-thr-v3-adoption-v1/stress/cross_modal/0043",
+      "selection": "lexicographically first canonical base among all matching paired records"
+    }
+  ]
+}

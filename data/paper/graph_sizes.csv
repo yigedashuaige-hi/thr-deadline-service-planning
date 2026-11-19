@@ -1,0 +1,7 @@
+scale,topology,vertices,arcs,bases
+1,ladder,13,23,96
+1,parallel,10,12,96
+2,ladder,19,37,72
+2,parallel,16,18,72
+3,ladder,25,51,72
+3,parallel,22,24,72

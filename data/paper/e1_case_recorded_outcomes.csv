@@ -1,0 +1,8 @@
+method,source_cell,success,termination,reason,end_time_s,delivery_time_s,deadline_s
+Forward,3024,False,DEADLINE_EXPIRED,dispatch_deadline,15.595953803,,18.0
+Ground-only-THR,3025,False,NOT_VIABLE,no_feasible_sequence_in_route_graph,0.196864186,,18.0
+THR-Full,3026,False,EXECUTION_FAILURE,transition_actuator_rejected,10.398120752,,18.0
+THR-Direct,3027,True,DELIVERY_SUCCESS,ground_stationary_service_confirmed,17.280753904,17.280744154,18.0
+TD-Astar-Direct,3028,True,DELIVERY_SUCCESS,ground_stationary_service_confirmed,17.25992371,17.259912818,18.0
+TD-Astar-Windows,3029,True,DELIVERY_SUCCESS,ground_stationary_service_confirmed,17.376286689,17.376274058,18.0
+BM-MCTS-style,3030,True,DELIVERY_SUCCESS,ground_stationary_service_confirmed,17.759638821,17.759628958,18.0

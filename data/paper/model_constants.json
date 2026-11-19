@@ -1,0 +1,22 @@
+{
+  "robot.ground_speed_mps": 1.5,
+  "robot.air_speed_mps": 5.0,
+  "robot.ground_accel_mps2": 2.0,
+  "robot.air_accel_mps2": 4.0,
+  "robot.vertical_speed_mps": 2.0,
+  "robot.vertical_accel_mps2": 3.0,
+  "robot.ground_power_w": 25.0,
+  "robot.air_power_w": 180.0,
+  "robot.transition_power_w": 210.0,
+  "robot.energy_capacity_j": 5000,
+  "robot.energy_reserve_j": 50.0,
+  "robot.footprint_m": 0.15,
+  "robot.cruise_altitude_m": 3.0,
+  "robot.integration_step_s": 0.1,
+  "robot.transition_failure_probability": 0.02,
+  "mission.delivery_hold_s": 0.5,
+  "mission.delivery_radius_m": 0.25,
+  "forecast.horizon_s": 60,
+  "forecast.sample_step_s": 0.5,
+  "forecast.issue_period_s": 1.0
+}

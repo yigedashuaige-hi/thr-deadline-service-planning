@@ -1,0 +1,2131 @@
+{
+  "status": "PHASE8C_ANALYZED",
+  "audit": {
+    "status": "ALL_RAW_CHECKED",
+    "cells": 4320,
+    "bases": 480,
+    "ledger_events": 8640,
+    "public_streams": 4320,
+    "physics_worlds": 0
+  },
+  "statistics": [
+    {
+      "suite": "nominal",
+      "condition": "charged-thr",
+      "n": 192,
+      "success": 115,
+      "rate": 0.5989583333333334,
+      "ci95": [
+        0.5283479854036718,
+        0.6656865169372833
+      ],
+      "call_latency_ms": {
+        "n": 682,
+        "mean": 951.7918921774193,
+        "p50": 275.38658699999996,
+        "p90": 3373.9578429999992,
+        "max": 5000.206105
+      },
+      "episode_planning_s": {
+        "n": 192,
+        "mean": 3.3808441170052084,
+        "p50": 2.9651919950000005,
+        "p90": 6.1549709124000005,
+        "max": 8.141015565
+      },
+      "episode_max_s": {
+        "n": 192,
+        "mean": 2.452260606375,
+        "p50": 2.0860475664999996,
+        "p90": 5.000092012700001,
+        "max": 5.000206105
+      },
+      "caps": 24,
+      "first_caps": 24,
+      "unknown": 24,
+      "state_caps": 0,
+      "peak_rss_kib": {
+        "n": 192,
+        "mean": 103256.41666666667,
+        "p50": 98062.0,
+        "p90": 129129.2,
+        "max": 182964
+      },
+      "reasons": {
+        "ground_stationary_service_confirmed": 115,
+        "planning_wall_time_cap": 24,
+        "no_feasible_sequence_in_route_graph": 49,
+        "transition_actuator_rejected": 4
+      }
+    },
+    {
+      "suite": "nominal",
+      "condition": "charged-thr_v2",
+      "n": 192,
+      "success": 147,
+      "rate": 0.765625,
+      "ci95": [
+        0.7008584118678447,
+        0.8199710417841921
+      ],
+      "call_latency_ms": {
+        "n": 779,
+        "mean": 48.39238826957638,
+        "p50": 53.884055,
+        "p90": 102.6581172,
+        "max": 158.319126
+      },
+      "episode_planning_s": {
+        "n": 192,
+        "mean": 0.19634203365625003,
+        "p50": 0.181794097,
+        "p90": 0.30978896819999996,
+        "max": 0.358841688
+      },
+      "episode_max_s": {
+        "n": 192,
+        "mean": 0.08900654959895833,
+        "p50": 0.0859061055,
+        "p90": 0.12756607870000003,
+        "max": 0.158319126
+      },
+      "caps": 0,
+      "first_caps": 0,
+      "unknown": 1,
+      "state_caps": 1,
+      "peak_rss_kib": {
+        "n": 192,
+        "mean": 102130.625,
+        "p50": 111586.0,
+        "p90": 128700.4,
+        "max": 177396
+      },
+      "reasons": {
+        "ground_stationary_service_confirmed": 147,
+        "state_limit_reached": 1,
+        "transition_actuator_rejected": 4,
+        "segment_timeout": 1,
+        "no_feasible_sequence_in_route_graph": 39
+      }
+    },
+    {
+      "suite": "nominal",
+      "condition": "charged-thr_v3",
+      "n": 192,
+      "success": 147,
+      "rate": 0.765625,
+      "ci95": [
+        0.7008584118678447,
+        0.8199710417841921
+      ],
+      "call_latency_ms": {
+        "n": 783,
+        "mean": 27.433779485312897,
+        "p50": 19.882707,
+        "p90": 59.60145840000002,
+        "max": 120.676985
+      },
+      "episode_planning_s": {
+        "n": 192,
+        "mean": 0.11187838196354168,
+        "p50": 0.1046116785,
+        "p90": 0.19697347140000002,
+        "max": 0.279506707
+      },
+      "episode_max_s": {
+        "n": 192,
+        "mean": 0.04783676424479166,
+        "p50": 0.041264289499999995,
+        "p90": 0.0834839819,
+        "max": 0.120676985
+      },
+      "caps": 0,
+      "first_caps": 0,
+      "unknown": 0,
+      "state_caps": 0,
+      "peak_rss_kib": {
+        "n": 192,
+        "mean": 102462.60416666667,
+        "p50": 111328.0,
+        "p90": 128846.40000000001,
+        "max": 178200
+      },
+      "reasons": {
+        "ground_stationary_service_confirmed": 147,
+        "no_feasible_sequence_in_route_graph": 41,
+        "transition_actuator_rejected": 4
+      }
+    },
+    {
+      "suite": "nominal",
+      "condition": "charged-forward",
+      "n": 192,
+      "success": 116,
+      "rate": 0.6041666666666666,
+      "ci95": [
+        0.5336024517148253,
+        0.6706443928546008
+      ],
+      "call_latency_ms": {
+        "n": 730,
+        "mean": 221.35204500410958,
+        "p50": 56.2831605,
+        "p90": 494.8572774000001,
+        "max": 2741.550368
+      },
+      "episode_planning_s": {
+        "n": 192,
+        "mean": 0.841598921109375,
+        "p50": 0.514174061,
+        "p90": 2.3921167027,
+        "max": 2.870478229
+      },
+      "episode_max_s": {
+        "n": 192,
+        "mean": 0.6039775555416667,
+        "p50": 0.2626521215,
+        "p90": 2.3357454594000018,
+        "max": 2.741550368
+      },
+      "caps": 0,
+      "first_caps": 0,
+      "unknown": 0,
+      "state_caps": 0,
+      "peak_rss_kib": {
+        "n": 192,
+        "mean": 100344.25,
+        "p50": 93138.0,
+        "p90": 129117.2,
+        "max": 178136
+      },
+      "reasons": {
+        "ground_stationary_service_confirmed": 116,
+        "dispatch_deadline": 29,
+        "transition_actuator_rejected": 1,
+        "no_feasible_sequence_in_route_graph": 46
+      }
+    },
+    {
+      "suite": "nominal",
+      "condition": "charged-bm_mcts",
+      "n": 192,
+      "success": 143,
+      "rate": 0.7447916666666666,
+      "ci95": [
+        0.6787410056577176,
+        0.8012390790804341
+      ],
+      "call_latency_ms": {
+        "n": 775,
+        "mean": 496.8188018903226,
+        "p50": 191.782429,
+        "p90": 1421.0362436000003,
+        "max": 2600.103994
+      },
+      "episode_planning_s": {
+        "n": 192,
+        "mean": 2.005388393046875,
+        "p50": 1.8625643840000001,
+        "p90": 4.173835562300001,
+        "max": 4.824838447
+      },
+      "episode_max_s": {
+        "n": 192,
+        "mean": 1.1628172047395833,
+        "p50": 1.1796088615,
+        "p90": 2.1085274561,
+        "max": 2.600103994
+      },
+      "caps": 0,
+      "first_caps": 0,
+      "unknown": 47,
+      "state_caps": 0,
+      "peak_rss_kib": {
+        "n": 192,
+        "mean": 102894.16666666667,
+        "p50": 112132.0,
+        "p90": 129054.8,
+        "max": 183724
+      },
+      "reasons": {
+        "ground_stationary_service_confirmed": 143,
+        "transition_actuator_rejected": 2,
+        "no_complete_sequence_sampled": 47
+      }
+    },
+    {
+      "suite": "nominal",
+      "condition": "charged-thr_v3_air_disabled",
+      "n": 192,
+      "success": 72,
+      "rate": 0.375,
+      "ci95": [
+        0.3096041840859204,
+        0.44529960243076816
+      ],
+      "call_latency_ms": {
+        "n": 416,
+        "mean": 17.160546235576923,
+        "p50": 13.452039500000001,
+        "p90": 36.630984999999995,
+        "max": 51.022383
+      },
+      "episode_planning_s": {
+        "n": 192,
+        "mean": 0.03718118351041667,
+        "p50": 0.0340549485,
+        "p90": 0.0987727358,
+        "max": 0.12270968799999998
+      },
+      "episode_max_s": {
+        "n": 192,
+        "mean": 0.022555084854166668,
+        "p50": 0.023941346500000002,
+        "p90": 0.0399209438,
+        "max": 0.051022383
+      },
+      "caps": 0,
+      "first_caps": 0,
+      "unknown": 0,
+      "state_caps": 0,
+      "peak_rss_kib": {
+        "n": 192,
+        "mean": 73250.02083333333,
+        "p50": 56758.0,
+        "p90": 124092.80000000003,
+        "max": 138420
+      },
+      "reasons": {
+        "ground_stationary_service_confirmed": 72,
+        "no_feasible_sequence_in_route_graph": 120
+      }
+    },
+    {
+      "suite": "nominal",
+      "condition": "charged-thr_v3_no_dominance",
+      "n": 192,
+      "success": 147,
+      "rate": 0.765625,
+      "ci95": [
+        0.7008584118678447,
+        0.8199710417841921
+      ],
+      "call_latency_ms": {
+        "n": 782,
+        "mean": 28.453747190537086,
+        "p50": 20.049401500000002,
+        "p90": 61.832787699999976,
+        "max": 157.090329
+      },
+      "episode_planning_s": {
+        "n": 192,
+        "mean": 0.11588974116145834,
+        "p50": 0.113082747,
+        "p90": 0.19606501910000002,
+        "max": 0.268354563
+      },
+      "episode_max_s": {
+        "n": 192,
+        "mean": 0.051821943890625,
+        "p50": 0.041661957,
+        "p90": 0.08856694840000001,
+        "max": 0.157090329
+      },
+      "caps": 0,
+      "first_caps": 0,
+      "unknown": 11,
+      "state_caps": 11,
+      "peak_rss_kib": {
+        "n": 192,
+        "mean": 104517.0625,
+        "p50": 112744.0,
+        "p90": 129257.2,
+        "max": 184572
+      },
+      "reasons": {
+        "ground_stationary_service_confirmed": 147,
+        "transition_actuator_rejected": 4,
+        "segment_timeout": 1,
+        "no_feasible_sequence_in_route_graph": 29,
+        "state_limit_reached": 11
+      }
+    },
+    {
+      "suite": "nominal",
+      "condition": "charged-thr_v3_no_bounds",
+      "n": 192,
+      "success": 148,
+      "rate": 0.7708333333333334,
+      "ci95": [
+        0.7064173963445911,
+        0.8246243995359172
+      ],
+      "call_latency_ms": {
+        "n": 782,
+        "mean": 39.64025314833759,
+        "p50": 37.6000765,
+        "p90": 79.7415225,
+        "max": 120.980218
+      },
+      "episode_planning_s": {
+        "n": 192,
+        "mean": 0.16145144771875,
+        "p50": 0.1673571935,
+        "p90": 0.2540233279,
+        "max": 0.292023105
+      },
+      "episode_max_s": {
+        "n": 192,
+        "mean": 0.06823366813020833,
+        "p50": 0.06569104449999999,
+        "p90": 0.089583301,
+        "max": 0.120980218
+      },
+      "caps": 0,
+      "first_caps": 0,
+      "unknown": 0,
+      "state_caps": 0,
+      "peak_rss_kib": {
+        "n": 192,
+        "mean": 104526.89583333333,
+        "p50": 112716.0,
+        "p90": 129235.2,
+        "max": 184664
+      },
+      "reasons": {
+        "ground_stationary_service_confirmed": 148,
+        "segment_timeout": 1,
+        "transition_actuator_rejected": 2,
+        "no_feasible_sequence_in_route_graph": 41
+      }
+    },
+    {
+      "suite": "nominal",
+      "condition": "charged-thr_v3_no_incumbent",
+      "n": 192,
+      "success": 151,
+      "rate": 0.7864583333333334,
+      "ci95": [
+        0.7231699067245106,
+        0.8385089158414115
+      ],
+      "call_latency_ms": {
+        "n": 791,
+        "mean": 40.744806629582804,
+        "p50": 27.371343,
+        "p90": 92.62088,
+        "max": 129.339911
+      },
+      "episode_planning_s": {
+        "n": 192,
+        "mean": 0.1678601148125,
+        "p50": 0.154071793,
+        "p90": 0.2981318624,
+        "max": 0.336766682
+      },
+      "episode_max_s": {
+        "n": 192,
+        "mean": 0.07233036577604167,
+        "p50": 0.0692415985,
+        "p90": 0.10834065350000001,
+        "max": 0.129339911
+      },
+      "caps": 0,
+      "first_caps": 0,
+      "unknown": 1,
+      "state_caps": 1,
+      "peak_rss_kib": {
+        "n": 192,
+        "mean": 105326.6875,
+        "p50": 112874.0,
+        "p90": 129298.0,
+        "max": 178672
+      },
+      "reasons": {
+        "ground_stationary_service_confirmed": 151,
+        "state_limit_reached": 1,
+        "transition_actuator_rejected": 1,
+        "no_feasible_sequence_in_route_graph": 39
+      }
+    },
+    {
+      "suite": "stress",
+      "condition": "charged-thr",
+      "n": 288,
+      "success": 134,
+      "rate": 0.4652777777777778,
+      "ci95": [
+        0.40850680049826754,
+        0.5229628403100732
+      ],
+      "call_latency_ms": {
+        "n": 831,
+        "mean": 1340.871204368231,
+        "p50": 605.137293,
+        "p90": 5000.090665,
+        "max": 5015.043165
+      },
+      "episode_planning_s": {
+        "n": 288,
+        "mean": 3.8689721209374994,
+        "p50": 4.055535017,
+        "p90": 6.958954552200001,
+        "max": 9.004048512999999
+      },
+      "episode_max_s": {
+        "n": 288,
+        "mean": 3.073009587920139,
+        "p50": 2.4872772115000004,
+        "p90": 5.000110508900001,
+        "max": 5.015043165
+      },
+      "caps": 96,
+      "first_caps": 96,
+      "unknown": 96,
+      "state_caps": 0,
+      "peak_rss_kib": {
+        "n": 288,
+        "mean": 143346.08333333334,
+        "p50": 111902.0,
+        "p90": 213994.00000000012,
+        "max": 348712
+      },
+      "reasons": {
+        "ground_stationary_service_confirmed": 134,
+        "planning_wall_time_cap": 96,
+        "no_feasible_sequence_in_route_graph": 49,
+        "transition_actuator_rejected": 9
+      }
+    },
+    {
+      "suite": "stress",
+      "condition": "charged-thr_v2",
+      "n": 288,
+      "success": 170,
+      "rate": 0.5902777777777778,
+      "ci95": [
+        0.5326550720136659,
+        0.6455238618846478
+      ],
+      "call_latency_ms": {
+        "n": 985,
+        "mean": 106.19007359086294,
+        "p50": 107.455918,
+        "p90": 231.61595680000002,
+        "max": 386.252681
+      },
+      "episode_planning_s": {
+        "n": 288,
+        "mean": 0.3631848003020834,
+        "p50": 0.3325238220000001,
+        "p90": 0.6196982104000001,
+        "max": 0.9450310699999999
+      },
+      "episode_max_s": {
+        "n": 288,
+        "mean": 0.18260381504861112,
+        "p50": 0.16366669499999997,
+        "p90": 0.3048635095,
+        "max": 0.386252681
+      },
+      "caps": 0,
+      "first_caps": 0,
+      "unknown": 42,
+      "state_caps": 42,
+      "peak_rss_kib": {
+        "n": 288,
+        "mean": 148988.38888888888,
+        "p50": 174892.0,
+        "p90": 241542.0,
+        "max": 323692
+      },
+      "reasons": {
+        "ground_stationary_service_confirmed": 170,
+        "state_limit_reached": 42,
+        "transition_actuator_rejected": 9,
+        "segment_timeout": 1,
+        "no_feasible_sequence_in_route_graph": 66
+      }
+    },
+    {
+      "suite": "stress",
+      "condition": "charged-thr_v3",
+      "n": 288,
+      "success": 211,
+      "rate": 0.7326388888888888,
+      "ci95": [
+        0.6787072582799692,
+        0.7804461483041475
+      ],
+      "call_latency_ms": {
+        "n": 1139,
+        "mean": 54.99782285338016,
+        "p50": 33.731336,
+        "p90": 123.6183716,
+        "max": 283.959591
+      },
+      "episode_planning_s": {
+        "n": 288,
+        "mean": 0.21750875079861112,
+        "p50": 0.17055026550000002,
+        "p90": 0.4080198215,
+        "max": 0.6370401520000001
+      },
+      "episode_max_s": {
+        "n": 288,
+        "mean": 0.09117699985069444,
+        "p50": 0.0799414695,
+        "p90": 0.17406077170000006,
+        "max": 0.283959591
+      },
+      "caps": 0,
+      "first_caps": 0,
+      "unknown": 0,
+      "state_caps": 0,
+      "peak_rss_kib": {
+        "n": 288,
+        "mean": 166605.55555555556,
+        "p50": 185152.0,
+        "p90": 242133.2,
+        "max": 334916
+      },
+      "reasons": {
+        "ground_stationary_service_confirmed": 211,
+        "transition_actuator_rejected": 4,
+        "segment_timeout": 1,
+        "no_feasible_sequence_in_route_graph": 72
+      }
+    },
+    {
+      "suite": "stress",
+      "condition": "charged-forward",
+      "n": 288,
+      "success": 106,
+      "rate": 0.3680555555555556,
+      "ci95": [
+        0.314433784701414,
+        0.42515085037028083
+      ],
+      "call_latency_ms": {
+        "n": 993,
+        "mean": 694.1650204360524,
+        "p50": 225.681989,
+        "p90": 1736.7609122000006,
+        "max": 5014.362035
+      },
+      "episode_planning_s": {
+        "n": 288,
+        "mean": 2.393423143378472,
+        "p50": 1.7611527445,
+        "p90": 5.005565145,
+        "max": 9.171394934
+      },
+      "episode_max_s": {
+        "n": 288,
+        "mean": 1.6736975051805556,
+        "p50": 1.1535420945,
+        "p90": 5.0053011028,
+        "max": 5.014362035
+      },
+      "caps": 48,
+      "first_caps": 48,
+      "unknown": 73,
+      "state_caps": 0,
+      "peak_rss_kib": {
+        "n": 288,
+        "mean": 154316.02777777778,
+        "p50": 136280.0,
+        "p90": 236601.20000000007,
+        "max": 334504
+      },
+      "reasons": {
+        "dispatch_deadline": 98,
+        "ground_stationary_service_confirmed": 106,
+        "planning_wall_time_cap": 48,
+        "no_feasible_sequence_in_route_graph": 11,
+        "forecast_horizon_insufficient": 25
+      }
+    },
+    {
+      "suite": "stress",
+      "condition": "charged-bm_mcts",
+      "n": 288,
+      "success": 209,
+      "rate": 0.7256944444444444,
+      "ci95": [
+        0.6714494580108422,
+        0.7739978767349428
+      ],
+      "call_latency_ms": {
+        "n": 1140,
+        "mean": 548.1244711807017,
+        "p50": 259.176462,
+        "p90": 1691.4975679000006,
+        "max": 4107.457312
+      },
+      "episode_planning_s": {
+        "n": 288,
+        "mean": 2.169659365090278,
+        "p50": 1.7297463335,
+        "p90": 4.646900500999999,
+        "max": 6.602364065
+      },
+      "episode_max_s": {
+        "n": 288,
+        "mean": 1.2388649766493056,
+        "p50": 0.897398159,
+        "p90": 2.5048543976,
+        "max": 4.107457311999999
+      },
+      "caps": 0,
+      "first_caps": 0,
+      "unknown": 72,
+      "state_caps": 0,
+      "peak_rss_kib": {
+        "n": 288,
+        "mean": 169146.72222222222,
+        "p50": 185008.0,
+        "p90": 241804.4,
+        "max": 368976
+      },
+      "reasons": {
+        "ground_stationary_service_confirmed": 209,
+        "transition_actuator_rejected": 7,
+        "no_complete_sequence_sampled": 72
+      }
+    },
+    {
+      "suite": "stress",
+      "condition": "charged-thr_v3_air_disabled",
+      "n": 288,
+      "success": 41,
+      "rate": 0.1423611111111111,
+      "ci95": [
+        0.10670444822548453,
+        0.18743285210042515
+      ],
+      "call_latency_ms": {
+        "n": 445,
+        "mean": 20.812755892134835,
+        "p50": 9.838891,
+        "p90": 56.26641360000001,
+        "max": 121.141995
+      },
+      "episode_planning_s": {
+        "n": 288,
+        "mean": 0.032158598513888886,
+        "p50": 0.008136808499999999,
+        "p90": 0.08070905530000001,
+        "max": 0.424219352
+      },
+      "episode_max_s": {
+        "n": 288,
+        "mean": 0.019753876864583336,
+        "p50": 0.008136808499999999,
+        "p90": 0.056562655100000005,
+        "max": 0.12114199499999999
+      },
+      "caps": 0,
+      "first_caps": 0,
+      "unknown": 0,
+      "state_caps": 0,
+      "peak_rss_kib": {
+        "n": 288,
+        "mean": 87253.125,
+        "p50": 74958.0,
+        "p90": 127861.60000000011,
+        "max": 334684
+      },
+      "reasons": {
+        "no_feasible_sequence_in_route_graph": 247,
+        "ground_stationary_service_confirmed": 41
+      }
+    },
+    {
+      "suite": "stress",
+      "condition": "charged-thr_v3_no_dominance",
+      "n": 288,
+      "success": 209,
+      "rate": 0.7256944444444444,
+      "ci95": [
+        0.6714494580108422,
+        0.7739978767349428
+      ],
+      "call_latency_ms": {
+        "n": 1129,
+        "mean": 58.57494520637733,
+        "p50": 34.402693,
+        "p90": 132.26646460000003,
+        "max": 349.795287
+      },
+      "episode_planning_s": {
+        "n": 288,
+        "mean": 0.22962192061805556,
+        "p50": 0.1915213965,
+        "p90": 0.4261864466,
+        "max": 0.7287328870000002
+      },
+      "episode_max_s": {
+        "n": 288,
+        "mean": 0.10015352713888889,
+        "p50": 0.079971494,
+        "p90": 0.20745359690000006,
+        "max": 0.34979528699999995
+      },
+      "caps": 0,
+      "first_caps": 0,
+      "unknown": 36,
+      "state_caps": 36,
+      "peak_rss_kib": {
+        "n": 288,
+        "mean": 166187.84722222222,
+        "p50": 185012.0,
+        "p90": 242205.2,
+        "max": 334576
+      },
+      "reasons": {
+        "transition_actuator_rejected": 6,
+        "ground_stationary_service_confirmed": 209,
+        "segment_timeout": 1,
+        "no_feasible_sequence_in_route_graph": 36,
+        "state_limit_reached": 36
+      }
+    },
+    {
+      "suite": "stress",
+      "condition": "charged-thr_v3_no_bounds",
+      "n": 288,
+      "success": 210,
+      "rate": 0.7291666666666666,
+      "ci95": [
+        0.6750764239941186,
+        0.777223946670832
+      ],
+      "call_latency_ms": {
+        "n": 1133,
+        "mean": 94.43486008826126,
+        "p50": 95.569896,
+        "p90": 199.48023700000007,
+        "max": 346.160359
+      },
+      "episode_planning_s": {
+        "n": 288,
+        "mean": 0.37150936277777774,
+        "p50": 0.34448327500000003,
+        "p90": 0.6702944820000001,
+        "max": 0.8984492149999999
+      },
+      "episode_max_s": {
+        "n": 288,
+        "mean": 0.15424423112847221,
+        "p50": 0.1429312645,
+        "p90": 0.23952480200000006,
+        "max": 0.34616035900000003
+      },
+      "caps": 0,
+      "first_caps": 0,
+      "unknown": 6,
+      "state_caps": 6,
+      "peak_rss_kib": {
+        "n": 288,
+        "mean": 166214.90277777778,
+        "p50": 185210.0,
+        "p90": 242171.2,
+        "max": 334880
+      },
+      "reasons": {
+        "ground_stationary_service_confirmed": 210,
+        "transition_actuator_rejected": 6,
+        "no_feasible_sequence_in_route_graph": 66,
+        "state_limit_reached": 6
+      }
+    },
+    {
+      "suite": "stress",
+      "condition": "charged-thr_v3_no_incumbent",
+      "n": 288,
+      "success": 185,
+      "rate": 0.6423611111111112,
+      "ci95": [
+        0.5854649551961857,
+        0.6955095174896173
+      ],
+      "call_latency_ms": {
+        "n": 1043,
+        "mean": 73.45837728667306,
+        "p50": 38.193166,
+        "p90": 175.83470360000004,
+        "max": 302.968419
+      },
+      "episode_planning_s": {
+        "n": 288,
+        "mean": 0.26603155385416666,
+        "p50": 0.214340252,
+        "p90": 0.5048132248,
+        "max": 0.7643692930000001
+      },
+      "episode_max_s": {
+        "n": 288,
+        "mean": 0.12499550655555557,
+        "p50": 0.12117059250000001,
+        "p90": 0.2211600817,
+        "max": 0.302968419
+      },
+      "caps": 0,
+      "first_caps": 0,
+      "unknown": 26,
+      "state_caps": 26,
+      "peak_rss_kib": {
+        "n": 288,
+        "mean": 156019.34722222222,
+        "p50": 177234.0,
+        "p90": 242217.6,
+        "max": 324160
+      },
+      "reasons": {
+        "ground_stationary_service_confirmed": 185,
+        "transition_actuator_rejected": 5,
+        "state_limit_reached": 26,
+        "no_feasible_sequence_in_route_graph": 72
+      }
+    }
+  ],
+  "contrasts": [
+    {
+      "suite": "nominal",
+      "left": "charged-thr_v3",
+      "right": "charged-thr",
+      "n": 192,
+      "both_success": 110,
+      "left_only": 37,
+      "right_only": 5,
+      "neither": 40,
+      "exact_p": null,
+      "primary": false,
+      "estimates": {
+        "success": {
+          "mean": 0.16666666666666666,
+          "ci95": [
+            0.109375,
+            0.22395833333333334
+          ]
+        },
+        "state_caps": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "unknown": {
+          "mean": -0.125,
+          "ci95": [
+            -0.16666666666666666,
+            -0.08333333333333333
+          ]
+        },
+        "caps": {
+          "mean": -0.125,
+          "ci95": [
+            -0.16666666666666666,
+            -0.08333333333333333
+          ]
+        },
+        "planning_s": {
+          "mean": -3.2689657350416668,
+          "ci95": [
+            -3.534177509137498,
+            -3.007315227457683
+          ]
+        },
+        "energy_j": {
+          "mean": 22.56271307806914,
+          "ci95": [
+            -67.82666054283379,
+            114.2305848905481
+          ]
+        },
+        "paid_s": {
+          "mean": -3.2659540328281254,
+          "ci95": [
+            -3.530097885664714,
+            -3.0046783181381507
+          ]
+        },
+        "expanded": {
+          "mean": -669.6614583333334,
+          "ci95": [
+            -751.9013020833333,
+            -587.7028645833334
+          ]
+        },
+        "transitions": {
+          "mean": 0.046875,
+          "ci95": [
+            -0.046875,
+            0.140625
+          ]
+        }
+      }
+    },
+    {
+      "suite": "nominal",
+      "left": "charged-thr_v3",
+      "right": "charged-thr_v2",
+      "n": 192,
+      "both_success": 141,
+      "left_only": 6,
+      "right_only": 6,
+      "neither": 39,
+      "exact_p": null,
+      "primary": false,
+      "estimates": {
+        "success": {
+          "mean": 0.0,
+          "ci95": [
+            -0.036458333333333336,
+            0.036458333333333336
+          ]
+        },
+        "state_caps": {
+          "mean": -0.005208333333333333,
+          "ci95": [
+            -0.015625,
+            0.0
+          ]
+        },
+        "unknown": {
+          "mean": -0.005208333333333333,
+          "ci95": [
+            -0.015625,
+            0.0
+          ]
+        },
+        "caps": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "planning_s": {
+          "mean": -0.08446365169270832,
+          "ci95": [
+            -0.08815558356914069,
+            -0.08069397412643234
+          ]
+        },
+        "energy_j": {
+          "mean": -4.255471760943268,
+          "ci95": [
+            -45.78774333700103,
+            35.22337084085494
+          ]
+        },
+        "paid_s": {
+          "mean": -0.08199183127083333,
+          "ci95": [
+            -0.08605201886979165,
+            -0.07777926999205732
+          ]
+        },
+        "expanded": {
+          "mean": -1236.1927083333333,
+          "ci95": [
+            -1374.051171875,
+            -1097.2009114583334
+          ]
+        },
+        "transitions": {
+          "mean": 0.005208333333333333,
+          "ci95": [
+            -0.036458333333333336,
+            0.052083333333333336
+          ]
+        }
+      }
+    },
+    {
+      "suite": "nominal",
+      "left": "charged-thr_v3",
+      "right": "charged-forward",
+      "n": 192,
+      "both_success": 115,
+      "left_only": 32,
+      "right_only": 1,
+      "neither": 44,
+      "exact_p": 7.916241884231567e-09,
+      "primary": true,
+      "estimates": {
+        "success": {
+          "mean": 0.16145833333333334,
+          "ci95": [
+            0.109375,
+            0.21354166666666666
+          ]
+        },
+        "state_caps": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "unknown": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "caps": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "planning_s": {
+          "mean": -0.7297205391458332,
+          "ci95": [
+            -0.7463285736501305,
+            -0.7123934808152341
+          ]
+        },
+        "energy_j": {
+          "mean": 238.72931464617295,
+          "ci95": [
+            153.0530324849163,
+            329.4346054403388
+          ]
+        },
+        "paid_s": {
+          "mean": -0.7278329955052083,
+          "ci95": [
+            -0.7447149914490886,
+            -0.7103471467996091
+          ]
+        },
+        "expanded": {
+          "mean": -71.66145833333333,
+          "ci95": [
+            -87.41145833333333,
+            -55.09856770833334
+          ]
+        },
+        "transitions": {
+          "mean": 0.28125,
+          "ci95": [
+            0.1875,
+            0.3802083333333333
+          ]
+        }
+      },
+      "holm_p": 7.916241884231567e-09
+    },
+    {
+      "suite": "nominal",
+      "left": "charged-thr_v3",
+      "right": "charged-bm_mcts",
+      "n": 192,
+      "both_success": 138,
+      "left_only": 9,
+      "right_only": 5,
+      "neither": 40,
+      "exact_p": null,
+      "primary": false,
+      "estimates": {
+        "success": {
+          "mean": 0.020833333333333332,
+          "ci95": [
+            -0.015625,
+            0.057291666666666664
+          ]
+        },
+        "state_caps": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "unknown": {
+          "mean": -0.24479166666666666,
+          "ci95": [
+            -0.25,
+            -0.234375
+          ]
+        },
+        "caps": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "planning_s": {
+          "mean": -1.8935100110833334,
+          "ci95": [
+            -2.0454626517988284,
+            -1.7407404420260417
+          ]
+        },
+        "energy_j": {
+          "mean": -76.72123418529956,
+          "ci95": [
+            -137.10731973018733,
+            -15.70205529389436
+          ]
+        },
+        "paid_s": {
+          "mean": -1.892229461401042,
+          "ci95": [
+            -2.04395313627526,
+            -1.739940142466016
+          ]
+        },
+        "expanded": {
+          "mean": -325.6927083333333,
+          "ci95": [
+            -355.65651041666666,
+            -294.8944010416667
+          ]
+        },
+        "transitions": {
+          "mean": -0.020833333333333332,
+          "ci95": [
+            -0.08854166666666667,
+            0.046875
+          ]
+        }
+      }
+    },
+    {
+      "suite": "nominal",
+      "left": "charged-thr_v3",
+      "right": "charged-thr_v3_air_disabled",
+      "n": 192,
+      "both_success": 72,
+      "left_only": 75,
+      "right_only": 0,
+      "neither": 45,
+      "exact_p": 5.293955920339377e-23,
+      "primary": true,
+      "estimates": {
+        "success": {
+          "mean": 0.390625,
+          "ci95": [
+            0.3385416666666667,
+            0.4427083333333333
+          ]
+        },
+        "state_caps": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "unknown": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "caps": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "planning_s": {
+          "mean": 0.074697198453125,
+          "ci95": [
+            0.06936618293111976,
+            0.08041810075364586
+          ]
+        },
+        "energy_j": {
+          "mean": 825.3700561736117,
+          "ci95": [
+            723.9331327821035,
+            931.4764060832595
+          ]
+        },
+        "paid_s": {
+          "mean": 0.08049966884895833,
+          "ci95": [
+            0.07451898284466148,
+            0.08684771625781253
+          ]
+        },
+        "expanded": {
+          "mean": 79.828125,
+          "ci95": [
+            64.145703125,
+            96.46979166666665
+          ]
+        },
+        "transitions": {
+          "mean": 0.8229166666666666,
+          "ci95": [
+            0.7239583333333334,
+            0.9270833333333334
+          ]
+        }
+      },
+      "holm_p": 1.5881867761018131e-22
+    },
+    {
+      "suite": "nominal",
+      "left": "charged-thr_v3",
+      "right": "charged-thr_v3_no_dominance",
+      "n": 192,
+      "both_success": 141,
+      "left_only": 6,
+      "right_only": 6,
+      "neither": 39,
+      "exact_p": null,
+      "primary": false,
+      "estimates": {
+        "success": {
+          "mean": 0.0,
+          "ci95": [
+            -0.036458333333333336,
+            0.03125
+          ]
+        },
+        "state_caps": {
+          "mean": -0.057291666666666664,
+          "ci95": [
+            -0.08854166666666667,
+            -0.03125
+          ]
+        },
+        "unknown": {
+          "mean": -0.057291666666666664,
+          "ci95": [
+            -0.08854166666666667,
+            -0.03125
+          ]
+        },
+        "caps": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "planning_s": {
+          "mean": -0.004011359197916667,
+          "ci95": [
+            -0.006385310125781254,
+            -0.00169031391588542
+          ]
+        },
+        "energy_j": {
+          "mean": 14.069357157995825,
+          "ci95": [
+            -32.150283861142746,
+            63.44200090672263
+          ]
+        },
+        "paid_s": {
+          "mean": -0.006080756989583335,
+          "ci95": [
+            -0.009272678010807292,
+            -0.002988328974609378
+          ]
+        },
+        "expanded": {
+          "mean": -202.11979166666666,
+          "ci95": [
+            -272.371875,
+            -135.19765625
+          ]
+        },
+        "transitions": {
+          "mean": 0.015625,
+          "ci95": [
+            -0.03125,
+            0.0625
+          ]
+        }
+      }
+    },
+    {
+      "suite": "nominal",
+      "left": "charged-thr_v3",
+      "right": "charged-thr_v3_no_bounds",
+      "n": 192,
+      "both_success": 142,
+      "left_only": 5,
+      "right_only": 6,
+      "neither": 39,
+      "exact_p": null,
+      "primary": false,
+      "estimates": {
+        "success": {
+          "mean": -0.005208333333333333,
+          "ci95": [
+            -0.036458333333333336,
+            0.026041666666666668
+          ]
+        },
+        "state_caps": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "unknown": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "caps": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "planning_s": {
+          "mean": -0.04957306575520833,
+          "ci95": [
+            -0.05414288305182294,
+            -0.045016634108984384
+          ]
+        },
+        "energy_j": {
+          "mean": -1.2176425461346316,
+          "ci95": [
+            -42.64074630974176,
+            41.3645081314658
+          ]
+        },
+        "paid_s": {
+          "mean": -0.05124755722395833,
+          "ci95": [
+            -0.056208185845052064,
+            -0.04629824897122396
+          ]
+        },
+        "expanded": {
+          "mean": -89.93229166666667,
+          "ci95": [
+            -99.34375,
+            -78.983984375
+          ]
+        },
+        "transitions": {
+          "mean": 0.0,
+          "ci95": [
+            -0.041666666666666664,
+            0.041666666666666664
+          ]
+        }
+      }
+    },
+    {
+      "suite": "nominal",
+      "left": "charged-thr_v3",
+      "right": "charged-thr_v3_no_incumbent",
+      "n": 192,
+      "both_success": 145,
+      "left_only": 2,
+      "right_only": 6,
+      "neither": 39,
+      "exact_p": null,
+      "primary": false,
+      "estimates": {
+        "success": {
+          "mean": -0.020833333333333332,
+          "ci95": [
+            -0.052083333333333336,
+            0.005208333333333333
+          ]
+        },
+        "state_caps": {
+          "mean": -0.005208333333333333,
+          "ci95": [
+            -0.015625,
+            0.0
+          ]
+        },
+        "unknown": {
+          "mean": -0.005208333333333333,
+          "ci95": [
+            -0.015625,
+            0.0
+          ]
+        },
+        "caps": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "planning_s": {
+          "mean": -0.055981732848958334,
+          "ci95": [
+            -0.061255812404557276,
+            -0.05061454348789061
+          ]
+        },
+        "energy_j": {
+          "mean": -27.225877237161722,
+          "ci95": [
+            -60.434732492798744,
+            -2.395883911548997
+          ]
+        },
+        "paid_s": {
+          "mean": -0.05758083001041667,
+          "ci95": [
+            -0.06300014735716145,
+            -0.051967675185807256
+          ]
+        },
+        "expanded": {
+          "mean": -1082.7760416666667,
+          "ci95": [
+            -1240.8178385416666,
+            -923.707421875
+          ]
+        },
+        "transitions": {
+          "mean": -0.026041666666666668,
+          "ci95": [
+            -0.057291666666666664,
+            0.0
+          ]
+        }
+      }
+    },
+    {
+      "suite": "stress",
+      "left": "charged-thr_v3",
+      "right": "charged-thr",
+      "n": 288,
+      "both_success": 129,
+      "left_only": 82,
+      "right_only": 5,
+      "neither": 72,
+      "exact_p": null,
+      "primary": false,
+      "estimates": {
+        "success": {
+          "mean": 0.2673611111111111,
+          "ci95": [
+            0.22569444444444445,
+            0.3055555555555556
+          ]
+        },
+        "state_caps": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "unknown": {
+          "mean": -0.3333333333333333,
+          "ci95": [
+            -0.3715277777777778,
+            -0.2951388888888889
+          ]
+        },
+        "caps": {
+          "mean": -0.3333333333333333,
+          "ci95": [
+            -0.3715277777777778,
+            -0.2951388888888889
+          ]
+        },
+        "planning_s": {
+          "mean": -3.6514633701388894,
+          "ci95": [
+            -3.8527493194739573,
+            -3.445349016844444
+          ]
+        },
+        "energy_j": {
+          "mean": 504.3206702022857,
+          "ci95": [
+            394.38732172179556,
+            613.1844660311473
+          ]
+        },
+        "paid_s": {
+          "mean": -3.6426568082916666,
+          "ci95": [
+            -3.8436731847716166,
+            -3.436696743593056
+          ]
+        },
+        "expanded": {
+          "mean": -383.5798611111111,
+          "ci95": [
+            -448.93151041666664,
+            -317.20000000000005
+          ]
+        },
+        "transitions": {
+          "mean": 0.3541666666666667,
+          "ci95": [
+            0.2777777777777778,
+            0.4305555555555556
+          ]
+        }
+      }
+    },
+    {
+      "suite": "stress",
+      "left": "charged-thr_v3",
+      "right": "charged-thr_v2",
+      "n": 288,
+      "both_success": 166,
+      "left_only": 45,
+      "right_only": 4,
+      "neither": 73,
+      "exact_p": 8.225455871979648e-10,
+      "primary": true,
+      "estimates": {
+        "success": {
+          "mean": 0.1423611111111111,
+          "ci95": [
+            0.10416666666666667,
+            0.18055555555555555
+          ]
+        },
+        "state_caps": {
+          "mean": -0.14583333333333334,
+          "ci95": [
+            -0.18055555555555555,
+            -0.1111111111111111
+          ]
+        },
+        "unknown": {
+          "mean": -0.14583333333333334,
+          "ci95": [
+            -0.18055555555555555,
+            -0.1111111111111111
+          ]
+        },
+        "caps": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "planning_s": {
+          "mean": -0.14567604950347224,
+          "ci95": [
+            -0.16228867481866316,
+            -0.12891852672343757
+          ]
+        },
+        "energy_j": {
+          "mean": 284.19028704418906,
+          "ci95": [
+            193.89682661313984,
+            377.304067885461
+          ]
+        },
+        "paid_s": {
+          "mean": -0.13911150343402778,
+          "ci95": [
+            -0.15656540327230906,
+            -0.12166522169878476
+          ]
+        },
+        "expanded": {
+          "mean": -1456.65625,
+          "ci95": [
+            -1560.0355034722222,
+            -1352.0480034722223
+          ]
+        },
+        "transitions": {
+          "mean": 0.14930555555555555,
+          "ci95": [
+            0.09375,
+            0.2048611111111111
+          ]
+        }
+      },
+      "holm_p": 1.6450911743959296e-09
+    },
+    {
+      "suite": "stress",
+      "left": "charged-thr_v3",
+      "right": "charged-forward",
+      "n": 288,
+      "both_success": 104,
+      "left_only": 107,
+      "right_only": 2,
+      "neither": 75,
+      "exact_p": null,
+      "primary": false,
+      "estimates": {
+        "success": {
+          "mean": 0.3645833333333333,
+          "ci95": [
+            0.3194444444444444,
+            0.4097222222222222
+          ]
+        },
+        "state_caps": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "unknown": {
+          "mean": -0.2534722222222222,
+          "ci95": [
+            -0.2777777777777778,
+            -0.22916666666666666
+          ]
+        },
+        "caps": {
+          "mean": -0.16666666666666666,
+          "ci95": [
+            -0.1875,
+            -0.14583333333333334
+          ]
+        },
+        "planning_s": {
+          "mean": -2.1759143925798607,
+          "ci95": [
+            -2.2572835460600693,
+            -2.0948696096370654
+          ]
+        },
+        "energy_j": {
+          "mean": 894.8794066900937,
+          "ci95": [
+            778.079407623035,
+            1010.2676286600546
+          ]
+        },
+        "paid_s": {
+          "mean": -2.171248925364583,
+          "ci95": [
+            -2.25241130846224,
+            -2.0901913063500874
+          ]
+        },
+        "expanded": {
+          "mean": -34.12152777777778,
+          "ci95": [
+            -70.63315972222222,
+            2.959027777777768
+          ]
+        },
+        "transitions": {
+          "mean": 0.6770833333333334,
+          "ci95": [
+            0.6006944444444444,
+            0.7569444444444444
+          ]
+        }
+      }
+    },
+    {
+      "suite": "stress",
+      "left": "charged-thr_v3",
+      "right": "charged-bm_mcts",
+      "n": 288,
+      "both_success": 204,
+      "left_only": 7,
+      "right_only": 5,
+      "neither": 72,
+      "exact_p": null,
+      "primary": false,
+      "estimates": {
+        "success": {
+          "mean": 0.006944444444444444,
+          "ci95": [
+            -0.017361111111111112,
+            0.03125
+          ]
+        },
+        "state_caps": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "unknown": {
+          "mean": -0.25,
+          "ci95": [
+            -0.25,
+            -0.25
+          ]
+        },
+        "caps": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "planning_s": {
+          "mean": -1.9521506142916667,
+          "ci95": [
+            -2.0835871732356783,
+            -1.816181562985331
+          ]
+        },
+        "energy_j": {
+          "mean": -152.9787251261033,
+          "ci95": [
+            -210.47637594182473,
+            -95.50565311950159
+          ]
+        },
+        "paid_s": {
+          "mean": -1.9504515986006945,
+          "ci95": [
+            -2.0817558088078125,
+            -1.8146332521859392
+          ]
+        },
+        "expanded": {
+          "mean": -107.51736111111111,
+          "ci95": [
+            -142.2995659722222,
+            -73.68385416666666
+          ]
+        },
+        "transitions": {
+          "mean": -0.024305555555555556,
+          "ci95": [
+            -0.06944444444444445,
+            0.020833333333333332
+          ]
+        }
+      }
+    },
+    {
+      "suite": "stress",
+      "left": "charged-thr_v3",
+      "right": "charged-thr_v3_air_disabled",
+      "n": 288,
+      "both_success": 41,
+      "left_only": 170,
+      "right_only": 0,
+      "neither": 77,
+      "exact_p": null,
+      "primary": false,
+      "estimates": {
+        "success": {
+          "mean": 0.5902777777777778,
+          "ci95": [
+            0.5520833333333334,
+            0.6284722222222222
+          ]
+        },
+        "state_caps": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "unknown": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "caps": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "planning_s": {
+          "mean": 0.1853501522847222,
+          "ci95": [
+            0.17263426819678823,
+            0.19779493600217019
+          ]
+        },
+        "energy_j": {
+          "mean": 1878.9982239590624,
+          "ci95": [
+            1765.8147841722878,
+            1989.8715822288575
+          ]
+        },
+        "paid_s": {
+          "mean": 0.2019502897951389,
+          "ci95": [
+            0.1885510169936633,
+            0.21491756110234378
+          ]
+        },
+        "expanded": {
+          "mean": 198.32638888888889,
+          "ci95": [
+            166.60746527777778,
+            230.62178819444443
+          ]
+        },
+        "transitions": {
+          "mean": 1.1979166666666667,
+          "ci95": [
+            1.125,
+            1.2708333333333333
+          ]
+        }
+      }
+    },
+    {
+      "suite": "stress",
+      "left": "charged-thr_v3",
+      "right": "charged-thr_v3_no_dominance",
+      "n": 288,
+      "both_success": 204,
+      "left_only": 7,
+      "right_only": 5,
+      "neither": 72,
+      "exact_p": null,
+      "primary": false,
+      "estimates": {
+        "success": {
+          "mean": 0.006944444444444444,
+          "ci95": [
+            -0.017361111111111112,
+            0.03125
+          ]
+        },
+        "state_caps": {
+          "mean": -0.125,
+          "ci95": [
+            -0.1527777777777778,
+            -0.09722222222222222
+          ]
+        },
+        "unknown": {
+          "mean": -0.125,
+          "ci95": [
+            -0.1527777777777778,
+            -0.09722222222222222
+          ]
+        },
+        "caps": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "planning_s": {
+          "mean": -0.012113169819444443,
+          "ci95": [
+            -0.01462941256440972,
+            -0.009516670378819446
+          ]
+        },
+        "energy_j": {
+          "mean": 38.03054416269212,
+          "ci95": [
+            -7.5008031970513676,
+            89.74412638225927
+          ]
+        },
+        "paid_s": {
+          "mean": -0.01252644445138889,
+          "ci95": [
+            -0.015388945175434023,
+            -0.00946941519236111
+          ]
+        },
+        "expanded": {
+          "mean": -316.41319444444446,
+          "ci95": [
+            -380.6495659722222,
+            -254.03498263888895
+          ]
+        },
+        "transitions": {
+          "mean": 0.020833333333333332,
+          "ci95": [
+            -0.013888888888888888,
+            0.05555555555555555
+          ]
+        }
+      }
+    },
+    {
+      "suite": "stress",
+      "left": "charged-thr_v3",
+      "right": "charged-thr_v3_no_bounds",
+      "n": 288,
+      "both_success": 205,
+      "left_only": 6,
+      "right_only": 5,
+      "neither": 72,
+      "exact_p": null,
+      "primary": false,
+      "estimates": {
+        "success": {
+          "mean": 0.003472222222222222,
+          "ci95": [
+            -0.017361111111111112,
+            0.024305555555555556
+          ]
+        },
+        "state_caps": {
+          "mean": -0.020833333333333332,
+          "ci95": [
+            -0.034722222222222224,
+            -0.006944444444444444
+          ]
+        },
+        "unknown": {
+          "mean": -0.020833333333333332,
+          "ci95": [
+            -0.034722222222222224,
+            -0.006944444444444444
+          ]
+        },
+        "caps": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "planning_s": {
+          "mean": -0.15400061197916667,
+          "ci95": [
+            -0.16278105350538202,
+            -0.14554516607248272
+          ]
+        },
+        "energy_j": {
+          "mean": 14.325761311777178,
+          "ci95": [
+            -32.52473456368825,
+            67.69796390082575
+          ]
+        },
+        "paid_s": {
+          "mean": -0.15513388944444442,
+          "ci95": [
+            -0.16415311125529514,
+            -0.14639963059522565
+          ]
+        },
+        "expanded": {
+          "mean": -419.66319444444446,
+          "ci95": [
+            -436.5143229166667,
+            -402.24991319444445
+          ]
+        },
+        "transitions": {
+          "mean": 0.010416666666666666,
+          "ci95": [
+            -0.024305555555555556,
+            0.04861111111111111
+          ]
+        }
+      }
+    },
+    {
+      "suite": "stress",
+      "left": "charged-thr_v3",
+      "right": "charged-thr_v3_no_incumbent",
+      "n": 288,
+      "both_success": 180,
+      "left_only": 31,
+      "right_only": 5,
+      "neither": 72,
+      "exact_p": null,
+      "primary": false,
+      "estimates": {
+        "success": {
+          "mean": 0.09027777777777778,
+          "ci95": [
+            0.05555555555555555,
+            0.125
+          ]
+        },
+        "state_caps": {
+          "mean": -0.09027777777777778,
+          "ci95": [
+            -0.11805555555555555,
+            -0.0625
+          ]
+        },
+        "unknown": {
+          "mean": -0.09027777777777778,
+          "ci95": [
+            -0.11805555555555555,
+            -0.0625
+          ]
+        },
+        "caps": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "planning_s": {
+          "mean": -0.04852280305555555,
+          "ci95": [
+            -0.06046774056762154,
+            -0.03643783865798608
+          ]
+        },
+        "energy_j": {
+          "mean": 206.68091450040245,
+          "ci95": [
+            127.4812894173213,
+            290.518811922606
+          ]
+        },
+        "paid_s": {
+          "mean": -0.04652719272916666,
+          "ci95": [
+            -0.05862903456076386,
+            -0.034182905209027795
+          ]
+        },
+        "expanded": {
+          "mean": -1044.5034722222222,
+          "ci95": [
+            -1171.3086805555556,
+            -919.1189236111112
+          ]
+        },
+        "transitions": {
+          "mean": 0.09027777777777778,
+          "ci95": [
+            0.04513888888888889,
+            0.1388888888888889
+          ]
+        }
+      }
+    }
+  ],
+  "numpy": "1.26.4"
+}

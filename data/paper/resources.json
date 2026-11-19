@@ -1,0 +1,302 @@
+{
+  "label": "POSTHOC_DESCRIPTIVE_NO_NEW_TEST_OR_RUN",
+  "records": [
+    {
+      "suite": "nominal",
+      "condition": "charged-thr_v3",
+      "method": "THR",
+      "first_ACTION": 156,
+      "episodes": 192,
+      "calls": 783,
+      "executions": 742,
+      "zero_duration_execution": 4,
+      "later_NOT_VIABLE": 5,
+      "first_NOT_VIABLE": 36,
+      "metrics": {
+        "slack_ratio": {
+          "n": 783,
+          "p50": 0.0010468290765063776,
+          "p90": 0.00219944423386821,
+          "max": 0.00570567741455021
+        },
+        "nominal_macro_budget_ratio": {
+          "n": 742,
+          "p50": 0.004934094014650626,
+          "p90": 0.023521441839350267,
+          "max": 0.08533151444915926
+        },
+        "actual_macro_duration_s": {
+          "n": 738,
+          "p50": 2.166666667000001,
+          "p90": 7.002314706600002,
+          "max": 18.990400264
+        },
+        "actual_macro_ratio": {
+          "n": 738,
+          "p50": 0.004977283153080417,
+          "p90": 0.023748762919423273,
+          "max": 0.08533151444915926
+        }
+      }
+    },
+    {
+      "suite": "nominal",
+      "condition": "charged-forward",
+      "method": "Forward",
+      "first_ACTION": 156,
+      "episodes": 192,
+      "calls": 730,
+      "executions": 655,
+      "zero_duration_execution": 1,
+      "first_NOT_VIABLE": 36,
+      "later_NOT_VIABLE": 10,
+      "metrics": {
+        "slack_ratio": {
+          "n": 730,
+          "p50": 0.002717076813436581,
+          "p90": 0.0211742197495326,
+          "max": 0.15116504874244804
+        },
+        "nominal_macro_budget_ratio": {
+          "n": 684,
+          "p50": 0.008869669800220657,
+          "p90": 0.18370175861288918,
+          "max": 0.38609701240213895
+        },
+        "actual_macro_duration_s": {
+          "n": 654,
+          "p50": 2.166666667000001,
+          "p90": 8.300225402200004,
+          "max": 18.377889639
+        },
+        "actual_macro_ratio": {
+          "n": 654,
+          "p50": 0.009576477695200383,
+          "p90": 0.18574905447171816,
+          "max": 0.38609701240213895
+        }
+      }
+    },
+    {
+      "suite": "nominal",
+      "condition": "charged-bm_mcts",
+      "method": "BM-MCTS-style",
+      "first_ACTION": 156,
+      "episodes": 192,
+      "calls": 775,
+      "executions": 728,
+      "zero_duration_execution": 2,
+      "first_UNKNOWN": 36,
+      "later_UNKNOWN": 11,
+      "metrics": {
+        "slack_ratio": {
+          "n": 775,
+          "p50": 0.010921474017843142,
+          "p90": 0.041018958893366306,
+          "max": 0.07025202455175147
+        },
+        "nominal_macro_budget_ratio": {
+          "n": 728,
+          "p50": 0.04367757398646959,
+          "p90": 0.6028760893538255,
+          "max": 1.1991489021341937
+        },
+        "actual_macro_duration_s": {
+          "n": 726,
+          "p50": 2.166666667000001,
+          "p90": 6.740003436500002,
+          "max": 18.996413882
+        },
+        "actual_macro_ratio": {
+          "n": 726,
+          "p50": 0.04381723645817918,
+          "p90": 0.6112736425294933,
+          "max": 1.23770040750927
+        }
+      }
+    },
+    {
+      "suite": "nominal",
+      "condition": "charged-thr_v3_air_disabled",
+      "method": "Ground-only THR",
+      "first_ACTION": 72,
+      "episodes": 192,
+      "calls": 416,
+      "executions": 296,
+      "first_NOT_VIABLE": 120,
+      "metrics": {
+        "slack_ratio": {
+          "n": 416,
+          "p50": 0.0005938803709203568,
+          "p90": 0.0010990248356397983,
+          "max": 0.0018429455856412787
+        },
+        "nominal_macro_budget_ratio": {
+          "n": 296,
+          "p50": 0.002002322997570949,
+          "p90": 0.013802548499581364,
+          "max": 0.020473683102818305
+        },
+        "actual_macro_duration_s": {
+          "n": 296,
+          "p50": 2.6206342409999985,
+          "p90": 13.454129703,
+          "max": 18.767849947
+        },
+        "actual_macro_ratio": {
+          "n": 296,
+          "p50": 0.0020142213694829252,
+          "p90": 0.014063032568119787,
+          "max": 0.020874813233997376
+        }
+      }
+    },
+    {
+      "suite": "stress",
+      "condition": "charged-thr_v3",
+      "method": "THR",
+      "first_ACTION": 216,
+      "episodes": 288,
+      "calls": 1139,
+      "executions": 1067,
+      "zero_duration_execution": 4,
+      "first_NOT_VIABLE": 72,
+      "metrics": {
+        "slack_ratio": {
+          "n": 1139,
+          "p50": 0.0016414023380055926,
+          "p90": 0.003407301467364444,
+          "max": 0.006331341435952528
+        },
+        "nominal_macro_budget_ratio": {
+          "n": 1067,
+          "p50": 0.007954320692453732,
+          "p90": 0.051483273473948245,
+          "max": 0.09864255093216973
+        },
+        "actual_macro_duration_s": {
+          "n": 1063,
+          "p50": 2.166666667000001,
+          "p90": 10.850000000000001,
+          "max": 44.190532405
+        },
+        "actual_macro_ratio": {
+          "n": 1063,
+          "p50": 0.008159196259602456,
+          "p90": 0.05223045395799852,
+          "max": 0.10208133068408566
+        }
+      }
+    },
+    {
+      "suite": "stress",
+      "condition": "charged-forward",
+      "method": "Forward",
+      "first_ACTION": 204,
+      "episodes": 288,
+      "calls": 993,
+      "executions": 811,
+      "first_UNKNOWN": 73,
+      "first_NOT_VIABLE": 11,
+      "metrics": {
+        "slack_ratio": {
+          "n": 993,
+          "p50": 0.00840763579453711,
+          "p90": 0.06222373707561579,
+          "max": 0.23863624556119098
+        },
+        "nominal_macro_budget_ratio": {
+          "n": 909,
+          "p50": 0.020048337339286678,
+          "p90": 0.47589588071906386,
+          "max": 1.9729916200117088
+        },
+        "actual_macro_duration_s": {
+          "n": 811,
+          "p50": 2.590404133,
+          "p90": 10.85,
+          "max": 45.524677439
+        },
+        "actual_macro_ratio": {
+          "n": 811,
+          "p50": 0.038451892165898616,
+          "p90": 0.5322093405335062,
+          "max": 2.0171606146932572
+        }
+      }
+    },
+    {
+      "suite": "stress",
+      "condition": "charged-bm_mcts",
+      "method": "BM-MCTS-style",
+      "first_ACTION": 216,
+      "episodes": 288,
+      "calls": 1140,
+      "executions": 1068,
+      "zero_duration_execution": 7,
+      "first_UNKNOWN": 72,
+      "metrics": {
+        "slack_ratio": {
+          "n": 1140,
+          "p50": 0.010373649824701842,
+          "p90": 0.04295353664638673,
+          "max": 0.08040983870701984
+        },
+        "nominal_macro_budget_ratio": {
+          "n": 1068,
+          "p50": 0.027224938235294118,
+          "p90": 0.7037907435994171,
+          "max": 1.716680639941724
+        },
+        "actual_macro_duration_s": {
+          "n": 1061,
+          "p50": 2.166666667000001,
+          "p90": 10.850000000000001,
+          "max": 42.926817071
+        },
+        "actual_macro_ratio": {
+          "n": 1061,
+          "p50": 0.027335188496732027,
+          "p90": 0.7063026921990303,
+          "max": 1.7369517850304368
+        }
+      }
+    },
+    {
+      "suite": "stress",
+      "condition": "charged-thr_v3_air_disabled",
+      "method": "Ground-only THR",
+      "first_NOT_VIABLE": 247,
+      "episodes": 288,
+      "calls": 445,
+      "executions": 198,
+      "first_ACTION": 41,
+      "metrics": {
+        "slack_ratio": {
+          "n": 445,
+          "p50": 0.0004613196399118841,
+          "p90": 0.001242736681642849,
+          "max": 0.0023715977586820313
+        },
+        "nominal_macro_budget_ratio": {
+          "n": 198,
+          "p50": 0.003038958658661347,
+          "p90": 0.022774391614417484,
+          "max": 0.04082336090561999
+        },
+        "actual_macro_duration_s": {
+          "n": 198,
+          "p50": 3.767180356499998,
+          "p90": 23.8287741756,
+          "max": 45.388860987
+        },
+        "actual_macro_ratio": {
+          "n": 198,
+          "p50": 0.0031871783981333945,
+          "p90": 0.023097520912906788,
+          "max": 0.04122733176996405
+        }
+      }
+    }
+  ]
+}

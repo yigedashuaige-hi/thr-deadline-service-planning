@@ -1,0 +1,27 @@
+# Paper evidence and figure sources
+
+| Paper evidence | Released files | Reproduction |
+|---|---|---|
+| E0 nominal/stress main outcomes, all conditions and components | `data/e0/cells.csv`, `data/e0/analysis.json`, `data/paper/all_conditions.csv` | `python3 -m experiments.reproduce_statistics --output outputs/statistics` |
+| E0 all72 stress transition-constrained cases | `data/paper/transition_cut_diagnostic.csv`, `common_failure_resources.json` | Read-only sufficient public-forecast-cut diagnostic and complete recorded endpoints |
+| E0 representative task cases | `data/paper/case_catalog.csv`, `case_timeline.csv`, `case_paths.csv`, `representative_cases.json` | Canonical case IDs and complete event locators |
+| E1 main / prediction results | `data/e1/episodes.csv`, `methods.csv`, `contrasts.csv`, `terminations.csv`, `subgroups.csv` | Original frozen E1 analyzer invoked by the statistics command |
+| Complete-decision work and fees | `data/e1/calls.csv`, `fees.csv`; `data/e0/decisions.csv`, `fees.csv` | All calls including failed episodes |
+| Fixed-input timing and clustered summaries | `data/timing/timings.csv`, `aggregate.csv`, `paired.csv`, `clustered-speedup.csv`, `profile-costs.csv` | `python3 -m experiments.reproduce_timing --output outputs/timing` for fresh timings |
+| Additional descriptive p90 intervals | `analysis/tail/tail_cluster_bootstrap.py`, `.json`, `.csv` | Included in recorded-statistics command;24base clusters,10,000draws,seed771119 |
+| Figure8 public forecast, departure windows and actual rejected LAND | `data/paper/e1_case_*`; raw prefix `e1/main/0432/` | `python3 -m experiments.unpack_raw --prefix e1/main/0432/ --output outputs/case-0432` |
+| Figure9 E1 success, control computation and work | `data/e1/methods.csv`, `calls.csv`, `contrasts.csv`, `episodes.csv` | `figures/plot_paper.py` provides data-driven summary views |
+| Figure10 reusable window mechanism | `data/timing/aggregate.csv`, `paired.csv`, `profile-costs.csv` | Same per-input and base-cluster units as the paper |
+
+## Publication artwork
+
+`figures/assets/` retains the supplied final artwork in its original formats:
+
+- Figures1–3: task, planning architecture and departure-window construction.
+- Figures4–7: recorded E0 case, main outcomes, component controls and endpoint semantics.
+- Figure8: `Figure8_E1_ICAPS_Main.svg/.pdf` and `Figure8_E1_Full_Supplement.svg/.pdf`.
+- Figures9–10: `Figure9_E1_ICAPS_Refined.svg/.pdf` and `Figure10_E1_ICAPS_Refined.svg/.pdf`.
+
+These are the final publication assets. The plot command generates numeric summary views from the released CSVs; it does not raster-trace the supplied artwork. The original E1 plotting implementation is `e1_public/materials.py`. Figure8 depicts the initial issued forecast and overlays the actual recorded execution outcome; its predicted witness remains distinct from realized future truth. Figure9 call counts are not episode sample sizes. Figure10 paired median differences are computed within pairs rather than as differences between marginal medians.
+
+The ICAPS main paper and technical supplement are in `paper/`. All figure assets referenced by their LaTeX are included. The RAS alternative remains an internal alternative manuscript; both drafts use the same underlying evidence.

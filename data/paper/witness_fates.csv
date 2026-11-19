@@ -1,0 +1,9 @@
+suite,method,episodes,first_ACTION,first_NOT_VIABLE,first_UNKNOWN,later_NOT_VIABLE,later_UNKNOWN
+nominal,THR,192,156,36,0,5,0
+nominal,Forward,192,156,36,0,10,0
+nominal,BM-MCTS-style,192,156,0,36,0,11
+nominal,Ground-only THR,192,72,120,0,0,0
+stress,THR,288,216,72,0,0,0
+stress,Forward,288,204,11,73,0,0
+stress,BM-MCTS-style,288,216,0,72,0,0
+stress,Ground-only THR,288,41,247,0,0,0

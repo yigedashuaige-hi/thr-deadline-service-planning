@@ -1,0 +1,203 @@
+{
+  "status": "DUAL_PATH_VERIFIED",
+  "raw_cells": 4320,
+  "paired_entries": 480,
+  "contrasts": [
+    {
+      "suite": "nominal",
+      "right": "charged-thr",
+      "left_only": 37,
+      "right_only": 5,
+      "ci95": [
+        0.109375,
+        0.22395833333333334
+      ],
+      "primary": false,
+      "p": null
+    },
+    {
+      "suite": "nominal",
+      "right": "charged-thr_v2",
+      "left_only": 6,
+      "right_only": 6,
+      "ci95": [
+        -0.036458333333333336,
+        0.036458333333333336
+      ],
+      "primary": false,
+      "p": null
+    },
+    {
+      "suite": "nominal",
+      "right": "charged-forward",
+      "left_only": 32,
+      "right_only": 1,
+      "ci95": [
+        0.109375,
+        0.21354166666666666
+      ],
+      "primary": true,
+      "p": 7.916241884231567e-09
+    },
+    {
+      "suite": "nominal",
+      "right": "charged-bm_mcts",
+      "left_only": 9,
+      "right_only": 5,
+      "ci95": [
+        -0.015625,
+        0.057291666666666664
+      ],
+      "primary": false,
+      "p": null
+    },
+    {
+      "suite": "nominal",
+      "right": "charged-thr_v3_air_disabled",
+      "left_only": 75,
+      "right_only": 0,
+      "ci95": [
+        0.3385416666666667,
+        0.4427083333333333
+      ],
+      "primary": true,
+      "p": 5.293955920339377e-23
+    },
+    {
+      "suite": "nominal",
+      "right": "charged-thr_v3_no_dominance",
+      "left_only": 6,
+      "right_only": 6,
+      "ci95": [
+        -0.036458333333333336,
+        0.03125
+      ],
+      "primary": false,
+      "p": null
+    },
+    {
+      "suite": "nominal",
+      "right": "charged-thr_v3_no_bounds",
+      "left_only": 5,
+      "right_only": 6,
+      "ci95": [
+        -0.036458333333333336,
+        0.026041666666666668
+      ],
+      "primary": false,
+      "p": null
+    },
+    {
+      "suite": "nominal",
+      "right": "charged-thr_v3_no_incumbent",
+      "left_only": 2,
+      "right_only": 6,
+      "ci95": [
+        -0.052083333333333336,
+        0.005208333333333333
+      ],
+      "primary": false,
+      "p": null
+    },
+    {
+      "suite": "stress",
+      "right": "charged-thr",
+      "left_only": 82,
+      "right_only": 5,
+      "ci95": [
+        0.22569444444444445,
+        0.3055555555555556
+      ],
+      "primary": false,
+      "p": null
+    },
+    {
+      "suite": "stress",
+      "right": "charged-thr_v2",
+      "left_only": 45,
+      "right_only": 4,
+      "ci95": [
+        0.10416666666666667,
+        0.18055555555555555
+      ],
+      "primary": true,
+      "p": 8.225455871979648e-10
+    },
+    {
+      "suite": "stress",
+      "right": "charged-forward",
+      "left_only": 107,
+      "right_only": 2,
+      "ci95": [
+        0.3194444444444444,
+        0.4097222222222222
+      ],
+      "primary": false,
+      "p": null
+    },
+    {
+      "suite": "stress",
+      "right": "charged-bm_mcts",
+      "left_only": 7,
+      "right_only": 5,
+      "ci95": [
+        -0.017361111111111112,
+        0.03125
+      ],
+      "primary": false,
+      "p": null
+    },
+    {
+      "suite": "stress",
+      "right": "charged-thr_v3_air_disabled",
+      "left_only": 170,
+      "right_only": 0,
+      "ci95": [
+        0.5520833333333334,
+        0.6284722222222222
+      ],
+      "primary": false,
+      "p": null
+    },
+    {
+      "suite": "stress",
+      "right": "charged-thr_v3_no_dominance",
+      "left_only": 7,
+      "right_only": 5,
+      "ci95": [
+        -0.017361111111111112,
+        0.03125
+      ],
+      "primary": false,
+      "p": null
+    },
+    {
+      "suite": "stress",
+      "right": "charged-thr_v3_no_bounds",
+      "left_only": 6,
+      "right_only": 5,
+      "ci95": [
+        -0.017361111111111112,
+        0.024305555555555556
+      ],
+      "primary": false,
+      "p": null
+    },
+    {
+      "suite": "stress",
+      "right": "charged-thr_v3_no_incumbent",
+      "left_only": 31,
+      "right_only": 5,
+      "ci95": [
+        0.05555555555555555,
+        0.125
+      ],
+      "primary": false,
+      "p": null
+    }
+  ],
+  "source_files": 101,
+  "historical_files_unchanged": 41339,
+  "new_physics": 0,
+  "review_scope": "same investigator independent implementation; separate-context source review, no external human review"
+}

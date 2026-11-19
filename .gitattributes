@@ -1,0 +1,5 @@
+data/raw/records.tar.zst.part-* -text -diff -delta
+*.pdf binary
+*.png binary
+*.gz binary
+*.xz binary

@@ -1,0 +1,9 @@
+{
+  "status": "PASSED",
+  "role": "POST-FREEZE_DESCRIPTIVE_ONLY",
+  "episode_rows": 4608,
+  "macro_rows": 18669,
+  "clock_residual_rows": [],
+  "code_sha256": "c4f1ef60a5ba1d2ca56addf85253ef158c223bbf0a0aa7830f7a217801c0715e",
+  "caution": "actual event counts are censored by method exposure; revisions compare public forecasts at common absolute time, never future truth"
+}

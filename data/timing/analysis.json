@@ -1,0 +1,67 @@
+{
+  "status": "PASSED",
+  "mismatches": [],
+  "summary": [
+    {
+      "method": "THR-Full",
+      "n_inputs": 72,
+      "independent_bases": 24,
+      "median_ms": 63.333993,
+      "p90_ms": 157.7342719,
+      "expanded": 1573,
+      "wall_cap_calls": 0
+    },
+    {
+      "method": "THR-Direct",
+      "n_inputs": 72,
+      "independent_bases": 24,
+      "median_ms": 43.848471,
+      "p90_ms": 282.38521959999986,
+      "expanded": 1573,
+      "wall_cap_calls": 0
+    },
+    {
+      "method": "TD-Astar-Windows",
+      "n_inputs": 72,
+      "independent_bases": 24,
+      "median_ms": 62.913103500000005,
+      "p90_ms": 158.91071319999998,
+      "expanded": 1573,
+      "wall_cap_calls": 0
+    },
+    {
+      "method": "TD-Astar-Direct",
+      "n_inputs": 72,
+      "independent_bases": 24,
+      "median_ms": 43.3476495,
+      "p90_ms": 280.51108709999994,
+      "expanded": 1573,
+      "wall_cap_calls": 0
+    }
+  ],
+  "clustered_speedup": [
+    {
+      "method": "THR-Full",
+      "median_speedup": 0.9934158078188446,
+      "ci_low": 0.6935684088527169,
+      "ci_high": 1.0145627409015572,
+      "cluster_n": 24
+    },
+    {
+      "method": "TD-Astar-Windows",
+      "median_speedup": 0.9919087128739035,
+      "ci_low": 0.7004618292630724,
+      "ci_high": 1.0121547432818458,
+      "cluster_n": 24
+    }
+  ],
+  "searcher_window_interaction": {
+    "estimand": "geometric mean THR speedup / TD-Astar speedup",
+    "ratio": 1.0002465749423148,
+    "ci_low": 0.9978147919020789,
+    "ci_high": 1.0027524321993884,
+    "cluster_n": 24,
+    "role": "descriptive interaction; no new primary test"
+  },
+  "limits": "exposed diagnostic paid-prefix inputs; profiles not primary timings;24bases not72independent scenes; portable benefit, not THR-exclusive"
+}

@@ -1,0 +1,16 @@
+{
+  "e0_episodes": 4320,
+  "e1_main_episodes": 4032,
+  "e1_prediction_episodes": 576,
+  "timed_calls": 864,
+  "original_statistics_reproduced": true,
+  "new_performance_runs": 0,
+  "frozen_regression_tests": 62,
+  "regression_status": "PASS",
+  "development_demo": "E1 development-v2 base0,4decisions,transition_actuator_rejected; actual failure retained",
+  "timing_interface_check": "one exposed fixed input, no new scientific evidence",
+  "plots": "E1 outcomes/compute and fixed-input Direct/Windows, PDF/SVG/PNG",
+  "runtime_validation_environment": "original Ubuntu22.04.5/Python3.10.12 standard Docker",
+  "recorded_analysis_validation_environment": "Python3.12,NumPy1.26.4; original estimates reproduced within1e-10",
+  "registered_matrices_match": true
+}

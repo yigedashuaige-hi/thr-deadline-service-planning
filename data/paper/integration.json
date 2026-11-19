@@ -1,0 +1,1167 @@
+{
+  "status": "CONSISTENT_WITH_FROZEN_ANALYSIS",
+  "cells": 4320,
+  "bases": 480,
+  "seed_streams": 1920,
+  "source_files_equal": 101,
+  "new_performance_runs": 0,
+  "statistics": [
+    {
+      "suite": "nominal",
+      "condition": "charged-thr",
+      "method": "Registered reference R1",
+      "n": 192,
+      "success": 115,
+      "ci95": [
+        0.5283479854036718,
+        0.6656865169372833
+      ],
+      "call_ms": {
+        "n": 682,
+        "mean": 951.7918921774193,
+        "p50": 275.38658699999996,
+        "p90": 3373.9578429999992,
+        "max": 5000.206105
+      },
+      "episode_planning_s": {
+        "n": 192,
+        "mean": 3.3808441170052084,
+        "p50": 2.9651919950000005,
+        "p90": 6.1549709124000005,
+        "max": 8.141015565
+      },
+      "rss_mib": {
+        "n": 192,
+        "mean": 100.83634440104167,
+        "p50": 95.763671875,
+        "p90": 126.102734375,
+        "max": 178.67578125
+      },
+      "caps": 24,
+      "unknown": 24,
+      "state_caps": 0,
+      "reasons": {
+        "ground_stationary_service_confirmed": 115,
+        "planning_wall_time_cap": 24,
+        "no_feasible_sequence_in_route_graph": 49,
+        "transition_actuator_rejected": 4
+      },
+      "terminations": {
+        "DELIVERY_SUCCESS": 115,
+        "UNKNOWN": 24,
+        "NOT_VIABLE": 49,
+        "EXECUTION_FAILURE": 4
+      },
+      "work": 145825,
+      "simulations": 0
+    },
+    {
+      "suite": "nominal",
+      "condition": "charged-thr_v2",
+      "method": "Registered reference R2",
+      "n": 192,
+      "success": 147,
+      "ci95": [
+        0.7008584118678447,
+        0.8199710417841921
+      ],
+      "call_ms": {
+        "n": 779,
+        "mean": 48.39238826957638,
+        "p50": 53.884055,
+        "p90": 102.6581172,
+        "max": 158.319126
+      },
+      "episode_planning_s": {
+        "n": 192,
+        "mean": 0.19634203365625003,
+        "p50": 0.181794097,
+        "p90": 0.30978896819999996,
+        "max": 0.358841688
+      },
+      "rss_mib": {
+        "n": 192,
+        "mean": 99.7369384765625,
+        "p50": 108.970703125,
+        "p90": 125.683984375,
+        "max": 173.23828125
+      },
+      "caps": 0,
+      "unknown": 1,
+      "state_caps": 1,
+      "reasons": {
+        "ground_stationary_service_confirmed": 147,
+        "state_limit_reached": 1,
+        "transition_actuator_rejected": 4,
+        "segment_timeout": 1,
+        "no_feasible_sequence_in_route_graph": 39
+      },
+      "terminations": {
+        "DELIVERY_SUCCESS": 147,
+        "UNKNOWN": 1,
+        "EXECUTION_FAILURE": 5,
+        "NOT_VIABLE": 39
+      },
+      "work": 254599,
+      "simulations": 0
+    },
+    {
+      "suite": "nominal",
+      "condition": "charged-thr_v3",
+      "method": "THR",
+      "n": 192,
+      "success": 147,
+      "ci95": [
+        0.7008584118678447,
+        0.8199710417841921
+      ],
+      "call_ms": {
+        "n": 783,
+        "mean": 27.433779485312897,
+        "p50": 19.882707,
+        "p90": 59.60145840000002,
+        "max": 120.676985
+      },
+      "episode_planning_s": {
+        "n": 192,
+        "mean": 0.11187838196354168,
+        "p50": 0.1046116785,
+        "p90": 0.19697347140000002,
+        "max": 0.279506707
+      },
+      "rss_mib": {
+        "n": 192,
+        "mean": 100.06113688151042,
+        "p50": 108.71875,
+        "p90": 125.82656250000001,
+        "max": 174.0234375
+      },
+      "caps": 0,
+      "unknown": 0,
+      "state_caps": 0,
+      "reasons": {
+        "ground_stationary_service_confirmed": 147,
+        "no_feasible_sequence_in_route_graph": 41,
+        "transition_actuator_rejected": 4
+      },
+      "terminations": {
+        "DELIVERY_SUCCESS": 147,
+        "NOT_VIABLE": 41,
+        "EXECUTION_FAILURE": 4
+      },
+      "work": 17250,
+      "simulations": 0
+    },
+    {
+      "suite": "nominal",
+      "condition": "charged-forward",
+      "method": "Forward",
+      "n": 192,
+      "success": 116,
+      "ci95": [
+        0.5336024517148253,
+        0.6706443928546008
+      ],
+      "call_ms": {
+        "n": 730,
+        "mean": 221.35204500410958,
+        "p50": 56.2831605,
+        "p90": 494.8572774000001,
+        "max": 2741.550368
+      },
+      "episode_planning_s": {
+        "n": 192,
+        "mean": 0.841598921109375,
+        "p50": 0.514174061,
+        "p90": 2.3921167027,
+        "max": 2.870478229
+      },
+      "rss_mib": {
+        "n": 192,
+        "mean": 97.992431640625,
+        "p50": 90.955078125,
+        "p90": 126.091015625,
+        "max": 173.9609375
+      },
+      "caps": 0,
+      "unknown": 0,
+      "state_caps": 0,
+      "reasons": {
+        "ground_stationary_service_confirmed": 116,
+        "dispatch_deadline": 29,
+        "transition_actuator_rejected": 1,
+        "no_feasible_sequence_in_route_graph": 46
+      },
+      "terminations": {
+        "DELIVERY_SUCCESS": 116,
+        "DEADLINE_EXPIRED": 29,
+        "EXECUTION_FAILURE": 1,
+        "NOT_VIABLE": 46
+      },
+      "work": 31009,
+      "simulations": 0
+    },
+    {
+      "suite": "nominal",
+      "condition": "charged-bm_mcts",
+      "method": "BM-MCTS-style",
+      "n": 192,
+      "success": 143,
+      "ci95": [
+        0.6787410056577176,
+        0.8012390790804341
+      ],
+      "call_ms": {
+        "n": 775,
+        "mean": 496.8188018903226,
+        "p50": 191.782429,
+        "p90": 1421.0362436000003,
+        "max": 2600.103994
+      },
+      "episode_planning_s": {
+        "n": 192,
+        "mean": 2.005388393046875,
+        "p50": 1.8625643840000001,
+        "p90": 4.173835562300001,
+        "max": 4.824838447
+      },
+      "rss_mib": {
+        "n": 192,
+        "mean": 100.48258463541667,
+        "p50": 109.50390625,
+        "p90": 126.030078125,
+        "max": 179.41796875
+      },
+      "caps": 0,
+      "unknown": 47,
+      "state_caps": 0,
+      "reasons": {
+        "ground_stationary_service_confirmed": 143,
+        "transition_actuator_rejected": 2,
+        "no_complete_sequence_sampled": 47
+      },
+      "terminations": {
+        "DELIVERY_SUCCESS": 143,
+        "EXECUTION_FAILURE": 2,
+        "UNKNOWN": 47
+      },
+      "work": 79783,
+      "simulations": 198400
+    },
+    {
+      "suite": "nominal",
+      "condition": "charged-thr_v3_air_disabled",
+      "method": "Ground-only THR",
+      "n": 192,
+      "success": 72,
+      "ci95": [
+        0.3096041840859204,
+        0.44529960243076816
+      ],
+      "call_ms": {
+        "n": 416,
+        "mean": 17.160546235576923,
+        "p50": 13.452039500000001,
+        "p90": 36.630984999999995,
+        "max": 51.022383
+      },
+      "episode_planning_s": {
+        "n": 192,
+        "mean": 0.03718118351041667,
+        "p50": 0.0340549485,
+        "p90": 0.0987727358,
+        "max": 0.12270968799999998
+      },
+      "rss_mib": {
+        "n": 192,
+        "mean": 71.53322347005208,
+        "p50": 55.427734375,
+        "p90": 121.18437500000003,
+        "max": 135.17578125
+      },
+      "caps": 0,
+      "unknown": 0,
+      "state_caps": 0,
+      "reasons": {
+        "ground_stationary_service_confirmed": 72,
+        "no_feasible_sequence_in_route_graph": 120
+      },
+      "terminations": {
+        "DELIVERY_SUCCESS": 72,
+        "NOT_VIABLE": 120
+      },
+      "work": 1923,
+      "simulations": 0
+    },
+    {
+      "suite": "nominal",
+      "condition": "charged-thr_v3_no_dominance",
+      "method": "No dominance",
+      "n": 192,
+      "success": 147,
+      "ci95": [
+        0.7008584118678447,
+        0.8199710417841921
+      ],
+      "call_ms": {
+        "n": 782,
+        "mean": 28.453747190537086,
+        "p50": 20.049401500000002,
+        "p90": 61.832787699999976,
+        "max": 157.090329
+      },
+      "episode_planning_s": {
+        "n": 192,
+        "mean": 0.11588974116145834,
+        "p50": 0.113082747,
+        "p90": 0.19606501910000002,
+        "max": 0.268354563
+      },
+      "rss_mib": {
+        "n": 192,
+        "mean": 102.06744384765625,
+        "p50": 110.1015625,
+        "p90": 126.227734375,
+        "max": 180.24609375
+      },
+      "caps": 0,
+      "unknown": 11,
+      "state_caps": 11,
+      "reasons": {
+        "ground_stationary_service_confirmed": 147,
+        "transition_actuator_rejected": 4,
+        "segment_timeout": 1,
+        "no_feasible_sequence_in_route_graph": 29,
+        "state_limit_reached": 11
+      },
+      "terminations": {
+        "DELIVERY_SUCCESS": 147,
+        "EXECUTION_FAILURE": 5,
+        "NOT_VIABLE": 29,
+        "UNKNOWN": 11
+      },
+      "work": 56057,
+      "simulations": 0
+    },
+    {
+      "suite": "nominal",
+      "condition": "charged-thr_v3_no_bounds",
+      "method": "No bounds",
+      "n": 192,
+      "success": 148,
+      "ci95": [
+        0.7064173963445911,
+        0.8246243995359172
+      ],
+      "call_ms": {
+        "n": 782,
+        "mean": 39.64025314833759,
+        "p50": 37.6000765,
+        "p90": 79.7415225,
+        "max": 120.980218
+      },
+      "episode_planning_s": {
+        "n": 192,
+        "mean": 0.16145144771875,
+        "p50": 0.1673571935,
+        "p90": 0.2540233279,
+        "max": 0.292023105
+      },
+      "rss_mib": {
+        "n": 192,
+        "mean": 102.07704671223958,
+        "p50": 110.07421875,
+        "p90": 126.20625,
+        "max": 180.3359375
+      },
+      "caps": 0,
+      "unknown": 0,
+      "state_caps": 0,
+      "reasons": {
+        "ground_stationary_service_confirmed": 148,
+        "segment_timeout": 1,
+        "transition_actuator_rejected": 2,
+        "no_feasible_sequence_in_route_graph": 41
+      },
+      "terminations": {
+        "DELIVERY_SUCCESS": 148,
+        "EXECUTION_FAILURE": 3,
+        "NOT_VIABLE": 41
+      },
+      "work": 34517,
+      "simulations": 0
+    },
+    {
+      "suite": "nominal",
+      "condition": "charged-thr_v3_no_incumbent",
+      "method": "No incumbent pruning",
+      "n": 192,
+      "success": 151,
+      "ci95": [
+        0.7231699067245106,
+        0.8385089158414115
+      ],
+      "call_ms": {
+        "n": 791,
+        "mean": 40.744806629582804,
+        "p50": 27.371343,
+        "p90": 92.62088,
+        "max": 129.339911
+      },
+      "episode_planning_s": {
+        "n": 192,
+        "mean": 0.1678601148125,
+        "p50": 0.154071793,
+        "p90": 0.2981318624,
+        "max": 0.336766682
+      },
+      "rss_mib": {
+        "n": 192,
+        "mean": 102.85809326171875,
+        "p50": 110.228515625,
+        "p90": 126.267578125,
+        "max": 174.484375
+      },
+      "caps": 0,
+      "unknown": 1,
+      "state_caps": 1,
+      "reasons": {
+        "ground_stationary_service_confirmed": 151,
+        "state_limit_reached": 1,
+        "transition_actuator_rejected": 1,
+        "no_feasible_sequence_in_route_graph": 39
+      },
+      "terminations": {
+        "DELIVERY_SUCCESS": 151,
+        "UNKNOWN": 1,
+        "EXECUTION_FAILURE": 1,
+        "NOT_VIABLE": 39
+      },
+      "work": 225143,
+      "simulations": 0
+    },
+    {
+      "suite": "stress",
+      "condition": "charged-thr",
+      "method": "Registered reference R1",
+      "n": 288,
+      "success": 134,
+      "ci95": [
+        0.40850680049826754,
+        0.5229628403100732
+      ],
+      "call_ms": {
+        "n": 831,
+        "mean": 1340.871204368231,
+        "p50": 605.137293,
+        "p90": 5000.090665,
+        "max": 5015.043165
+      },
+      "episode_planning_s": {
+        "n": 288,
+        "mean": 3.8689721209374994,
+        "p50": 4.055535017,
+        "p90": 6.958954552200001,
+        "max": 9.004048512999999
+      },
+      "rss_mib": {
+        "n": 288,
+        "mean": 139.98640950520834,
+        "p50": 109.279296875,
+        "p90": 208.9785156250001,
+        "max": 340.5390625
+      },
+      "caps": 96,
+      "unknown": 96,
+      "state_caps": 0,
+      "reasons": {
+        "ground_stationary_service_confirmed": 134,
+        "planning_wall_time_cap": 96,
+        "no_feasible_sequence_in_route_graph": 49,
+        "transition_actuator_rejected": 9
+      },
+      "terminations": {
+        "DELIVERY_SUCCESS": 134,
+        "UNKNOWN": 96,
+        "NOT_VIABLE": 49,
+        "EXECUTION_FAILURE": 9
+      },
+      "work": 169425,
+      "simulations": 0
+    },
+    {
+      "suite": "stress",
+      "condition": "charged-thr_v2",
+      "method": "Registered reference R2",
+      "n": 288,
+      "success": 170,
+      "ci95": [
+        0.5326550720136659,
+        0.6455238618846478
+      ],
+      "call_ms": {
+        "n": 985,
+        "mean": 106.19007359086294,
+        "p50": 107.455918,
+        "p90": 231.61595680000002,
+        "max": 386.252681
+      },
+      "episode_planning_s": {
+        "n": 288,
+        "mean": 0.3631848003020834,
+        "p50": 0.3325238220000001,
+        "p90": 0.6196982104000001,
+        "max": 0.9450310699999999
+      },
+      "rss_mib": {
+        "n": 288,
+        "mean": 145.49647352430554,
+        "p50": 170.79296875,
+        "p90": 235.880859375,
+        "max": 316.10546875
+      },
+      "caps": 0,
+      "unknown": 42,
+      "state_caps": 42,
+      "reasons": {
+        "ground_stationary_service_confirmed": 170,
+        "state_limit_reached": 42,
+        "transition_actuator_rejected": 9,
+        "segment_timeout": 1,
+        "no_feasible_sequence_in_route_graph": 66
+      },
+      "terminations": {
+        "DELIVERY_SUCCESS": 170,
+        "UNKNOWN": 42,
+        "EXECUTION_FAILURE": 10,
+        "NOT_VIABLE": 66
+      },
+      "work": 478471,
+      "simulations": 0
+    },
+    {
+      "suite": "stress",
+      "condition": "charged-thr_v3",
+      "method": "THR",
+      "n": 288,
+      "success": 211,
+      "ci95": [
+        0.6787072582799692,
+        0.7804461483041475
+      ],
+      "call_ms": {
+        "n": 1139,
+        "mean": 54.99782285338016,
+        "p50": 33.731336,
+        "p90": 123.6183716,
+        "max": 283.959591
+      },
+      "episode_planning_s": {
+        "n": 288,
+        "mean": 0.21750875079861112,
+        "p50": 0.17055026550000002,
+        "p90": 0.4080198215,
+        "max": 0.6370401520000001
+      },
+      "rss_mib": {
+        "n": 288,
+        "mean": 162.70073784722223,
+        "p50": 180.8125,
+        "p90": 236.458203125,
+        "max": 327.06640625
+      },
+      "caps": 0,
+      "unknown": 0,
+      "state_caps": 0,
+      "reasons": {
+        "ground_stationary_service_confirmed": 211,
+        "transition_actuator_rejected": 4,
+        "segment_timeout": 1,
+        "no_feasible_sequence_in_route_graph": 72
+      },
+      "terminations": {
+        "DELIVERY_SUCCESS": 211,
+        "EXECUTION_FAILURE": 5,
+        "NOT_VIABLE": 72
+      },
+      "work": 58954,
+      "simulations": 0
+    },
+    {
+      "suite": "stress",
+      "condition": "charged-forward",
+      "method": "Forward",
+      "n": 288,
+      "success": 106,
+      "ci95": [
+        0.314433784701414,
+        0.42515085037028083
+      ],
+      "call_ms": {
+        "n": 993,
+        "mean": 694.1650204360524,
+        "p50": 225.681989,
+        "p90": 1736.7609122000006,
+        "max": 5014.362035
+      },
+      "episode_planning_s": {
+        "n": 288,
+        "mean": 2.393423143378472,
+        "p50": 1.7611527445,
+        "p90": 5.005565145,
+        "max": 9.171394934
+      },
+      "rss_mib": {
+        "n": 288,
+        "mean": 150.69924587673611,
+        "p50": 133.0859375,
+        "p90": 231.05585937500007,
+        "max": 326.6640625
+      },
+      "caps": 48,
+      "unknown": 73,
+      "state_caps": 0,
+      "reasons": {
+        "dispatch_deadline": 98,
+        "ground_stationary_service_confirmed": 106,
+        "planning_wall_time_cap": 48,
+        "no_feasible_sequence_in_route_graph": 11,
+        "forecast_horizon_insufficient": 25
+      },
+      "terminations": {
+        "DEADLINE_EXPIRED": 98,
+        "DELIVERY_SUCCESS": 106,
+        "UNKNOWN": 73,
+        "NOT_VIABLE": 11
+      },
+      "work": 68781,
+      "simulations": 0
+    },
+    {
+      "suite": "stress",
+      "condition": "charged-bm_mcts",
+      "method": "BM-MCTS-style",
+      "n": 288,
+      "success": 209,
+      "ci95": [
+        0.6714494580108422,
+        0.7739978767349428
+      ],
+      "call_ms": {
+        "n": 1140,
+        "mean": 548.1244711807017,
+        "p50": 259.176462,
+        "p90": 1691.4975679000006,
+        "max": 4107.457312
+      },
+      "episode_planning_s": {
+        "n": 288,
+        "mean": 2.169659365090278,
+        "p50": 1.7297463335,
+        "p90": 4.646900500999999,
+        "max": 6.602364065
+      },
+      "rss_mib": {
+        "n": 288,
+        "mean": 165.18234592013889,
+        "p50": 180.671875,
+        "p90": 236.137109375,
+        "max": 360.328125
+      },
+      "caps": 0,
+      "unknown": 72,
+      "state_caps": 0,
+      "reasons": {
+        "ground_stationary_service_confirmed": 209,
+        "transition_actuator_rejected": 7,
+        "no_complete_sequence_sampled": 72
+      },
+      "terminations": {
+        "DELIVERY_SUCCESS": 209,
+        "EXECUTION_FAILURE": 7,
+        "UNKNOWN": 72
+      },
+      "work": 89919,
+      "simulations": 291840
+    },
+    {
+      "suite": "stress",
+      "condition": "charged-thr_v3_air_disabled",
+      "method": "Ground-only THR",
+      "n": 288,
+      "success": 41,
+      "ci95": [
+        0.10670444822548453,
+        0.18743285210042515
+      ],
+      "call_ms": {
+        "n": 445,
+        "mean": 20.812755892134835,
+        "p50": 9.838891,
+        "p90": 56.26641360000001,
+        "max": 121.141995
+      },
+      "episode_planning_s": {
+        "n": 288,
+        "mean": 0.032158598513888886,
+        "p50": 0.008136808499999999,
+        "p90": 0.08070905530000001,
+        "max": 0.424219352
+      },
+      "rss_mib": {
+        "n": 288,
+        "mean": 85.2081298828125,
+        "p50": 73.201171875,
+        "p90": 124.8648437500001,
+        "max": 326.83984375
+      },
+      "caps": 0,
+      "unknown": 0,
+      "state_caps": 0,
+      "reasons": {
+        "no_feasible_sequence_in_route_graph": 247,
+        "ground_stationary_service_confirmed": 41
+      },
+      "terminations": {
+        "NOT_VIABLE": 247,
+        "DELIVERY_SUCCESS": 41
+      },
+      "work": 1836,
+      "simulations": 0
+    },
+    {
+      "suite": "stress",
+      "condition": "charged-thr_v3_no_dominance",
+      "method": "No dominance",
+      "n": 288,
+      "success": 209,
+      "ci95": [
+        0.6714494580108422,
+        0.7739978767349428
+      ],
+      "call_ms": {
+        "n": 1129,
+        "mean": 58.57494520637733,
+        "p50": 34.402693,
+        "p90": 132.26646460000003,
+        "max": 349.795287
+      },
+      "episode_planning_s": {
+        "n": 288,
+        "mean": 0.22962192061805556,
+        "p50": 0.1915213965,
+        "p90": 0.4261864466,
+        "max": 0.7287328870000002
+      },
+      "rss_mib": {
+        "n": 288,
+        "mean": 162.29281955295139,
+        "p50": 180.67578125,
+        "p90": 236.528515625,
+        "max": 326.734375
+      },
+      "caps": 0,
+      "unknown": 36,
+      "state_caps": 36,
+      "reasons": {
+        "transition_actuator_rejected": 6,
+        "ground_stationary_service_confirmed": 209,
+        "segment_timeout": 1,
+        "no_feasible_sequence_in_route_graph": 36,
+        "state_limit_reached": 36
+      },
+      "terminations": {
+        "EXECUTION_FAILURE": 7,
+        "DELIVERY_SUCCESS": 209,
+        "NOT_VIABLE": 36,
+        "UNKNOWN": 36
+      },
+      "work": 150081,
+      "simulations": 0
+    },
+    {
+      "suite": "stress",
+      "condition": "charged-thr_v3_no_bounds",
+      "method": "No bounds",
+      "n": 288,
+      "success": 210,
+      "ci95": [
+        0.6750764239941186,
+        0.777223946670832
+      ],
+      "call_ms": {
+        "n": 1133,
+        "mean": 94.43486008826126,
+        "p50": 95.569896,
+        "p90": 199.48023700000007,
+        "max": 346.160359
+      },
+      "episode_planning_s": {
+        "n": 288,
+        "mean": 0.37150936277777774,
+        "p50": 0.34448327500000003,
+        "p90": 0.6702944820000001,
+        "max": 0.8984492149999999
+      },
+      "rss_mib": {
+        "n": 288,
+        "mean": 162.31924099392361,
+        "p50": 180.869140625,
+        "p90": 236.4953125,
+        "max": 327.03125
+      },
+      "caps": 0,
+      "unknown": 6,
+      "state_caps": 6,
+      "reasons": {
+        "ground_stationary_service_confirmed": 210,
+        "transition_actuator_rejected": 6,
+        "no_feasible_sequence_in_route_graph": 66,
+        "state_limit_reached": 6
+      },
+      "terminations": {
+        "DELIVERY_SUCCESS": 210,
+        "EXECUTION_FAILURE": 6,
+        "NOT_VIABLE": 66,
+        "UNKNOWN": 6
+      },
+      "work": 179817,
+      "simulations": 0
+    },
+    {
+      "suite": "stress",
+      "condition": "charged-thr_v3_no_incumbent",
+      "method": "No incumbent pruning",
+      "n": 288,
+      "success": 185,
+      "ci95": [
+        0.5854649551961857,
+        0.6955095174896173
+      ],
+      "call_ms": {
+        "n": 1043,
+        "mean": 73.45837728667306,
+        "p50": 38.193166,
+        "p90": 175.83470360000004,
+        "max": 302.968419
+      },
+      "episode_planning_s": {
+        "n": 288,
+        "mean": 0.26603155385416666,
+        "p50": 0.214340252,
+        "p90": 0.5048132248,
+        "max": 0.7643692930000001
+      },
+      "rss_mib": {
+        "n": 288,
+        "mean": 152.36264377170139,
+        "p50": 173.080078125,
+        "p90": 236.540625,
+        "max": 316.5625
+      },
+      "caps": 0,
+      "unknown": 26,
+      "state_caps": 26,
+      "reasons": {
+        "ground_stationary_service_confirmed": 185,
+        "transition_actuator_rejected": 5,
+        "state_limit_reached": 26,
+        "no_feasible_sequence_in_route_graph": 72
+      },
+      "terminations": {
+        "DELIVERY_SUCCESS": 185,
+        "EXECUTION_FAILURE": 5,
+        "UNKNOWN": 26,
+        "NOT_VIABLE": 72
+      },
+      "work": 359771,
+      "simulations": 0
+    }
+  ],
+  "contrasts": [
+    {
+      "suite": "nominal",
+      "method": "Registered reference R1",
+      "condition": "charged-thr",
+      "n": 192,
+      "left_only": 37,
+      "right_only": 5,
+      "both_success": 110,
+      "mean": 0.16666666666666666,
+      "ci95": [
+        0.109375,
+        0.22395833333333334
+      ],
+      "primary": false,
+      "exact_p": null,
+      "holm_p": null
+    },
+    {
+      "suite": "nominal",
+      "method": "Registered reference R2",
+      "condition": "charged-thr_v2",
+      "n": 192,
+      "left_only": 6,
+      "right_only": 6,
+      "both_success": 141,
+      "mean": 0.0,
+      "ci95": [
+        -0.036458333333333336,
+        0.036458333333333336
+      ],
+      "primary": false,
+      "exact_p": null,
+      "holm_p": null
+    },
+    {
+      "suite": "nominal",
+      "method": "Forward",
+      "condition": "charged-forward",
+      "n": 192,
+      "left_only": 32,
+      "right_only": 1,
+      "both_success": 115,
+      "mean": 0.16145833333333334,
+      "ci95": [
+        0.109375,
+        0.21354166666666666
+      ],
+      "primary": true,
+      "exact_p": 7.916241884231567e-09,
+      "holm_p": 7.916241884231567e-09
+    },
+    {
+      "suite": "nominal",
+      "method": "BM-MCTS-style",
+      "condition": "charged-bm_mcts",
+      "n": 192,
+      "left_only": 9,
+      "right_only": 5,
+      "both_success": 138,
+      "mean": 0.020833333333333332,
+      "ci95": [
+        -0.015625,
+        0.057291666666666664
+      ],
+      "primary": false,
+      "exact_p": null,
+      "holm_p": null
+    },
+    {
+      "suite": "nominal",
+      "method": "Ground-only THR",
+      "condition": "charged-thr_v3_air_disabled",
+      "n": 192,
+      "left_only": 75,
+      "right_only": 0,
+      "both_success": 72,
+      "mean": 0.390625,
+      "ci95": [
+        0.3385416666666667,
+        0.4427083333333333
+      ],
+      "primary": true,
+      "exact_p": 5.293955920339377e-23,
+      "holm_p": 1.5881867761018131e-22
+    },
+    {
+      "suite": "nominal",
+      "method": "No dominance",
+      "condition": "charged-thr_v3_no_dominance",
+      "n": 192,
+      "left_only": 6,
+      "right_only": 6,
+      "both_success": 141,
+      "mean": 0.0,
+      "ci95": [
+        -0.036458333333333336,
+        0.03125
+      ],
+      "primary": false,
+      "exact_p": null,
+      "holm_p": null
+    },
+    {
+      "suite": "nominal",
+      "method": "No bounds",
+      "condition": "charged-thr_v3_no_bounds",
+      "n": 192,
+      "left_only": 5,
+      "right_only": 6,
+      "both_success": 142,
+      "mean": -0.005208333333333333,
+      "ci95": [
+        -0.036458333333333336,
+        0.026041666666666668
+      ],
+      "primary": false,
+      "exact_p": null,
+      "holm_p": null
+    },
+    {
+      "suite": "nominal",
+      "method": "No incumbent pruning",
+      "condition": "charged-thr_v3_no_incumbent",
+      "n": 192,
+      "left_only": 2,
+      "right_only": 6,
+      "both_success": 145,
+      "mean": -0.020833333333333332,
+      "ci95": [
+        -0.052083333333333336,
+        0.005208333333333333
+      ],
+      "primary": false,
+      "exact_p": null,
+      "holm_p": null
+    },
+    {
+      "suite": "stress",
+      "method": "Registered reference R1",
+      "condition": "charged-thr",
+      "n": 288,
+      "left_only": 82,
+      "right_only": 5,
+      "both_success": 129,
+      "mean": 0.2673611111111111,
+      "ci95": [
+        0.22569444444444445,
+        0.3055555555555556
+      ],
+      "primary": false,
+      "exact_p": null,
+      "holm_p": null
+    },
+    {
+      "suite": "stress",
+      "method": "Registered reference R2",
+      "condition": "charged-thr_v2",
+      "n": 288,
+      "left_only": 45,
+      "right_only": 4,
+      "both_success": 166,
+      "mean": 0.1423611111111111,
+      "ci95": [
+        0.10416666666666667,
+        0.18055555555555555
+      ],
+      "primary": true,
+      "exact_p": 8.225455871979648e-10,
+      "holm_p": 1.6450911743959296e-09
+    },
+    {
+      "suite": "stress",
+      "method": "Forward",
+      "condition": "charged-forward",
+      "n": 288,
+      "left_only": 107,
+      "right_only": 2,
+      "both_success": 104,
+      "mean": 0.3645833333333333,
+      "ci95": [
+        0.3194444444444444,
+        0.4097222222222222
+      ],
+      "primary": false,
+      "exact_p": null,
+      "holm_p": null
+    },
+    {
+      "suite": "stress",
+      "method": "BM-MCTS-style",
+      "condition": "charged-bm_mcts",
+      "n": 288,
+      "left_only": 7,
+      "right_only": 5,
+      "both_success": 204,
+      "mean": 0.006944444444444444,
+      "ci95": [
+        -0.017361111111111112,
+        0.03125
+      ],
+      "primary": false,
+      "exact_p": null,
+      "holm_p": null
+    },
+    {
+      "suite": "stress",
+      "method": "Ground-only THR",
+      "condition": "charged-thr_v3_air_disabled",
+      "n": 288,
+      "left_only": 170,
+      "right_only": 0,
+      "both_success": 41,
+      "mean": 0.5902777777777778,
+      "ci95": [
+        0.5520833333333334,
+        0.6284722222222222
+      ],
+      "primary": false,
+      "exact_p": null,
+      "holm_p": null
+    },
+    {
+      "suite": "stress",
+      "method": "No dominance",
+      "condition": "charged-thr_v3_no_dominance",
+      "n": 288,
+      "left_only": 7,
+      "right_only": 5,
+      "both_success": 204,
+      "mean": 0.006944444444444444,
+      "ci95": [
+        -0.017361111111111112,
+        0.03125
+      ],
+      "primary": false,
+      "exact_p": null,
+      "holm_p": null
+    },
+    {
+      "suite": "stress",
+      "method": "No bounds",
+      "condition": "charged-thr_v3_no_bounds",
+      "n": 288,
+      "left_only": 6,
+      "right_only": 5,
+      "both_success": 205,
+      "mean": 0.003472222222222222,
+      "ci95": [
+        -0.017361111111111112,
+        0.024305555555555556
+      ],
+      "primary": false,
+      "exact_p": null,
+      "holm_p": null
+    },
+    {
+      "suite": "stress",
+      "method": "No incumbent pruning",
+      "condition": "charged-thr_v3_no_incumbent",
+      "n": 288,
+      "left_only": 31,
+      "right_only": 5,
+      "both_success": 180,
+      "mean": 0.09027777777777778,
+      "ci95": [
+        0.05555555555555555,
+        0.125
+      ],
+      "primary": false,
+      "exact_p": null,
+      "holm_p": null
+    }
+  ],
+  "missing_expansion_calls": {
+    "charged-bm_mcts": 0,
+    "charged-forward": 48,
+    "charged-thr": 120,
+    "charged-thr_v2": 0,
+    "charged-thr_v3": 0,
+    "charged-thr_v3_air_disabled": 0,
+    "charged-thr_v3_no_bounds": 0,
+    "charged-thr_v3_no_dominance": 0,
+    "charged-thr_v3_no_incumbent": 0
+  },
+  "interpretation": "Original 3-test Holm family retained. New stratified/secondary summaries descriptive. No pooled nominal/stress inference."
+}
