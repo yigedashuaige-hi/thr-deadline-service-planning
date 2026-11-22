@@ -27,11 +27,11 @@ Cortez, A.; Ford, B.; Nayak, I.; Narayanan, S.; and Kumar, M. 2023.
   obstacles}.
 \newblock \emph{Frontiers in Aerospace Engineering}, 1: 1076271.
 
-\bibitem[{Dean(n.d.)}]{deanFIFO}
-Dean, B.~C. n.d.
+\bibitem[{Dean(2004)}]{deanFIFO}
+Dean, B.~C. 2004.
 \newblock {Shortest Paths in FIFO Time-Dependent Networks: Theory and
   Algorithms}.
-\newblock MIT-hosted technical manuscript.
+\newblock Technical report, Massachusetts Institute of Technology.
 
 \bibitem[{Fan et~al.(2020)Fan, Thakker, Bartlett, {Ben Miled}, Kim, Theodorou,
   and {Agha-mohammadi}}]{fan2020}

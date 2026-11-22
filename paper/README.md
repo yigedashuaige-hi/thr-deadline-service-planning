@@ -15,3 +15,5 @@ latexmk -pdf -interaction=nonstopmode -halt-on-error supplement.tex
 ```
 
 The supplied PDFs were built in an isolated writing environment; the experiment runtime is independent of TeX.
+
+The anonymous main paper uses the official AAAI-27 submission mode and the October 2026 Author Kit. All PDF fonts are embedded Type 1 or TrueType; Figure8 and Figure10 text is exported as vector outlines, with editable SVG sources included.
