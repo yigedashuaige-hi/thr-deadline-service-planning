@@ -1,6 +1,6 @@
 # THR: Deadline–Service Ground–Air Rescue Planning
 
-**Temporal Hybrid Reachability (THR)** plans complete rescue opportunities: a legal sequence of Ground/Air motion and transitions, sufficient battery reserve, and stationary delivery service before a mission deadline. Departure-window compilation turns swept forecast-occupancy checks into reusable temporal queries for both THR and an independently implemented time-dependent A* planner.
+**Time-Dependent Hybrid Reachability (THR)** plans deadline-feasible rescue sequences: a legal sequence of Ground/Air motion and transitions, sufficient battery reserve, and stationary delivery service before a mission deadline. Departure-window compilation turns swept forecast-occupancy checks into reusable temporal queries for both THR and an independently implemented time-dependent A* planner.
 
 This repository accompanies **Departure-Window Compilation for Deadline–Service Ground–Air Rescue**. It contains the frozen algorithms, the computation-charged FAST simulator, E0/E1 generators and seeds, recorded outcomes and public observations, and the statistical and visualization tools used to study delivery, modal restoration and computation.
 

@@ -4,7 +4,7 @@
 - [Technical supplement](Technical_Supplement.pdf)
 - [Editable LaTeX](source/icaps/)
 
-The main paper has 8 pages in total, with non-reference content ending on page 7, and four figures. The supplement contains the complete mathematical arguments, original statistical families, failure/resource tables and reproduction mapping. Its availability link points to this anonymous artifact.
+The main paper has 8 pages in total, with non-reference content ending on page 8, and four figures. The supplement contains the complete mathematical arguments, original statistical families, failure/resource tables and reproduction mapping. Its availability link points to this anonymous artifact.
 
 With a standard TeX Live installation including the required AAAI/newtx packages, compile the flattened sources with:
 

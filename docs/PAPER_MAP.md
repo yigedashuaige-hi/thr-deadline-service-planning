@@ -27,3 +27,5 @@ The Figure8 (both layouts) and Figure10 publication PDFs use vector text outline
 These are the final publication assets. The plot command generates numeric summary views from the released CSVs; it does not raster-trace the supplied artwork. The original E1 plotting implementation is `e1_public/materials.py`. Figure8 depicts the initial issued forecast and overlays the actual recorded execution outcome; its predicted witness remains distinct from realized future truth. Figure9 call counts are not episode sample sizes. Figure10 paired median differences are computed within pairs rather than as differences between marginal medians.
 
 The ICAPS main paper and technical supplement are in `paper/`. All figure assets referenced by their LaTeX are included. The RAS alternative remains an internal alternative manuscript; both drafts use the same underlying evidence.
+
+The main paper includes the existing E1 deadline-index breakdown from `data/e1/subgroups.csv` (Supplement Table S16). Figure1 uses the departure-window construction asset; Supplement8.2 gives its integer-endpoint conversion. Figure10 uses complete-decision latency for the fixed-input timing metric.
