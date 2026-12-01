@@ -2093,7 +2093,7 @@ L 486 340.56
    <text style="font-size: 7.7px; font-family: 'Liberation Sans'; text-anchor: start; fill: #62737a" x="18.72" y="320.231172" transform="rotate(-0 18.72 320.231172)">Inclusive ns endpoints · issued forecast only</text>
   </g>
   <g id="text_42">
-   <text style="font-weight: 700; font-size: 10.3px; font-family: 'Liberation Sans'; text-anchor: start; fill: #273842" x="18" y="352.583516" transform="rotate(-0 18 352.583516)">(c) Recorded THR-Full execution attempt</text>
+   <text style="font-weight: 700; font-size: 10.3px; font-family: 'Liberation Sans'; text-anchor: start; fill: #273842" x="18" y="352.583516" transform="rotate(-0 18 352.583516)">(c) Recorded THR execution attempt</text>
   </g>
   <g id="text_43">
    <text style="font-size: 7.7px; font-family: 'Liberation Sans'; text-anchor: end; fill: #62737a" x="486" y="351.911172" transform="rotate(-0 486 351.911172)">Observed after replanning (not initial forecast truth)</text>

@@ -132,7 +132,7 @@ L -2.5 0
       </g>
      </g>
      <g id="text_6">
-      <text style="font-size: 8.3px; font-family: 'Liberation Sans'; text-anchor: end; fill: #273842" x="96.02" y="60.338979" transform="rotate(-0 96.02 60.338979)">THR-Full</text>
+      <text style="font-size: 8.3px; font-family: 'Liberation Sans'; text-anchor: end; fill: #273842" x="96.02" y="60.338979" transform="rotate(-0 96.02 60.338979)">THR</text>
      </g>
     </g>
     <g id="ytick_2">
@@ -908,7 +908,7 @@ z
    <text style="font-weight: 700; font-size: 10.3px; font-family: 'Liberation Sans'; text-anchor: start; fill: #273842" x="15.84" y="17.783516" transform="rotate(-0 15.84 17.783516)">(a) Delivery success</text>
   </g>
   <g id="text_19">
-   <text style="font-weight: 700; font-size: 10.3px; font-family: 'Liberation Sans'; text-anchor: start; fill: #273842" x="288.72" y="17.783516" transform="rotate(-0 288.72 17.783516)">(b) Complete-decide latency</text>
+   <text style="font-weight: 700; font-size: 10.3px; font-family: 'Liberation Sans'; text-anchor: start; fill: #273842" x="288.72" y="17.783516" transform="rotate(-0 288.72 17.783516)">(b) Complete-decision latency</text>
   </g>
   <g id="text_20">
    <text style="font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start; fill: #62737a" x="15.84" y="30.86875" transform="rotate(-0 15.84 30.86875)">Wilson 95% CI  ·  576 paired bases</text>

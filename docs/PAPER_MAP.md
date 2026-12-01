@@ -22,10 +22,21 @@
 - Figure8: `Figure8_E1_ICAPS_Main.svg/.pdf` and `Figure8_E1_Full_Supplement.svg/.pdf`.
 - Figures9–10: `Figure9_E1_ICAPS_Refined.svg/.pdf` and `Figure10_E1_ICAPS_Refined.svg/.pdf`.
 
-The Figure8 (both layouts) and Figure10 publication PDFs use vector text outlines; their original SVGs retain editable text. The outlined PDFs preserve vector geometry without rasterizing the figures.
+The Figure8 (both layouts), Figure9 and Figure10 publication PDFs use vector text outlines; their original SVGs retain editable text. The outlined PDFs preserve vector geometry without rasterizing the figures.
 
 These are the final publication assets. The plot command generates numeric summary views from the released CSVs; it does not raster-trace the supplied artwork. The original E1 plotting implementation is `e1_public/materials.py`. Figure8 depicts the initial issued forecast and overlays the actual recorded execution outcome; its predicted witness remains distinct from realized future truth. Figure9 call counts are not episode sample sizes. Figure10 paired median differences are computed within pairs rather than as differences between marginal medians.
 
 The ICAPS main paper and technical supplement are in `paper/`. All figure assets referenced by their LaTeX are included. The RAS alternative remains an internal alternative manuscript; both drafts use the same underlying evidence.
 
 The main paper includes the existing E1 deadline-index breakdown from `data/e1/subgroups.csv` (Supplement Table S16). Figure1 uses the departure-window construction asset; Supplement8.2 gives its integer-endpoint conversion. Figure10 uses complete-decision latency for the fixed-input timing metric.
+
+## Recorded E0 illustration in the RAS alternative
+
+RAS Figure4 uses nominal `dynamic_multi_route/0000`, the first of 14 cases with THR delivery, Forward failure and differing executed macro sequences. This is a separate illustration category from Supplement Table S22's case catalog. `data/recorded_summaries.jsonl.gz` contains the `e0` records at `nominal/dynamic_multi_route/0000/charged-thr_v3` and `.../charged-forward`: THR service completes at 17.154393312 s; Forward ends at `dispatch_deadline` at 15.825337843 s. `data/raw/INDEX.csv` locates their full event/public-input records under `e0/nominal/dynamic_multi_route/0000/`.
+
+```bash
+python3 -m experiments.unpack_raw --prefix e0/nominal/dynamic_multi_route/0000/ \
+  --output outputs/e0-recorded-case
+```
+
+Publication labels use THR and TD-A*; recorded condition identifiers remain in the CSVs and implementation map. Complete-decision latency names the same metric in the manuscripts and vector plots.
