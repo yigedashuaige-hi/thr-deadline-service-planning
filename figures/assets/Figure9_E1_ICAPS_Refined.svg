@@ -911,10 +911,10 @@ z
    <text style="font-weight: 700; font-size: 10.3px; font-family: 'Liberation Sans'; text-anchor: start; fill: #273842" x="288.72" y="17.783516" transform="rotate(-0 288.72 17.783516)">(b) Complete-decision latency</text>
   </g>
   <g id="text_20">
-   <text style="font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start; fill: #62737a" x="15.84" y="30.86875" transform="rotate(-0 15.84 30.86875)">Wilson 95% CI  ·  576 paired bases</text>
+   <text style="font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start; fill: #62737a" x="15.84" y="33.86875" transform="rotate(-0 15.84 33.86875)">Wilson 95% CI  ·  576 paired bases</text>
   </g>
   <g id="text_21">
-   <text style="font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start; fill: #62737a" x="288.72" y="30.86875" transform="rotate(-0 288.72 30.86875)">Open: median    Filled: p90</text>
+   <text style="font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start; fill: #62737a" x="288.72" y="33.86875" transform="rotate(-0 288.72 33.86875)">Open: median    Filled: p90</text>
   </g>
   <g id="text_22">
    <text style="font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start; fill: #273842" x="227.52" y="59.400275" transform="rotate(-0 227.52 59.400275)">522/576</text>

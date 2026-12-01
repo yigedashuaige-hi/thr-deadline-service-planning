@@ -2057,10 +2057,10 @@ z
    <text style="font-size: 8.3px; font-family: 'Liberation Sans'; text-anchor: middle; fill: #273842" x="410.4" y="221.026328" transform="rotate(-0 410.4 221.026328)">Δ time (ms; symlog)</text>
   </g>
   <g id="text_30">
-   <text style="font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start; fill: #273842" x="318.96" y="238.94875" transform="rotate(-0 318.96 238.94875)">Median paired difference: +0.08 ms   (THR)</text>
+   <text style="font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start; fill: #273842" x="318.96" y="244.94875" transform="rotate(-0 318.96 244.94875)">Median paired difference: +0.08 ms   (THR)</text>
   </g>
   <g id="text_31">
-   <text style="font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start; fill: #273842" x="318.96" y="251.90875" transform="rotate(-0 318.96 251.90875)">Median paired difference: +0.09 ms   (TD-A*)</text>
+   <text style="font-size: 8px; font-family: 'Liberation Sans'; text-anchor: start; fill: #273842" x="318.96" y="257.90875" transform="rotate(-0 318.96 257.90875)">Median paired difference: +0.09 ms   (TD-A*)</text>
   </g>
  </g>
  <defs>

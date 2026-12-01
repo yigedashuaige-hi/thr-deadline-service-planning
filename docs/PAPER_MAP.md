@@ -4,6 +4,7 @@
 |---|---|---|
 | E0 nominal/stress main outcomes, all conditions and components | `data/e0/cells.csv`, `data/e0/analysis.json`, `data/paper/all_conditions.csv` | `python3 -m experiments.reproduce_statistics --output outputs/statistics` |
 | E0 all 72 stress transition-constrained cases | `data/paper/transition_cut_diagnostic.csv`, `common_failure_resources.json` | Read-only sufficient public-forecast-cut diagnostic and complete recorded endpoints |
+| E0 Ground travel/service bound in RAS Section 7.1 | `data/paper/e0_air_mechanisms.csv` (all 480 instances) | `python3 analysis/e0_ground_bound_counts.py`: 30/75 nominal and 137/170 stress THR-exclusive deliveries exceed the optimistic Ground bound |
 | E0 representative task cases | `data/paper/case_catalog.csv`, `case_timeline.csv`, `case_paths.csv`, `representative_cases.json` | Canonical case IDs and complete event locators |
 | E1 main / prediction results | `data/e1/episodes.csv`, `methods.csv`, `contrasts.csv`, `terminations.csv`, `subgroups.csv` | Original frozen E1 analyzer invoked by the statistics command |
 | Complete-decision work and fees | `data/e1/calls.csv`, `fees.csv`; `data/e0/decisions.csv`, `fees.csv` | All calls including failed episodes |
@@ -40,3 +41,7 @@ python3 -m experiments.unpack_raw --prefix e0/nominal/dynamic_multi_route/0000/ 
 ```
 
 Publication labels use THR and TD-A*; recorded condition identifiers remain in the CSVs and implementation map. Complete-decision latency names the same metric in the manuscripts and vector plots.
+
+The Ground-bound CSV is the original frozen E0 `analysis/air-mechanisms.csv`, supplied verbatim. `pairing == full_only` selects the THR/Ground-only discordant deliveries; the deadline indicator is evaluated at THR's first public observation using a hazard-ignoring Ground shortest-time relaxation including service. Each canonical instance ID maps to the manifest, public inputs and events through `data/raw/INDEX.csv`.
+
+The manuscripts call the sum of preparation, forecast access, complete planning and dispatch **control computation time**. Original fields such as `paid_s`, paid fee nanoseconds and recorded paid-time timelines retain their data identifiers.

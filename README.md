@@ -36,10 +36,11 @@ The release image uses Python 3.10.12 with pinned analysis packages. The recorde
 
 ```bash
 python3 -m experiments.reproduce_statistics --output outputs/statistics
+python3 analysis/e0_ground_bound_counts.py
 python3 figures/plot_paper.py --output outputs/figures
 ```
 
-The first command reconstructs all original E0/E1 marginal estimates and paired comparisons, including their registered multiplicity handling, and checks them against the recorded analysis. It also reproduces the existing descriptive p90 bootstrap using the 24 base clusters. It runs no planner. The second command produces vector PDF/SVG and PNG summary plots directly from released tables. Original publication artwork is in `figures/assets/`; figure sources and table mappings are listed in [docs/PAPER_MAP.md](docs/PAPER_MAP.md).
+The first command reconstructs all original E0/E1 marginal estimates and paired comparisons, including their registered multiplicity handling, and checks them against the recorded analysis. It also reproduces the existing descriptive p90 bootstrap using the 24 base clusters. It runs no planner. The Ground-bound command reports the recorded nominal/stress mechanism counts. The plot command produces vector PDF/SVG and PNG summary plots directly from released tables. Original publication artwork is in `figures/assets/`; figure sources and table mappings are listed in [docs/PAPER_MAP.md](docs/PAPER_MAP.md).
 
 | Study | Independent bases | Methods / conditions | Recorded tasks |
 |---|---:|---:|---:|
@@ -82,7 +83,7 @@ python3 -m experiments.run_missions --study e1 --suite degradation \
 python3 -m experiments.reproduce_timing --output outputs/timing
 ```
 
-For targeted execution, use `--base`, `--method` or `--limit` with the mission runner; the complete design is saved before execution. Recorded files stay in `data/`; new missions are written under `results/reproductions/`. Deterministic searches retain 3,000 expansions, BM-MCTS-style retains 256 simulations and depth 64, and all methods retain the 5 s decision guard and 64-macro episode ceiling. Full serial studies should be scheduled as CPU batch jobs; the released resource tables provide per-episode computation and memory measurements. The original 4,608 E1 missions consumed 3.43 aggregate fresh-process hours on the recorded host.
+For targeted execution, use `--base`, `--method` or `--limit` with the mission runner; the complete design is saved before execution. Recorded files stay in `data/`; new missions are written under `results/reproductions/`. Deterministic searches use an expansion cap of 3,000, BM-MCTS-style retains 256 simulations and depth 64, and all methods retain the 5 s decision guard and 64-macro episode ceiling. Full serial studies should be scheduled as CPU batch jobs; the released resource tables provide per-episode computation and memory measurements. The original 4,608 E1 missions consumed 3.43 aggregate fresh-process hours on the recorded host.
 
 ## Inspect original execution and public forecasts
 

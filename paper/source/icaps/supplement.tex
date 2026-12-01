@@ -22,7 +22,7 @@ E0 contains 480 independently seeded benchmark instances and nine conditions (4,
 
 THR uses Windows, recorded as \texttt{THR-Full} in E1. Direct evaluates sampled occupancy pointwise; Windows queries compiled departure sets. TD-A*-Direct/Windows retain the raw identifiers \texttt{TD-Astar-Direct/Windows}. E0 registered references R1/R2 map to \texttt{charged-thr}/\texttt{charged-thr\_v2}; their original contrast remains in the registered statistical family. The accompanying E0 episode table and \texttt{e1\_episodes.csv}, \texttt{e1\_terminations.csv} and \texttt{e1\_methods.csv} retain every method and endpoint, including all 1,053 E1 non-deliveries (962 main, 91 prediction).
 
-\emph{Complete-decision latency} covers one full planner call, including model construction, bounds, occupancy evaluation and search. \emph{Episode planning time} sums these calls; \emph{paid control time} additionally includes preparation, forecast access and dispatch. Fixed-input summaries reduce three process repeats to one median per input. The main paper supplies the related-work bibliography; the following sections give numerical semantics, full proofs and complete statistical results.
+\emph{Complete-decision latency} covers one full planner call, including model construction, bounds, occupancy evaluation and search. \emph{Episode planning time} sums these calls; \emph{control computation time} additionally includes preparation, forecast access and dispatch. Fixed-input summaries reduce three process repeats to one median per input. The main paper supplies the related-work bibliography; the following sections give numerical semantics, full proofs and complete statistical results.
 
 \section{Formal Definitions and Numerical Semantics}
 The main manuscripts define the same finite action model. Here $x=(v,m,z)$ is a vertex, mode, and integer-nanosecond arrival; $g$ is exact accumulated energy and $\rho$ the local action-rank sequence. Durations are quantized once. In $\pi=(e_1,\ldots,e_\ell)$, each index denotes an action occurrence, including repeated uses of one edge. Its departure tick is $z_i=z_0+\sum_{j<i}q_{e_j}$. A covered feasible sequence ends in Ground service and satisfies
@@ -186,7 +186,9 @@ No incumbent pruning & 1 & 225,143 & 26 & 359,771 \\
 \end{minipage}\end{center}
 
 
-The primary outcome remains delivery before deadline. Failure delivery time is null, including early planner termination. Joint-success mean THR-minus-comparator delivery differences are $-0.381/-2.354$\,s for Forward ($n=115/104$ nominal/stress), $-1.872/-1.408$\,s for BM-MCTS-style ($n=138/204$), and $+0.048/-0.125$\,s for Ground-only ($n=72/41$). These conditional summaries describe delivery time on joint successes. All-run means and quantiles of energy, exposure, mode distances, transitions, paid time, and delivery are provided in the accompanying evidence CSVs with explicit conditioning.
+The primary outcome remains delivery before deadline. Failure delivery time is null, including early planner termination. Joint-success mean THR-minus-comparator delivery differences are $-0.381/-2.354$\,s for Forward ($n=115/104$ nominal/stress), $-1.872/-1.408$\,s for BM-MCTS-style ($n=138/204$), and $+0.048/-0.125$\,s for Ground-only ($n=72/41$). These conditional summaries describe delivery time on joint successes. All-run means and quantiles of energy, exposure, mode distances, transitions, control computation time, and delivery are provided in the accompanying evidence CSVs with explicit conditioning.
+
+The recorded Ground travel/service relaxation is supplied in \path{e0_air_mechanisms.csv}, with one row for each of the 480 E0 instances. It gives THR/Ground-only paired outcomes, THR's first public-observation time, the hazard-ignoring Ground duration including service, and the deadline-exceedance indicator. The accompanying \path{e0_ground_bound_counts.py} summarizes the 75/170 THR-exclusive deliveries and their 30/137 deadline-exceeding bounds; the raw manifests and public inputs are located through the released E0 record index.
 
 \begin{center}\begin{minipage}{\linewidth}\centering
 \small
@@ -204,7 +206,7 @@ Stress&THR&2023.79&0&9.36&30.90&1.198&0.560\\
 &Ground-only THR&144.79&0&6.96&0&0&0.358\\
 \bottomrule
 \end{tabular}
-\captionof{table}{All-run means, including early failures and negative decisions. Energy includes charged compute holds; exposure uses the frozen metric. Low energy or distance on a failed short episode does not establish efficiency.}\label{tab:allsecondary}
+\captionof{table}{All-run means, including early failures and negative decisions. Energy includes charged compute holds; exposure uses the frozen metric. Resource consumption is interpreted jointly with mission delivery.}\label{tab:allsecondary}
 \end{minipage}\end{center}
 
 
@@ -270,7 +272,7 @@ stress & Ground-only THR & 445 & 198 & 0 & 0.124 & 2.31 \\
 \captionof{table}{Post-hoc descriptive planning-time ratios from existing raw events. Slack ratio divides each complete-call time by remaining mission time at its decision input (all calls). Macro ratio divides planning time by its ensuing actual committed execution duration, for positive-duration executions including failed partial executions. Unexecuted actions and zero-duration rejections have no macro ratio; their denominators are explicit.}\label{tab:ratios}\end{minipage}\end{center}
 
 
-Table~\ref{tab:ratios} places planning cost in the context of remaining mission time and actual macro duration. Its denominators include positive-duration failed executions and exclude unexecuted actions and zero-duration rejections from the macro ratio. These are descriptive call-level quantities; success inference remains paired by seeded base.
+Table~\ref{tab:ratios} places planning cost in the context of remaining mission time and actual macro duration. Its denominators include positive-duration failed executions and exclude unexecuted actions and zero-duration rejections from the macro ratio. 
 
 \subsection{Component and Endpoint Figures}
 The main paper presents the swept-occupancy compilation construction. These figures add the complete E0 component and endpoint views.
@@ -288,13 +290,13 @@ The main paper presents the swept-occupancy compilation construction. These figu
 \section{E0 Failure Analysis}
 Table~\ref{tab:allendpoints} separates finite-model negatives, sampling UNKNOWN, compute limits, dispatch rejection and execution failure for all nine conditions. Neither full THR nor BM-MCTS-style reaches a state/wall cap; their negative and sampling endpoints have distinct meanings.
 
-A post-hoc first-decision description gives 156/192 nominal and 216/288 stress complete witnesses for each of THR and BM-MCTS-style, evaluated at each method's own first paid observation. Five of THR's nominal negative endpoints occur after earlier action decisions; eleven MCTS nominal sampling-UNKNOWN endpoints occur after earlier complete plans. This distinguishes first-decision availability from survival through later observations and execution. These descriptive counts measure initial sequence availability.
+A post-hoc first-decision description gives 156/192 nominal and 216/288 stress complete witnesses for each of THR and BM-MCTS-style, evaluated at each method's own first paid observation. Five of THR's nominal negative endpoints occur after earlier action decisions; eleven MCTS nominal sampling-UNKNOWN endpoints occur after earlier complete plans. This distinguishes first-decision availability from survival through later observations and execution.
 
 Every stress transition-constrained base fails for every main method. THR's negative certificate is scoped to its finite graph/forecast/deadline/service model, whereas BM-MCTS's sampling failure leaves reachability unresolved. All seven stress THR-only wins against BM-MCTS are MCTS transition rejections; the five reverse outcomes are four THR transition rejections and one service timeout. Nominal discordances are seven MCTS sampling UNKNOWN plus two MCTS transition failures against one THR negative and four THR transition failures. 
 
 The full nine-condition record contains six before-deadline service timeouts. At residual-speed boundaries, the previous-speed rule denies the first stationary-credit tick, leaving 0.4124--0.4893\,s of a required 0.5\,s before macro timeout. The full THR occurrence is stress cross-modal base 0043, with 0.489300770\,s credited. All six episodes terminate as failures; their credited service durations are recorded with the endpoints.
 
-Whole-process peak RSS includes public inputs, forecasts, histories, serialization, and process infrastructure. Full THR mean peak is 100.061/162.701\,MiB nominal/stress. Registered R2 has 99.737/145.496\,MiB, so faster search does not imply memory improvement over that reference. There are 168 interrupted calls with missing expanded diagnostics: 24 nominal and 96 stress in R1, and 48 stress Forward calls. Observed zero-filled totals for those fields are lower bounds on actual work. Full and component THR counters, wall time, and state-cap rates are jointly reported; expanded states and MCTS simulations are not equal work units.
+Whole-process peak RSS includes public inputs, forecasts, histories, serialization, and process infrastructure. Full THR mean peak is 100.061/162.701\,MiB nominal/stress. Registered R2 has 99.737/145.496\,MiB; THR uses more whole-process memory in both strata. There are 168 interrupted calls with missing expanded diagnostics: 24 nominal and 96 stress in R1, and 48 stress Forward calls. Observed zero-filled totals for those fields are lower bounds on actual work. Full and component THR counters, wall time, and state-cap rates are jointly reported; expanded states and MCTS simulations are not equal work units.
 
 Bounds, windows, labels, heap and model are rebuilt per decision; complete-decision latency includes this work. The 5\,s signal alarm covers the complete decide; handler/unwinding can slightly exceed its nominal duration. The registered MCTS timeout policy can retain a validated complete sequence, whereas THR discards an interrupted incumbent. No cap event occurred for either full method in this study.
 
@@ -321,7 +323,7 @@ On common-success bases, THR averages 40.8 nominal/107.1 stress effective expans
 \subsection{Post-Hoc Common-Failure Cut}
 A post-hoc necessary-condition diagnostic explains this common failure: every candidate route passes through the spatial vertex \texttt{merge}. At THR's recorded first paid input, even with geometry, energy, and all other hazards relaxed, the earliest possible arrival in either mode reaches a footprint cell already above that mode's fire limit. We verify nondecreasing fire in every issued frame for the blocking cells, so later covered arrivals cannot reopen this cut. All 72 THR episodes stop at their first decision, after 5--2272 expansions, with no cap, uncovered query, or execution. This identifies a jointly blocked Ground/Air cut in the finite forecast model.
 
-The diagnostic reads all 72 stored first public observations and uses the public primitive durations in a separate shortest-time relaxation. It calls no planner or backend. Removing the merge vertex disconnects start from goal in every stored topology. For each mode it computes a lower bound on arrival at merge, ignoring static legality and hazards; a blocking footprint cell is checked against the issued adjacent-frame fire query and nondecreasing frame fire. This blocked-cut certificate applies to covered forecast paths. The diagnostic establishes a sufficient cause of forecast infeasibility using issued public information; other constraints may also bind.
+The diagnostic applies an independent shortest-time relaxation of public primitive durations to all 72 stored first public observations. Removing the merge vertex disconnects start from goal in every stored topology. For each mode it computes a lower bound on arrival at merge, ignoring static legality and hazards; a blocking footprint cell is checked against the issued adjacent-frame fire query and nondecreasing frame fire. This blocked-cut certificate applies to covered forecast paths. The diagnostic establishes a sufficient cause of forecast infeasibility using issued public information; other constraints may also bind.
 
 \begin{center}\begin{minipage}{\linewidth}\centering
 \begin{tabular}{lrrrl}\toprule
@@ -443,13 +445,13 @@ BM-MCTS-style & 2.374/4.544 & 46.207/55.785 & 341.175/586.500 & 0 & 39\\
 Forward & 1.046/2.338 & 44.849/46.943 & 102.901/199.000 & 18 & 19\\
 Ground-only THR & 0.178/0.328 & 42.965/42.848 & 9.194/29.000 & 0 & 0\\
 \bottomrule\end{tabular}
-\captionof{table}{E1 episode mean/p90 paid control time, whole-process RSS and observed native expanded counters. MCTS expanded nodes are not simulations or equal-cost THR expansions. All state-cap episode counts are zero; Forward has 18 interrupted calls with missing expanded counters, so its observed work is incomplete.}\label{tab:e1-resources}
+\captionof{table}{E1 episode mean/p90 control computation time, whole-process RSS and observed native expanded counters. MCTS expanded nodes are not simulations or equal-cost THR expansions. All state-cap episode counts are zero; Forward has 18 interrupted calls with missing expanded counters, so its observed work is incomplete.}\label{tab:e1-resources}
 \end{minipage}\end{center}
 
 
 \section{E1 Mechanism and Prediction Studies}\label{sec:e1mechanisms}
 \subsection{Prediction Degradation and Fixed Inputs}
-The separate prediction population has 96 new bases, seeds $610000000+4i+j$, two forecast regimes and three methods (576 episodes). Default/degraded public perception amplitude is 0.02/0.08, timing bias 0.3/2\,s and amplitude multiplier 1/0.85. Layout, task, realized process parameters and exogenous action stream are paired. Realized later observations can differ because paid control time and chosen actions differ. The information operator is not guaranteed to monotonically worsen every outcome.
+The separate prediction population has 96 new bases, seeds $610000000+4i+j$, two forecast regimes and three methods (576 episodes). Default/degraded public perception amplitude is 0.02/0.08, timing bias 0.3/2\,s and amplitude multiplier 1/0.85. Layout, task, realized process parameters and exogenous action stream are paired. Forecast degradation affects subsequent decisions and execution trajectories through the closed-loop planning process; individual outcomes can improve or worsen under the changed feedback.
 \begin{center}\begin{minipage}{\linewidth}\centering
 \begin{tabular}{lrrrr}\toprule
 Method&Default&Degraded&Default-only/degraded-only&Difference (pp), 95\% CI\\\midrule
@@ -505,7 +507,7 @@ The RAS Figure~4 illustration uses nominal \path{dynamic_multi_route/0000}, the 
 \subsection{E1 Boundary Semantics and Recorded Case}\label{sec:case8}
 All stored compiled intervals have inclusive integer-nanosecond endpoints. For a rejected boundary $b$, the previous safe run ends at $b-1$. A continuous schematic $[8,22)$\,s therefore corresponds to $[8000000000,21999999999]\cap\mathbb Z$ on the aligned grid. The schematic illustrates the interval construction; E1 boundaries are verified using the original binary64 index expression and coverage tolerance. A local primitive window can extend beyond the mission deadline because complete service feasibility is checked by the search, not encoded by changing the forecast horizon.
 
-The E1 case is the lexicographically first C3 base, \texttt{main/0432}, selected without outcome conditioning: parallel topology, scale 1, low intensity and 18\,s deadline. Its exogenous seeds are 600001728--600001731. THR's raw cell is 3026; first public observation is 0.174353184\,s, with forecast \texttt{e1-6fba927000b978416b0f} issued at 0\,s and valid on 0:0.5:60\,s. The three maps sample that same forecast at valid times 0/6/12\,s. They are not three subsequent issued forecasts and not realized hazards.
+The E1 case is the lexicographically first C3 base, \texttt{main/0432}, selected without outcome conditioning: parallel topology, scale 1, low intensity and 18\,s deadline. Its exogenous seeds are 600001728--600001731. THR's raw cell is 3026; first public observation is 0.174353184\,s, with forecast \texttt{e1-6fba927000b978416b0f} issued at 0\,s and valid on 0:0.5:60\,s. The three maps show valid-time slices of the same initially issued public forecast at 0/6/12\,s.
 
 For the figure, local windows are restricted to departures at or after the first observation and the implemented full-duration coverage check, without clipping at $D$. The export contains 44 edge records and 82 legal intervals. For example the Ground stem's 2.144512552\,s primitive has the closed interval $[174353184,57855487548]$\,ns. The takeoff-at-start 2.166666667\,s primitive has upper tick 57833333433, retaining the implemented coverage tolerance and floating expression. These endpoints follow the implemented discrete boundary convention.
 
