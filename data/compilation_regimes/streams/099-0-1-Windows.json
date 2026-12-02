@@ -1,0 +1,397 @@
+{
+  "method": "Windows",
+  "instrumented": true,
+  "total_ns": 89343340,
+  "answers": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "phases": [
+    {
+      "version": 0,
+      "forecast_id": "e1-91f9c25cbc1a01083c91",
+      "init_ns": 37727,
+      "start_query": 0,
+      "work": {
+        "feasibility_calls": 32,
+        "window_hits": 0,
+        "window_misses": 0,
+        "geometry_point_checks": 0,
+        "frame_cell_predicates": 0,
+        "cell_mask_hits": 0,
+        "cell_mask_misses": 0,
+        "point_fallback_calls": 3712,
+        "forecast_query_calls": 0,
+        "boundary_fallbacks": 0,
+        "general_fallbacks": 32,
+        "uncovered_calls": 0,
+        "build_ms": 0.0
+      }
+    }
+  ],
+  "query_measurements": [
+    {
+      "query": 0,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.250000000000001,
+      "total_ns": 2861864,
+      "build_ns": 0,
+      "nonbuild_ns": 2861864,
+      "answer": true
+    },
+    {
+      "query": 1,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.257812500000001,
+      "total_ns": 2770449,
+      "build_ns": 0,
+      "nonbuild_ns": 2770449,
+      "answer": true
+    },
+    {
+      "query": 2,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.265625000000001,
+      "total_ns": 2736389,
+      "build_ns": 0,
+      "nonbuild_ns": 2736389,
+      "answer": true
+    },
+    {
+      "query": 3,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.273437500000001,
+      "total_ns": 2732932,
+      "build_ns": 0,
+      "nonbuild_ns": 2732932,
+      "answer": true
+    },
+    {
+      "query": 4,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.281250000000001,
+      "total_ns": 2714639,
+      "build_ns": 0,
+      "nonbuild_ns": 2714639,
+      "answer": true
+    },
+    {
+      "query": 5,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.289062500000001,
+      "total_ns": 2698805,
+      "build_ns": 0,
+      "nonbuild_ns": 2698805,
+      "answer": true
+    },
+    {
+      "query": 6,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.296875000000001,
+      "total_ns": 2756153,
+      "build_ns": 0,
+      "nonbuild_ns": 2756153,
+      "answer": true
+    },
+    {
+      "query": 7,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.304687500000001,
+      "total_ns": 2746448,
+      "build_ns": 0,
+      "nonbuild_ns": 2746448,
+      "answer": true
+    },
+    {
+      "query": 8,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.312500000000001,
+      "total_ns": 3069538,
+      "build_ns": 0,
+      "nonbuild_ns": 3069538,
+      "answer": true
+    },
+    {
+      "query": 9,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.320312500000001,
+      "total_ns": 2687257,
+      "build_ns": 0,
+      "nonbuild_ns": 2687257,
+      "answer": true
+    },
+    {
+      "query": 10,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.328125000000001,
+      "total_ns": 2694608,
+      "build_ns": 0,
+      "nonbuild_ns": 2694608,
+      "answer": true
+    },
+    {
+      "query": 11,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.335937500000001,
+      "total_ns": 2694255,
+      "build_ns": 0,
+      "nonbuild_ns": 2694255,
+      "answer": true
+    },
+    {
+      "query": 12,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.343750000000001,
+      "total_ns": 2689934,
+      "build_ns": 0,
+      "nonbuild_ns": 2689934,
+      "answer": true
+    },
+    {
+      "query": 13,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.351562500000001,
+      "total_ns": 2658873,
+      "build_ns": 0,
+      "nonbuild_ns": 2658873,
+      "answer": true
+    },
+    {
+      "query": 14,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.359375000000001,
+      "total_ns": 2757162,
+      "build_ns": 0,
+      "nonbuild_ns": 2757162,
+      "answer": true
+    },
+    {
+      "query": 15,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.367187500000001,
+      "total_ns": 2770389,
+      "build_ns": 0,
+      "nonbuild_ns": 2770389,
+      "answer": true
+    },
+    {
+      "query": 16,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.375000000000001,
+      "total_ns": 2797871,
+      "build_ns": 0,
+      "nonbuild_ns": 2797871,
+      "answer": true
+    },
+    {
+      "query": 17,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.382812500000001,
+      "total_ns": 3030446,
+      "build_ns": 0,
+      "nonbuild_ns": 3030446,
+      "answer": true
+    },
+    {
+      "query": 18,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.390625000000001,
+      "total_ns": 2699767,
+      "build_ns": 0,
+      "nonbuild_ns": 2699767,
+      "answer": true
+    },
+    {
+      "query": 19,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.398437500000001,
+      "total_ns": 2733625,
+      "build_ns": 0,
+      "nonbuild_ns": 2733625,
+      "answer": true
+    },
+    {
+      "query": 20,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.406250000000001,
+      "total_ns": 2715474,
+      "build_ns": 0,
+      "nonbuild_ns": 2715474,
+      "answer": true
+    },
+    {
+      "query": 21,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.414062500000001,
+      "total_ns": 2773555,
+      "build_ns": 0,
+      "nonbuild_ns": 2773555,
+      "answer": true
+    },
+    {
+      "query": 22,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.421875000000001,
+      "total_ns": 2876876,
+      "build_ns": 0,
+      "nonbuild_ns": 2876876,
+      "answer": true
+    },
+    {
+      "query": 23,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.429687500000001,
+      "total_ns": 2833896,
+      "build_ns": 0,
+      "nonbuild_ns": 2833896,
+      "answer": true
+    },
+    {
+      "query": 24,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.437500000000001,
+      "total_ns": 2763174,
+      "build_ns": 0,
+      "nonbuild_ns": 2763174,
+      "answer": true
+    },
+    {
+      "query": 25,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.445312500000001,
+      "total_ns": 2791464,
+      "build_ns": 0,
+      "nonbuild_ns": 2791464,
+      "answer": true
+    },
+    {
+      "query": 26,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.453125000000001,
+      "total_ns": 2867642,
+      "build_ns": 0,
+      "nonbuild_ns": 2867642,
+      "answer": true
+    },
+    {
+      "query": 27,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.460937500000001,
+      "total_ns": 2701196,
+      "build_ns": 0,
+      "nonbuild_ns": 2701196,
+      "answer": true
+    },
+    {
+      "query": 28,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.468750000000001,
+      "total_ns": 2732272,
+      "build_ns": 0,
+      "nonbuild_ns": 2732272,
+      "answer": true
+    },
+    {
+      "query": 29,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.476562500000001,
+      "total_ns": 2793166,
+      "build_ns": 0,
+      "nonbuild_ns": 2793166,
+      "answer": true
+    },
+    {
+      "query": 30,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.484375000000001,
+      "total_ns": 2981881,
+      "build_ns": 0,
+      "nonbuild_ns": 2981881,
+      "answer": true
+    },
+    {
+      "query": 31,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.492187500000001,
+      "total_ns": 2832307,
+      "build_ns": 0,
+      "nonbuild_ns": 2832307,
+      "answer": true
+    }
+  ],
+  "error": null,
+  "completed_queries": 32,
+  "result_sha256": "089b657a18d20f3311a0cca3e00c84f4e7157a6ca1b443d932f9cd526acb09fc",
+  "workload": 99,
+  "repetition": 0,
+  "spec": {
+    "base": 11,
+    "family": "short_ground",
+    "queries": 32,
+    "unique": 1,
+    "refresh": false,
+    "arithmetic": "fractional_nextafter"
+  }
+}

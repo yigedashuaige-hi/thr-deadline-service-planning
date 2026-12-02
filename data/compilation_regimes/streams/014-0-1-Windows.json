@@ -1,0 +1,418 @@
+{
+  "method": "Windows",
+  "instrumented": true,
+  "total_ns": 54729619,
+  "answers": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "phases": [
+    {
+      "version": 0,
+      "forecast_id": "e1-074ebd23c9be5f23ccc8",
+      "init_ns": 48192,
+      "start_query": 0,
+      "work": {
+        "feasibility_calls": 16,
+        "window_hits": 15,
+        "window_misses": 1,
+        "geometry_point_checks": 526,
+        "frame_cell_predicates": 18876,
+        "cell_mask_hits": 516,
+        "cell_mask_misses": 52,
+        "point_fallback_calls": 0,
+        "forecast_query_calls": 0,
+        "boundary_fallbacks": 0,
+        "general_fallbacks": 0,
+        "uncovered_calls": 0,
+        "build_ms": 27.374586003134027
+      }
+    },
+    {
+      "version": 1,
+      "forecast_id": "e1-4876d6d270a5d687fcf3",
+      "init_ns": 31219,
+      "start_query": 16,
+      "work": {
+        "feasibility_calls": 16,
+        "window_hits": 15,
+        "window_misses": 1,
+        "geometry_point_checks": 526,
+        "frame_cell_predicates": 18876,
+        "cell_mask_hits": 516,
+        "cell_mask_misses": 52,
+        "point_fallback_calls": 0,
+        "forecast_query_calls": 0,
+        "boundary_fallbacks": 0,
+        "general_fallbacks": 0,
+        "uncovered_calls": 0,
+        "build_ms": 25.978124991524965
+      }
+    }
+  ],
+  "query_measurements": [
+    {
+      "query": 0,
+      "version": 0,
+      "edge": "central-corridor",
+      "departure_s": 6.25,
+      "total_ns": 27437385,
+      "build_ns": 27368145,
+      "nonbuild_ns": 69240,
+      "answer": true
+    },
+    {
+      "query": 1,
+      "version": 0,
+      "edge": "central-corridor",
+      "departure_s": 6.2578125,
+      "total_ns": 48171,
+      "build_ns": 0,
+      "nonbuild_ns": 48171,
+      "answer": true
+    },
+    {
+      "query": 2,
+      "version": 0,
+      "edge": "central-corridor",
+      "departure_s": 6.265625,
+      "total_ns": 29876,
+      "build_ns": 0,
+      "nonbuild_ns": 29876,
+      "answer": true
+    },
+    {
+      "query": 3,
+      "version": 0,
+      "edge": "central-corridor",
+      "departure_s": 6.2734375,
+      "total_ns": 29091,
+      "build_ns": 0,
+      "nonbuild_ns": 29091,
+      "answer": true
+    },
+    {
+      "query": 4,
+      "version": 0,
+      "edge": "central-corridor",
+      "departure_s": 6.28125,
+      "total_ns": 28785,
+      "build_ns": 0,
+      "nonbuild_ns": 28785,
+      "answer": true
+    },
+    {
+      "query": 5,
+      "version": 0,
+      "edge": "central-corridor",
+      "departure_s": 6.2890625,
+      "total_ns": 36557,
+      "build_ns": 0,
+      "nonbuild_ns": 36557,
+      "answer": true
+    },
+    {
+      "query": 6,
+      "version": 0,
+      "edge": "central-corridor",
+      "departure_s": 6.296875,
+      "total_ns": 28825,
+      "build_ns": 0,
+      "nonbuild_ns": 28825,
+      "answer": true
+    },
+    {
+      "query": 7,
+      "version": 0,
+      "edge": "central-corridor",
+      "departure_s": 6.3046875,
+      "total_ns": 29762,
+      "build_ns": 0,
+      "nonbuild_ns": 29762,
+      "answer": true
+    },
+    {
+      "query": 8,
+      "version": 0,
+      "edge": "central-corridor",
+      "departure_s": 6.3125,
+      "total_ns": 28944,
+      "build_ns": 0,
+      "nonbuild_ns": 28944,
+      "answer": true
+    },
+    {
+      "query": 9,
+      "version": 0,
+      "edge": "central-corridor",
+      "departure_s": 6.3203125,
+      "total_ns": 28917,
+      "build_ns": 0,
+      "nonbuild_ns": 28917,
+      "answer": true
+    },
+    {
+      "query": 10,
+      "version": 0,
+      "edge": "central-corridor",
+      "departure_s": 6.328125,
+      "total_ns": 29656,
+      "build_ns": 0,
+      "nonbuild_ns": 29656,
+      "answer": true
+    },
+    {
+      "query": 11,
+      "version": 0,
+      "edge": "central-corridor",
+      "departure_s": 6.3359375,
+      "total_ns": 28689,
+      "build_ns": 0,
+      "nonbuild_ns": 28689,
+      "answer": true
+    },
+    {
+      "query": 12,
+      "version": 0,
+      "edge": "central-corridor",
+      "departure_s": 6.34375,
+      "total_ns": 28846,
+      "build_ns": 0,
+      "nonbuild_ns": 28846,
+      "answer": true
+    },
+    {
+      "query": 13,
+      "version": 0,
+      "edge": "central-corridor",
+      "departure_s": 6.3515625,
+      "total_ns": 29098,
+      "build_ns": 0,
+      "nonbuild_ns": 29098,
+      "answer": true
+    },
+    {
+      "query": 14,
+      "version": 0,
+      "edge": "central-corridor",
+      "departure_s": 6.359375,
+      "total_ns": 28945,
+      "build_ns": 0,
+      "nonbuild_ns": 28945,
+      "answer": true
+    },
+    {
+      "query": 15,
+      "version": 0,
+      "edge": "central-corridor",
+      "departure_s": 6.3671875,
+      "total_ns": 29696,
+      "build_ns": 0,
+      "nonbuild_ns": 29696,
+      "answer": true
+    },
+    {
+      "query": 16,
+      "version": 1,
+      "edge": "central-corridor",
+      "departure_s": 6.375,
+      "total_ns": 26014647,
+      "build_ns": 25974858,
+      "nonbuild_ns": 39789,
+      "answer": true
+    },
+    {
+      "query": 17,
+      "version": 1,
+      "edge": "central-corridor",
+      "departure_s": 6.3828125,
+      "total_ns": 43264,
+      "build_ns": 0,
+      "nonbuild_ns": 43264,
+      "answer": true
+    },
+    {
+      "query": 18,
+      "version": 1,
+      "edge": "central-corridor",
+      "departure_s": 6.390625,
+      "total_ns": 30855,
+      "build_ns": 0,
+      "nonbuild_ns": 30855,
+      "answer": true
+    },
+    {
+      "query": 19,
+      "version": 1,
+      "edge": "central-corridor",
+      "departure_s": 6.3984375,
+      "total_ns": 30747,
+      "build_ns": 0,
+      "nonbuild_ns": 30747,
+      "answer": true
+    },
+    {
+      "query": 20,
+      "version": 1,
+      "edge": "central-corridor",
+      "departure_s": 6.40625,
+      "total_ns": 29817,
+      "build_ns": 0,
+      "nonbuild_ns": 29817,
+      "answer": true
+    },
+    {
+      "query": 21,
+      "version": 1,
+      "edge": "central-corridor",
+      "departure_s": 6.4140625,
+      "total_ns": 29952,
+      "build_ns": 0,
+      "nonbuild_ns": 29952,
+      "answer": true
+    },
+    {
+      "query": 22,
+      "version": 1,
+      "edge": "central-corridor",
+      "departure_s": 6.421875,
+      "total_ns": 29928,
+      "build_ns": 0,
+      "nonbuild_ns": 29928,
+      "answer": true
+    },
+    {
+      "query": 23,
+      "version": 1,
+      "edge": "central-corridor",
+      "departure_s": 6.4296875,
+      "total_ns": 30394,
+      "build_ns": 0,
+      "nonbuild_ns": 30394,
+      "answer": true
+    },
+    {
+      "query": 24,
+      "version": 1,
+      "edge": "central-corridor",
+      "departure_s": 6.4375,
+      "total_ns": 30338,
+      "build_ns": 0,
+      "nonbuild_ns": 30338,
+      "answer": true
+    },
+    {
+      "query": 25,
+      "version": 1,
+      "edge": "central-corridor",
+      "departure_s": 6.4453125,
+      "total_ns": 30178,
+      "build_ns": 0,
+      "nonbuild_ns": 30178,
+      "answer": true
+    },
+    {
+      "query": 26,
+      "version": 1,
+      "edge": "central-corridor",
+      "departure_s": 6.453125,
+      "total_ns": 29703,
+      "build_ns": 0,
+      "nonbuild_ns": 29703,
+      "answer": true
+    },
+    {
+      "query": 27,
+      "version": 1,
+      "edge": "central-corridor",
+      "departure_s": 6.4609375,
+      "total_ns": 29906,
+      "build_ns": 0,
+      "nonbuild_ns": 29906,
+      "answer": true
+    },
+    {
+      "query": 28,
+      "version": 1,
+      "edge": "central-corridor",
+      "departure_s": 6.46875,
+      "total_ns": 29986,
+      "build_ns": 0,
+      "nonbuild_ns": 29986,
+      "answer": true
+    },
+    {
+      "query": 29,
+      "version": 1,
+      "edge": "central-corridor",
+      "departure_s": 6.4765625,
+      "total_ns": 30532,
+      "build_ns": 0,
+      "nonbuild_ns": 30532,
+      "answer": true
+    },
+    {
+      "query": 30,
+      "version": 1,
+      "edge": "central-corridor",
+      "departure_s": 6.484375,
+      "total_ns": 29986,
+      "build_ns": 0,
+      "nonbuild_ns": 29986,
+      "answer": true
+    },
+    {
+      "query": 31,
+      "version": 1,
+      "edge": "central-corridor",
+      "departure_s": 6.4921875,
+      "total_ns": 30043,
+      "build_ns": 0,
+      "nonbuild_ns": 30043,
+      "answer": true
+    }
+  ],
+  "error": null,
+  "completed_queries": 32,
+  "result_sha256": "089b657a18d20f3311a0cca3e00c84f4e7157a6ca1b443d932f9cd526acb09fc",
+  "workload": 14,
+  "repetition": 0,
+  "spec": {
+    "base": 0,
+    "family": "long_ground",
+    "queries": 32,
+    "unique": 1,
+    "refresh": true,
+    "arithmetic": "canonical"
+  }
+}

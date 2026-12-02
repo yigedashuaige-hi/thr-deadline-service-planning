@@ -1,0 +1,66 @@
+{
+  "method": "Direct",
+  "instrumented": false,
+  "total_ns": 345725672,
+  "answers": [
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    false
+  ],
+  "phases": [
+    {
+      "version": 0,
+      "forecast_id": "e1-6f28144d2e988fdc1135",
+      "init_ns": 21215,
+      "start_query": 0,
+      "work": {
+        "feasibility_calls": 32,
+        "forecast_query_calls": 13624,
+        "cached_cell_times": 13624
+      }
+    }
+  ],
+  "query_measurements": [],
+  "error": null,
+  "completed_queries": 32,
+  "result_sha256": "f9ee13a13b0571fc5d9ee70fe090c5fd1f69da57bdc1c851396274e483764912",
+  "workload": 225,
+  "repetition": 2,
+  "spec": {
+    "base": 23,
+    "family": "long_ground",
+    "queries": 32,
+    "unique": 4,
+    "refresh": false,
+    "arithmetic": "canonical"
+  }
+}

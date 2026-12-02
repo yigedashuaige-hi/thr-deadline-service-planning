@@ -1,0 +1,16 @@
+{
+  "PROTOCOL.md": "a3821ea58ae901c0664c6b0076f9bae20e4f0b6af1159e3fcfb6080f89135490",
+  "analyze.py": "8415bc742a3d41619d30d79fa8a10c62407f83761be8e6b816ea7b2a1c58f81d",
+  "materials.py": "b2ead549ec2a6f7ca3f9d8afac5f41a06a36f1233ee6b973e209f409f11b45d0",
+  "freeze.json": "d9ed34b236b1533db809995abd95c8eadce8e34d03fc6d584de217b84dd36482",
+  "existing/associations.csv": "e94fa95f6941c2bde2fb46e5e797bee2447d75f9b7b4accb8c15abbb3682399e",
+  "existing/paired_features.csv": "0998f70445411070f9d4210d67400117ad3771ff7b21c4741090d5142fb35354",
+  "existing/closed_loop_demand.csv": "09648e97096bba408098421f1bcccc32c506a12cc344bee04101061d80c7583e",
+  "existing/groups.csv": "b38a1eff41a421885bc5d6f59a7deaf90d0755a38a0036a74778070f94e13c81",
+  "new/calibration.csv": "3de510d093da9a7f7eeba6beb2b6a8aa2227045085157bcfb5830bf29c70f075",
+  "new/paired_streams.csv": "f7a9517419c0105e36113f4aa2d0b6722d42e6ebbd5362493f3a60c8af604756",
+  "new/regimes.csv": "7c2bc4ca3c8bc2e167b799269e9bdda83839a7f05165792635eebed40f0b6fb6",
+  "new/disjoint_costs.csv": "c368517ab648b6a85efa9e51c2ef53221e8feaf869582167dcaa94e40affa93b",
+  "new/heldout_cost_predictions.csv": "701842ec2f77d175e5fccbf8a3071961237bf7745ded816b53c4a7645dc49e97",
+  "new/query_measurements.csv": "9f210bd7cd9bb35c6efa552969ff254aa41e93c70d3c549aa27514f722da2d4d"
+}

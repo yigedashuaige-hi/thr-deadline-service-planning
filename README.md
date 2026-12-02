@@ -51,6 +51,8 @@ The first command reconstructs all original E0/E1 marginal estimates and paired 
 
 E0 and E1 main comprise **8,352 missions**; the separate prediction study brings the release to **8,928 missions**. The window mechanism study contains **72 fixed public inputs from 24 additional bases**, **864 timed calls**, and **288 separately profiled calls**. Calls and timing repeats retain their original analysis units.
 
+A further controlled compilation study reuses eight public instances in **240 paired query workloads**. Its retained streams contain **83,136 matching occupancy-predicate calls** and vary repeated queries, action diversity, forecast refresh and numerical fallback. These are evaluator workloads, separate from the E0/E1 closed-loop missions. The full streams, 30-cell matrix, cost-stage measurements, figures and reconstruction scripts are in [`data/compilation_regimes/`](data/compilation_regimes/); its `SHA256SUMS` verifies the curated evidence package.
+
 ### Recorded delivery counts
 
 | Method | E0 nominal /192 | E0 stress /288 | E1 main /576 |
@@ -110,6 +112,7 @@ Extraction streams the archive and recompresses event/public-input payloads as g
 | `experiments/` | Portable demo, full-study, fixed-input timing, raw extraction and statistics entry points |
 | `configs/` | Original protocols, complete registries, seeds and method configurations |
 | `data/` | Recorded episode tables, summaries, paired analyses, timing inputs and full raw records |
+| `data/compilation_regimes/` | Controlled query streams, existing-call reuse measurements, cost-model analysis and source figures |
 | `analysis/` | Frozen E0 statistical routines and the existing-data tail analysis |
 | `figures/` | Data-driven plot command and publication SVG/PDF/PNG assets |
 | `tests/` | Original nonphysical correctness and runner tests |

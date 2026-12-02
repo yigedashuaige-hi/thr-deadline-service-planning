@@ -1,0 +1,397 @@
+{
+  "method": "Windows",
+  "instrumented": true,
+  "total_ns": 140910129,
+  "answers": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "phases": [
+    {
+      "version": 0,
+      "forecast_id": "e1-6f28144d2e988fdc1135",
+      "init_ns": 37846,
+      "start_query": 0,
+      "work": {
+        "feasibility_calls": 32,
+        "window_hits": 0,
+        "window_misses": 0,
+        "geometry_point_checks": 0,
+        "frame_cell_predicates": 0,
+        "cell_mask_hits": 0,
+        "cell_mask_misses": 0,
+        "point_fallback_calls": 9344,
+        "forecast_query_calls": 0,
+        "boundary_fallbacks": 0,
+        "general_fallbacks": 32,
+        "uncovered_calls": 0,
+        "build_ms": 0.0
+      }
+    }
+  ],
+  "query_measurements": [
+    {
+      "query": 0,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.250000000000001,
+      "total_ns": 4547972,
+      "build_ns": 0,
+      "nonbuild_ns": 4547972,
+      "answer": true
+    },
+    {
+      "query": 1,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.257812500000001,
+      "total_ns": 4500625,
+      "build_ns": 0,
+      "nonbuild_ns": 4500625,
+      "answer": true
+    },
+    {
+      "query": 2,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.265625000000001,
+      "total_ns": 4443229,
+      "build_ns": 0,
+      "nonbuild_ns": 4443229,
+      "answer": true
+    },
+    {
+      "query": 3,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.273437500000001,
+      "total_ns": 4443501,
+      "build_ns": 0,
+      "nonbuild_ns": 4443501,
+      "answer": true
+    },
+    {
+      "query": 4,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.281250000000001,
+      "total_ns": 4439039,
+      "build_ns": 0,
+      "nonbuild_ns": 4439039,
+      "answer": true
+    },
+    {
+      "query": 5,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.289062500000001,
+      "total_ns": 4443287,
+      "build_ns": 0,
+      "nonbuild_ns": 4443287,
+      "answer": true
+    },
+    {
+      "query": 6,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.296875000000001,
+      "total_ns": 4523985,
+      "build_ns": 0,
+      "nonbuild_ns": 4523985,
+      "answer": true
+    },
+    {
+      "query": 7,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.304687500000001,
+      "total_ns": 4432812,
+      "build_ns": 0,
+      "nonbuild_ns": 4432812,
+      "answer": true
+    },
+    {
+      "query": 8,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.312500000000001,
+      "total_ns": 4419974,
+      "build_ns": 0,
+      "nonbuild_ns": 4419974,
+      "answer": true
+    },
+    {
+      "query": 9,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.320312500000001,
+      "total_ns": 4430049,
+      "build_ns": 0,
+      "nonbuild_ns": 4430049,
+      "answer": true
+    },
+    {
+      "query": 10,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.328125000000001,
+      "total_ns": 4381154,
+      "build_ns": 0,
+      "nonbuild_ns": 4381154,
+      "answer": true
+    },
+    {
+      "query": 11,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.335937500000001,
+      "total_ns": 4313998,
+      "build_ns": 0,
+      "nonbuild_ns": 4313998,
+      "answer": true
+    },
+    {
+      "query": 12,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.343750000000001,
+      "total_ns": 4333247,
+      "build_ns": 0,
+      "nonbuild_ns": 4333247,
+      "answer": true
+    },
+    {
+      "query": 13,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.351562500000001,
+      "total_ns": 4353442,
+      "build_ns": 0,
+      "nonbuild_ns": 4353442,
+      "answer": true
+    },
+    {
+      "query": 14,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.359375000000001,
+      "total_ns": 4392106,
+      "build_ns": 0,
+      "nonbuild_ns": 4392106,
+      "answer": true
+    },
+    {
+      "query": 15,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.367187500000001,
+      "total_ns": 4344098,
+      "build_ns": 0,
+      "nonbuild_ns": 4344098,
+      "answer": true
+    },
+    {
+      "query": 16,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.375000000000001,
+      "total_ns": 4363739,
+      "build_ns": 0,
+      "nonbuild_ns": 4363739,
+      "answer": true
+    },
+    {
+      "query": 17,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.382812500000001,
+      "total_ns": 4355560,
+      "build_ns": 0,
+      "nonbuild_ns": 4355560,
+      "answer": true
+    },
+    {
+      "query": 18,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.390625000000001,
+      "total_ns": 4341713,
+      "build_ns": 0,
+      "nonbuild_ns": 4341713,
+      "answer": true
+    },
+    {
+      "query": 19,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.398437500000001,
+      "total_ns": 4366177,
+      "build_ns": 0,
+      "nonbuild_ns": 4366177,
+      "answer": true
+    },
+    {
+      "query": 20,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.406250000000001,
+      "total_ns": 4371796,
+      "build_ns": 0,
+      "nonbuild_ns": 4371796,
+      "answer": true
+    },
+    {
+      "query": 21,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.414062500000001,
+      "total_ns": 4602031,
+      "build_ns": 0,
+      "nonbuild_ns": 4602031,
+      "answer": true
+    },
+    {
+      "query": 22,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.421875000000001,
+      "total_ns": 4332333,
+      "build_ns": 0,
+      "nonbuild_ns": 4332333,
+      "answer": true
+    },
+    {
+      "query": 23,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.429687500000001,
+      "total_ns": 4338421,
+      "build_ns": 0,
+      "nonbuild_ns": 4338421,
+      "answer": true
+    },
+    {
+      "query": 24,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.437500000000001,
+      "total_ns": 4353606,
+      "build_ns": 0,
+      "nonbuild_ns": 4353606,
+      "answer": true
+    },
+    {
+      "query": 25,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.445312500000001,
+      "total_ns": 4371762,
+      "build_ns": 0,
+      "nonbuild_ns": 4371762,
+      "answer": true
+    },
+    {
+      "query": 26,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.453125000000001,
+      "total_ns": 4340727,
+      "build_ns": 0,
+      "nonbuild_ns": 4340727,
+      "answer": true
+    },
+    {
+      "query": 27,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.460937500000001,
+      "total_ns": 4357993,
+      "build_ns": 0,
+      "nonbuild_ns": 4357993,
+      "answer": true
+    },
+    {
+      "query": 28,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.468750000000001,
+      "total_ns": 4348529,
+      "build_ns": 0,
+      "nonbuild_ns": 4348529,
+      "answer": true
+    },
+    {
+      "query": 29,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.476562500000001,
+      "total_ns": 4386582,
+      "build_ns": 0,
+      "nonbuild_ns": 4386582,
+      "answer": true
+    },
+    {
+      "query": 30,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.484375000000001,
+      "total_ns": 4313253,
+      "build_ns": 0,
+      "nonbuild_ns": 4313253,
+      "answer": true
+    },
+    {
+      "query": 31,
+      "version": 0,
+      "edge": "transition-fork-AIR",
+      "departure_s": 6.492187500000001,
+      "total_ns": 4347383,
+      "build_ns": 0,
+      "nonbuild_ns": 4347383,
+      "answer": true
+    }
+  ],
+  "error": null,
+  "completed_queries": 32,
+  "result_sha256": "089b657a18d20f3311a0cca3e00c84f4e7157a6ca1b443d932f9cd526acb09fc",
+  "workload": 239,
+  "repetition": 0,
+  "spec": {
+    "base": 23,
+    "family": "vertical",
+    "queries": 32,
+    "unique": 1,
+    "refresh": false,
+    "arithmetic": "fractional_nextafter"
+  }
+}

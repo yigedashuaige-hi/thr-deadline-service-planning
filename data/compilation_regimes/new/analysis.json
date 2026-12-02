@@ -1,0 +1,22 @@
+{
+  "status": "COMPLETE",
+  "source": "bounded occupancy-only streams",
+  "base_count": 8,
+  "paired_workloads": 240,
+  "timed_streams": 1440,
+  "instrumented_streams": 480,
+  "total_actual_predicate_calls": 83136,
+  "noncap_mismatches": 0,
+  "capped_streams": 0,
+  "unanticipated_errors": [],
+  "disjoint_cost_reconciled": true,
+  "model": {
+    "prediction_workloads": 192,
+    "calibration_workloads": 24,
+    "sign_accuracy": 0.9583333333333334,
+    "mean_absolute_error_ms": 175.72147529296876,
+    "median_absolute_error_ms": 23.99507400000001,
+    "caution": "Separate instrumented calibration versus uninstrumented target repeats; constant per-query/per-build costs can fail under early rejection, shared masks, heterogeneous edges and forecast changes. No fitted padding."
+  },
+  "limits": "Eight reused exposed bases; no new independent scene or rescue outcome; descriptive conditional query costs. Input loading and edge construction outside fixed-input timing; not deployment cold start."
+}

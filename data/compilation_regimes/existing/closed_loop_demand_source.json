@@ -1,0 +1,5 @@
+{
+  "source": "results/phase9-e1-public-v1/analysis/calls.csv",
+  "sha256": "4f1a7bf1fe938d0d31df74e929662c8753f3beae433b49372277b2902274c363",
+  "method": "Read original audited call table only; no new formal runner or full raw re-audit"
+}

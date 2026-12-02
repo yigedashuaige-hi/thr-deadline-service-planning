@@ -12,24 +12,27 @@
 | Additional descriptive p90 intervals | `analysis/tail/tail_cluster_bootstrap.py`, `.json`, `.csv` | Included in recorded-statistics command;24 base clusters, 10,000 draws, seed 771119 |
 | Figure8 public forecast, departure windows and actual rejected LAND | `data/paper/e1_case_*`; raw cells `e1/main/3024/`–`e1/main/3030/` (THR:3026) | `python3 -m experiments.unpack_raw --e1-base 432 --output outputs/case-0432` |
 | Figure9 E1 success, control computation and work | `data/e1/methods.csv`, `calls.csv`, `contrasts.csv`, `episodes.csv` | `figures/plot_paper.py` provides data-driven summary views |
-| Figure10 reusable window mechanism | `data/timing/aggregate.csv`, `paired.csv`, `profile-costs.csv` | Same per-input and base-cluster units as the paper |
+| Fixed-input compiler comparison (Supplement Figure S4) | `data/timing/aggregate.csv`, `paired.csv`, `profile-costs.csv` | Same per-input and base-cluster units as the paper |
+| Controlled compilation regimes (main Figure 4, Supplement Table S23 and Figures S5–S7) | `data/compilation_regimes/new/`, `existing/`, `streams/`, `stream-ledger.jsonl` | 240 paired workloads on eight reused instances; 83,136 matching occupancy-predicate calls. `analyze.py` reconstructs the 30-cell matrix and cost model from retained streams. Query streams are distinct from closed-loop missions. |
+| E1 closed-loop window demand and planning time | `data/compilation_regimes/existing/closed_loop_demand.csv`, `data/e1/episodes.csv` | Existing call-level occupancy demand paired with Supplement Table S12 episode planning time |
 
 ## Publication artwork
 
 `figures/assets/` retains the supplied final artwork in its original formats:
 
-- Figures1–3: task, planning architecture and departure-window construction.
-- Figures4–7: recorded E0 case, main outcomes, component controls and endpoint semantics.
+- Figures1–3: task, planning architecture and departure-window construction. The current main-paper Figure 1 is the vector `Figure3_Departure_Windows.pdf`, with editable SVG and high-resolution raster exports.
+- Figures4–7: recorded E0 case, main outcomes, component controls and endpoint semantics. The current main-paper Figure 2 is the vector `Figure5_Main_Results.pdf`.
 - Figure8: `Figure8_E1_ICAPS_Main.svg/.pdf` and `Figure8_E1_Full_Supplement.svg/.pdf`.
-- Figures9–10: `Figure9_E1_ICAPS_Refined.svg/.pdf` and `Figure10_E1_ICAPS_Refined.svg/.pdf`.
+- Figures9–11: `Figure9_E1_ICAPS_Refined.svg/.pdf`, `Figure10_E1_ICAPS_Refined.svg/.pdf`, and the current main-paper mechanism Figure 4 `Figure11_Compilation_Regimes.svg/.pdf`.
+- Controlled-study Supplement figures: `Compilation_Controlled_Query_Refresh`, `Compilation_Cost_Accounting`, and `Compilation_Existing_Load_Reuse` in PDF/SVG.
 
-The Figure8 (both layouts), Figure9 and Figure10 publication PDFs use vector text outlines; their original SVGs retain editable text. The outlined PDFs preserve vector geometry without rasterizing the figures.
+The Figure8 (both layouts), Figure9, Figure10 and new vector publication PDFs use text outlines where needed; their SVGs retain editable text. The outlined PDFs preserve vector geometry without rasterizing the figures.
 
 These are the final publication assets. The plot command generates numeric summary views from the released CSVs; it does not raster-trace the supplied artwork. The original E1 plotting implementation is `e1_public/materials.py`. Figure8 depicts the initial issued forecast and overlays the actual recorded execution outcome; its predicted witness remains distinct from realized future truth. Figure9 call counts are not episode sample sizes. Figure10 paired median differences are computed within pairs rather than as differences between marginal medians.
 
 The ICAPS main paper and technical supplement are in `paper/`. All figure assets referenced by their LaTeX are included. The RAS alternative remains an internal alternative manuscript; both drafts use the same underlying evidence.
 
-The main paper includes the existing E1 deadline-index breakdown from `data/e1/subgroups.csv` (Supplement Table S16). Figure1 uses the departure-window construction asset; Supplement8.2 gives its integer-endpoint conversion. Figure10 uses complete-decision latency for the fixed-input timing metric.
+The main paper includes the existing E1 deadline-index breakdown from `data/e1/subgroups.csv` (Supplement Table S16). Figure1 uses the departure-window construction asset; Supplement8.2 gives its integer-endpoint conversion. The former fixed-input Figure10 is now Supplement Figure S4; main Figure4 combines fixed-input demand with the new repeated-query regime.
 
 ## Recorded E0 illustration in the RAS alternative
 

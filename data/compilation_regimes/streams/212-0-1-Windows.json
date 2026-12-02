@@ -1,0 +1,154 @@
+{
+  "method": "Windows",
+  "instrumented": true,
+  "total_ns": 8696384,
+  "answers": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "phases": [
+    {
+      "version": 0,
+      "forecast_id": "e1-6f28144d2e988fdc1135",
+      "init_ns": 36935,
+      "start_query": 0,
+      "work": {
+        "feasibility_calls": 4,
+        "window_hits": 3,
+        "window_misses": 1,
+        "geometry_point_checks": 57,
+        "frame_cell_predicates": 2904,
+        "cell_mask_hits": 68,
+        "cell_mask_misses": 8,
+        "point_fallback_calls": 0,
+        "forecast_query_calls": 0,
+        "boundary_fallbacks": 0,
+        "general_fallbacks": 0,
+        "uncovered_calls": 0,
+        "build_ms": 4.361672006780282
+      }
+    },
+    {
+      "version": 1,
+      "forecast_id": "e1-52cd6e228498d144c5d9",
+      "init_ns": 19418,
+      "start_query": 4,
+      "work": {
+        "feasibility_calls": 4,
+        "window_hits": 3,
+        "window_misses": 1,
+        "geometry_point_checks": 57,
+        "frame_cell_predicates": 2904,
+        "cell_mask_hits": 68,
+        "cell_mask_misses": 8,
+        "point_fallback_calls": 0,
+        "forecast_query_calls": 0,
+        "boundary_fallbacks": 0,
+        "general_fallbacks": 0,
+        "uncovered_calls": 0,
+        "build_ms": 4.040105995954946
+      }
+    }
+  ],
+  "query_measurements": [
+    {
+      "query": 0,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.25,
+      "total_ns": 4386881,
+      "build_ns": 4359286,
+      "nonbuild_ns": 27595,
+      "answer": true
+    },
+    {
+      "query": 1,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.2578125,
+      "total_ns": 9956,
+      "build_ns": 0,
+      "nonbuild_ns": 9956,
+      "answer": true
+    },
+    {
+      "query": 2,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.265625,
+      "total_ns": 5624,
+      "build_ns": 0,
+      "nonbuild_ns": 5624,
+      "answer": true
+    },
+    {
+      "query": 3,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.2734375,
+      "total_ns": 4793,
+      "build_ns": 0,
+      "nonbuild_ns": 4793,
+      "answer": true
+    },
+    {
+      "query": 4,
+      "version": 1,
+      "edge": "delivery",
+      "departure_s": 6.28125,
+      "total_ns": 4046818,
+      "build_ns": 4038648,
+      "nonbuild_ns": 8170,
+      "answer": true
+    },
+    {
+      "query": 5,
+      "version": 1,
+      "edge": "delivery",
+      "departure_s": 6.2890625,
+      "total_ns": 7226,
+      "build_ns": 0,
+      "nonbuild_ns": 7226,
+      "answer": true
+    },
+    {
+      "query": 6,
+      "version": 1,
+      "edge": "delivery",
+      "departure_s": 6.296875,
+      "total_ns": 5147,
+      "build_ns": 0,
+      "nonbuild_ns": 5147,
+      "answer": true
+    },
+    {
+      "query": 7,
+      "version": 1,
+      "edge": "delivery",
+      "departure_s": 6.3046875,
+      "total_ns": 4918,
+      "build_ns": 0,
+      "nonbuild_ns": 4918,
+      "answer": true
+    }
+  ],
+  "error": null,
+  "completed_queries": 8,
+  "result_sha256": "555e89566ff38fdcdda2236d19775bbcab16949e99dbab373200fcf12b1b1c15",
+  "workload": 212,
+  "repetition": 0,
+  "spec": {
+    "base": 23,
+    "family": "short_ground",
+    "queries": 8,
+    "unique": 1,
+    "refresh": true,
+    "arithmetic": "canonical"
+  }
+}

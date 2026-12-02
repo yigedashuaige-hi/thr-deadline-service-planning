@@ -1,0 +1,45 @@
+{
+  "method": "Windows",
+  "instrumented": false,
+  "total_ns": 4876609,
+  "answers": [
+    true
+  ],
+  "phases": [
+    {
+      "version": 0,
+      "forecast_id": "e1-e74f11a8a0f01ace8b1f",
+      "init_ns": 34809,
+      "start_query": 0,
+      "work": {
+        "feasibility_calls": 1,
+        "window_hits": 0,
+        "window_misses": 1,
+        "geometry_point_checks": 146,
+        "frame_cell_predicates": 1452,
+        "cell_mask_hits": 180,
+        "cell_mask_misses": 4,
+        "point_fallback_calls": 0,
+        "forecast_query_calls": 0,
+        "boundary_fallbacks": 0,
+        "general_fallbacks": 0,
+        "uncovered_calls": 0,
+        "build_ms": 4.690553992986679
+      }
+    }
+  ],
+  "query_measurements": [],
+  "error": null,
+  "completed_queries": 1,
+  "result_sha256": "1c28f2eb0958c3d15db1f0f0e7f2b8998ca2b8f67ab426a1fbb3d561fe76fad9",
+  "workload": 50,
+  "repetition": 1,
+  "spec": {
+    "base": 5,
+    "family": "vertical",
+    "queries": 1,
+    "unique": 1,
+    "refresh": false,
+    "arithmetic": "canonical"
+  }
+}

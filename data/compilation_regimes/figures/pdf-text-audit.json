@@ -1,0 +1,32 @@
+{
+  "controlled_query_and_refresh.pdf": {
+    "pdf": "results/paper1-compilation-regimes-v1/figures/controlled_query_and_refresh.pdf",
+    "auditable": true,
+    "minimum_required_pt": 5.0,
+    "minimum_found_pt": 7.0,
+    "text_run_count": 38,
+    "below_minimum_count": 0,
+    "below_minimum": [],
+    "warnings": []
+  },
+  "cost_accounting_and_prediction.pdf": {
+    "pdf": "results/paper1-compilation-regimes-v1/figures/cost_accounting_and_prediction.pdf",
+    "auditable": true,
+    "minimum_required_pt": 5.0,
+    "minimum_found_pt": 6.5,
+    "text_run_count": 42,
+    "below_minimum_count": 0,
+    "below_minimum": [],
+    "warnings": []
+  },
+  "existing_load_and_reuse.pdf": {
+    "pdf": "results/paper1-compilation-regimes-v1/figures/existing_load_and_reuse.pdf",
+    "auditable": true,
+    "minimum_required_pt": 5.0,
+    "minimum_found_pt": 6.5,
+    "text_run_count": 42,
+    "below_minimum_count": 0,
+    "below_minimum": [],
+    "warnings": []
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "method": "Direct",
+  "instrumented": true,
+  "total_ns": 87598920,
+  "answers": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "phases": [
+    {
+      "version": 0,
+      "forecast_id": "e1-1f85346ba9198a42c6fd",
+      "init_ns": 22264,
+      "start_query": 0,
+      "work": {
+        "feasibility_calls": 4,
+        "forecast_query_calls": 2344,
+        "cached_cell_times": 2344
+      }
+    },
+    {
+      "version": 1,
+      "forecast_id": "e1-4387a9e943eca0a23632",
+      "init_ns": 174749,
+      "start_query": 4,
+      "work": {
+        "feasibility_calls": 4,
+        "forecast_query_calls": 2344,
+        "cached_cell_times": 2344
+      }
+    }
+  ],
+  "query_measurements": [
+    {
+      "query": 0,
+      "version": 0,
+      "edge": "central-corridor",
+      "departure_s": 6.25,
+      "total_ns": 11434972,
+      "build_ns": 0,
+      "nonbuild_ns": 11434972,
+      "answer": true
+    },
+    {
+      "query": 1,
+      "version": 0,
+      "edge": "central-corridor",
+      "departure_s": 6.2578125,
+      "total_ns": 10595305,
+      "build_ns": 0,
+      "nonbuild_ns": 10595305,
+      "answer": true
+    },
+    {
+      "query": 2,
+      "version": 0,
+      "edge": "central-corridor",
+      "departure_s": 6.265625,
+      "total_ns": 10753207,
+      "build_ns": 0,
+      "nonbuild_ns": 10753207,
+      "answer": true
+    },
+    {
+      "query": 3,
+      "version": 0,
+      "edge": "central-corridor",
+      "departure_s": 6.2734375,
+      "total_ns": 11016493,
+      "build_ns": 0,
+      "nonbuild_ns": 11016493,
+      "answer": true
+    },
+    {
+      "query": 4,
+      "version": 1,
+      "edge": "central-corridor",
+      "departure_s": 6.28125,
+      "total_ns": 11138994,
+      "build_ns": 0,
+      "nonbuild_ns": 11138994,
+      "answer": true
+    },
+    {
+      "query": 5,
+      "version": 1,
+      "edge": "central-corridor",
+      "departure_s": 6.2890625,
+      "total_ns": 10846267,
+      "build_ns": 0,
+      "nonbuild_ns": 10846267,
+      "answer": true
+    },
+    {
+      "query": 6,
+      "version": 1,
+      "edge": "central-corridor",
+      "departure_s": 6.296875,
+      "total_ns": 10661830,
+      "build_ns": 0,
+      "nonbuild_ns": 10661830,
+      "answer": true
+    },
+    {
+      "query": 7,
+      "version": 1,
+      "edge": "central-corridor",
+      "departure_s": 6.3046875,
+      "total_ns": 10785854,
+      "build_ns": 0,
+      "nonbuild_ns": 10785854,
+      "answer": true
+    }
+  ],
+  "error": null,
+  "completed_queries": 8,
+  "result_sha256": "555e89566ff38fdcdda2236d19775bbcab16949e99dbab373200fcf12b1b1c15",
+  "workload": 132,
+  "repetition": 0,
+  "spec": {
+    "base": 12,
+    "family": "long_ground",
+    "queries": 8,
+    "unique": 1,
+    "refresh": true,
+    "arithmetic": "canonical"
+  }
+}

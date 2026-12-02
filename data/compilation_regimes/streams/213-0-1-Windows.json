@@ -1,0 +1,397 @@
+{
+  "method": "Windows",
+  "instrumented": true,
+  "total_ns": 4640354,
+  "answers": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "phases": [
+    {
+      "version": 0,
+      "forecast_id": "e1-6f28144d2e988fdc1135",
+      "init_ns": 26534,
+      "start_query": 0,
+      "work": {
+        "feasibility_calls": 32,
+        "window_hits": 31,
+        "window_misses": 1,
+        "geometry_point_checks": 57,
+        "frame_cell_predicates": 2904,
+        "cell_mask_hits": 68,
+        "cell_mask_misses": 8,
+        "point_fallback_calls": 0,
+        "forecast_query_calls": 0,
+        "boundary_fallbacks": 0,
+        "general_fallbacks": 0,
+        "uncovered_calls": 0,
+        "build_ms": 4.294056008802727
+      }
+    }
+  ],
+  "query_measurements": [
+    {
+      "query": 0,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.25,
+      "total_ns": 4314391,
+      "build_ns": 4290646,
+      "nonbuild_ns": 23745,
+      "answer": true
+    },
+    {
+      "query": 1,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.2578125,
+      "total_ns": 12122,
+      "build_ns": 0,
+      "nonbuild_ns": 12122,
+      "answer": true
+    },
+    {
+      "query": 2,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.265625,
+      "total_ns": 5729,
+      "build_ns": 0,
+      "nonbuild_ns": 5729,
+      "answer": true
+    },
+    {
+      "query": 3,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.2734375,
+      "total_ns": 5469,
+      "build_ns": 0,
+      "nonbuild_ns": 5469,
+      "answer": true
+    },
+    {
+      "query": 4,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.28125,
+      "total_ns": 5174,
+      "build_ns": 0,
+      "nonbuild_ns": 5174,
+      "answer": true
+    },
+    {
+      "query": 5,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.2890625,
+      "total_ns": 4974,
+      "build_ns": 0,
+      "nonbuild_ns": 4974,
+      "answer": true
+    },
+    {
+      "query": 6,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.296875,
+      "total_ns": 5322,
+      "build_ns": 0,
+      "nonbuild_ns": 5322,
+      "answer": true
+    },
+    {
+      "query": 7,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.3046875,
+      "total_ns": 5086,
+      "build_ns": 0,
+      "nonbuild_ns": 5086,
+      "answer": true
+    },
+    {
+      "query": 8,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.3125,
+      "total_ns": 5067,
+      "build_ns": 0,
+      "nonbuild_ns": 5067,
+      "answer": true
+    },
+    {
+      "query": 9,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.3203125,
+      "total_ns": 5172,
+      "build_ns": 0,
+      "nonbuild_ns": 5172,
+      "answer": true
+    },
+    {
+      "query": 10,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.328125,
+      "total_ns": 4849,
+      "build_ns": 0,
+      "nonbuild_ns": 4849,
+      "answer": true
+    },
+    {
+      "query": 11,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.3359375,
+      "total_ns": 4942,
+      "build_ns": 0,
+      "nonbuild_ns": 4942,
+      "answer": true
+    },
+    {
+      "query": 12,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.34375,
+      "total_ns": 5016,
+      "build_ns": 0,
+      "nonbuild_ns": 5016,
+      "answer": true
+    },
+    {
+      "query": 13,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.3515625,
+      "total_ns": 4985,
+      "build_ns": 0,
+      "nonbuild_ns": 4985,
+      "answer": true
+    },
+    {
+      "query": 14,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.359375,
+      "total_ns": 4986,
+      "build_ns": 0,
+      "nonbuild_ns": 4986,
+      "answer": true
+    },
+    {
+      "query": 15,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.3671875,
+      "total_ns": 5064,
+      "build_ns": 0,
+      "nonbuild_ns": 5064,
+      "answer": true
+    },
+    {
+      "query": 16,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.375,
+      "total_ns": 5002,
+      "build_ns": 0,
+      "nonbuild_ns": 5002,
+      "answer": true
+    },
+    {
+      "query": 17,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.3828125,
+      "total_ns": 4897,
+      "build_ns": 0,
+      "nonbuild_ns": 4897,
+      "answer": true
+    },
+    {
+      "query": 18,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.390625,
+      "total_ns": 4837,
+      "build_ns": 0,
+      "nonbuild_ns": 4837,
+      "answer": true
+    },
+    {
+      "query": 19,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.3984375,
+      "total_ns": 5095,
+      "build_ns": 0,
+      "nonbuild_ns": 5095,
+      "answer": true
+    },
+    {
+      "query": 20,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.40625,
+      "total_ns": 4977,
+      "build_ns": 0,
+      "nonbuild_ns": 4977,
+      "answer": true
+    },
+    {
+      "query": 21,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.4140625,
+      "total_ns": 5410,
+      "build_ns": 0,
+      "nonbuild_ns": 5410,
+      "answer": true
+    },
+    {
+      "query": 22,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.421875,
+      "total_ns": 5124,
+      "build_ns": 0,
+      "nonbuild_ns": 5124,
+      "answer": true
+    },
+    {
+      "query": 23,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.4296875,
+      "total_ns": 4975,
+      "build_ns": 0,
+      "nonbuild_ns": 4975,
+      "answer": true
+    },
+    {
+      "query": 24,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.4375,
+      "total_ns": 5061,
+      "build_ns": 0,
+      "nonbuild_ns": 5061,
+      "answer": true
+    },
+    {
+      "query": 25,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.4453125,
+      "total_ns": 4936,
+      "build_ns": 0,
+      "nonbuild_ns": 4936,
+      "answer": true
+    },
+    {
+      "query": 26,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.453125,
+      "total_ns": 4915,
+      "build_ns": 0,
+      "nonbuild_ns": 4915,
+      "answer": true
+    },
+    {
+      "query": 27,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.4609375,
+      "total_ns": 4890,
+      "build_ns": 0,
+      "nonbuild_ns": 4890,
+      "answer": true
+    },
+    {
+      "query": 28,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.46875,
+      "total_ns": 5197,
+      "build_ns": 0,
+      "nonbuild_ns": 5197,
+      "answer": true
+    },
+    {
+      "query": 29,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.4765625,
+      "total_ns": 5130,
+      "build_ns": 0,
+      "nonbuild_ns": 5130,
+      "answer": true
+    },
+    {
+      "query": 30,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.484375,
+      "total_ns": 5310,
+      "build_ns": 0,
+      "nonbuild_ns": 5310,
+      "answer": true
+    },
+    {
+      "query": 31,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.4921875,
+      "total_ns": 5015,
+      "build_ns": 0,
+      "nonbuild_ns": 5015,
+      "answer": true
+    }
+  ],
+  "error": null,
+  "completed_queries": 32,
+  "result_sha256": "089b657a18d20f3311a0cca3e00c84f4e7157a6ca1b443d932f9cd526acb09fc",
+  "workload": 213,
+  "repetition": 0,
+  "spec": {
+    "base": 23,
+    "family": "short_ground",
+    "queries": 32,
+    "unique": 1,
+    "refresh": false,
+    "arithmetic": "canonical"
+  }
+}

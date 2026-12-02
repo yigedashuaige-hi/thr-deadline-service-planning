@@ -1,0 +1,17 @@
+searcher,predictor,rho,ci_low,ci_high,available_inputs,role
+THR,expanded,0.4162826542107989,0.10016782185298356,0.700850100835096,72,"post-hoc association,24base clusters; no causal attribution or primary p value"
+THR,queries,0.3706722805625581,0.0498101663170698,0.6652363104996232,72,"post-hoc association,24base clusters; no causal attribution or primary p value"
+THR,unique_builds,0.2937647851586602,-0.03721186265463218,0.6058527656788966,72,"post-hoc association,24base clusters; no causal attribution or primary p value"
+THR,hits,0.7501925523981873,0.5627114179119151,0.881965414568277,72,"post-hoc association,24base clusters; no causal attribution or primary p value"
+THR,direct_forecast_queries,0.4165950393037533,0.1128779116103445,0.6944571889510897,72,"post-hoc association,24base clusters; no causal attribution or primary p value"
+THR,window_geometry_points,0.25712818326056286,-0.07186683656126074,0.5680712315437035,72,"post-hoc association,24base clusters; no causal attribution or primary p value"
+THR,witness_steps,0.15487901545648491,-0.09287015063791519,0.3913883553406258,72,"post-hoc association,24base clusters; no causal attribution or primary p value"
+THR,witness_occupancy_points,-0.33236880310460387,-0.551802350168544,0.005335196516017031,72,"post-hoc association,24base clusters; no causal attribution or primary p value"
+TD-Astar,expanded,0.41708518204871553,0.09948449572760922,0.7027006894406559,72,"post-hoc association,24base clusters; no causal attribution or primary p value"
+TD-Astar,queries,0.3695023009825088,0.04734338233608576,0.6643175439767449,72,"post-hoc association,24base clusters; no causal attribution or primary p value"
+TD-Astar,unique_builds,0.29124605843559387,-0.04382244278880921,0.5993742013140043,72,"post-hoc association,24base clusters; no causal attribution or primary p value"
+TD-Astar,hits,0.754219743885367,0.5690328417913955,0.8838986003701845,72,"post-hoc association,24base clusters; no causal attribution or primary p value"
+TD-Astar,direct_forecast_queries,0.41224573923495295,0.10665161150499185,0.6904647654695821,72,"post-hoc association,24base clusters; no causal attribution or primary p value"
+TD-Astar,window_geometry_points,0.249933185992692,-0.08097602703005136,0.5644581330265745,72,"post-hoc association,24base clusters; no causal attribution or primary p value"
+TD-Astar,witness_steps,0.1509889368905995,-0.09678178562148408,0.39011554280125366,72,"post-hoc association,24base clusters; no causal attribution or primary p value"
+TD-Astar,witness_occupancy_points,,,,0,Not recorded; missing values are not zero

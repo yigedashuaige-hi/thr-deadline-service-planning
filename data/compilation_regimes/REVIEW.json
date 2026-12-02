@@ -1,0 +1,15 @@
+{
+  "status": "PASSED",
+  "review_type": "same-executor deterministic raw/clock/source check",
+  "frozen_source_and_input_bindings": 133,
+  "raw_bindings": 3072,
+  "workload_groups": 480,
+  "streams": 1920,
+  "ledger_entries": 3840,
+  "result_sequence_mismatches": 0,
+  "disjoint_clock_mismatches": 0,
+  "new_mission_runs": 0,
+  "new_physics_worlds": 0,
+  "original_source_hashes_unchanged": true,
+  "protocol_deviation": "Original input-load/asset-preparation wall times not logged; explicitly UNKNOWN, no cold-start claim"
+}

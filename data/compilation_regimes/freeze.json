@@ -1,0 +1,3273 @@
+{
+  "study": "paper1-compilation-regimes-v1",
+  "sources": {
+    "docs/PHASE9_PROTOCOL.md": "cd6677abd4714a2eb0088de9f5799fbe257338dac5f4295b025be5cf4f3b5b11",
+    "e1_public/__init__.py": "6b8009c3e8d417b40b868b084f839823b5dc189bd3d3198c2d35f7caacf80c45",
+    "e1_public/analysis.py": "3145995ffaa40d8fe746e0a4972b4aa3606291e8b6308f619b6739e83c382f12",
+    "e1_public/audit.py": "b54b05e059efadaf313ac3bd9fc0738a911fe25c441053be9fab6bcefa89c44e",
+    "e1_public/design.py": "0c0d2a587345411c952991e0817a5ea977c73f399b9c2e453bfdf077620aec6f",
+    "e1_public/environment.py": "0d2434f18eb80b33ca06123395dc12abcb7092bbc15db2448f6cf593809972fe",
+    "e1_public/materials.py": "ed10b662bf27c94e8da033648fc702c2ad7d8717e0d29c9af90e11a3785bcff2",
+    "e1_public/mechanism.py": "2b8361253329124fdf612983ccc2a8a86115701bb35dfca747137a9a76eb4ec0",
+    "e1_public/methods.py": "c3d403b6c023400330fe7300d61724a7120dd9aa1c8508dbb4ec9190ebf77e95",
+    "e1_public/occupancy.py": "d7cf448672e20cb099f8afcf14bb5e60ba84b50c85646b930373a0b6d25ad56b",
+    "e1_public/pipeline.py": "292bf003bb8120e95f551e7830777172cd74bbf1e0c107b786173933dc4d100d",
+    "e1_public/preflight.py": "d03e23e74ea000d2ba702b4d95cdd18621320146028ed4d06c2f868d98c5d9a4",
+    "e1_public/revalidate.py": "75c94d374232b310532721c3173a0a2a65ab7d80fb62842f897c61c0edcc898e",
+    "e1_public/runner.py": "e6284e6888a5775923623e7e29e0a0f1db5e477a1607b64b5f37ecd2fb35de44",
+    "e1_public/runtime.py": "77a600f511508d09ff0ec58438e7061ed8530db76435233b6bffe610e5f5b3ed",
+    "hybrid_benchmark/__init__.py": "50a39b8db45c7c145f1b59d6734aedbd25efefe7a98192c556556a64ceaded06",
+    "hybrid_benchmark/_runtime/__init__.py": "320adb553c6f76226fd11d040a4db861155d8b626e5ca28ca8534ad2c9bd0baf",
+    "hybrid_benchmark/_runtime/backend.py": "946a196965eb77993480b007556597809b64ae60487cac137755585f7ba9842c",
+    "hybrid_benchmark/_runtime/hazard.py": "57ffa995d857b89d9875c5ed115a8b8eabc2af41cc0f70f0c3a3677ad10ea236",
+    "hybrid_benchmark/_runtime/paired.py": "3a8087649ce23bd3a770b208c33b5bcf14fb1856129229515c039fc8bb994458",
+    "hybrid_benchmark/_runtime/viability_oracle.py": "88c465b86e59ffa6de7f60f64950453e23786a1ede1171dd16a33a4c30c0ab5d",
+    "hybrid_benchmark/benchmark_generator.py": "fb5f75cae25e57a8c27c387bfa94512cb8696f4316cc538e46a78b0d5a71134c",
+    "hybrid_benchmark/benchmark_metrics.py": "6583c7bdd8b3ce15e99e6a8cb4bf4202174918505c722c0da341087e352a109a",
+    "hybrid_benchmark/benchmark_registry.py": "2404b2e9746cb81fffc7c8c6518d0690810da2f0fefad0d85837a258797046ff",
+    "hybrid_benchmark/benchmark_runner.py": "2b6fcee14eed5778698eb1ca0412dca1f1e990449dfd175af644b2f770a1cda1",
+    "hybrid_benchmark/benchmark_sanity.py": "975963ae0c26df66a9e86d664b0820d967c3183fcebd690d54591c9658fb55f9",
+    "hybrid_benchmark/benchmark_structure.py": "3aca51e12f8f602ad364b814aa8b366e0b7d6dbaeffeb3b188d11ca96f6b0271",
+    "hybrid_benchmark/cc_fast.py": "a62cfcdc3c11f1fd6b5eb34300e37beac18b0fc8bf9932a0fc38e5886a9aa839",
+    "hybrid_benchmark/cde_runner.py": "f686e928a2cf604ec7541813ef405a35c65593cb33fe343597dbde6c345954c3",
+    "hybrid_benchmark/cde_sensitivity.py": "2d06a4ca98ac5e88290cf3467a11f2e29ca42f5d18de4a01f7e9be71c97210c3",
+    "hybrid_benchmark/computation_modality.py": "e0bd774200d7615e091f6459c8d70cb3d34d5149d1b39401899e55097a411935",
+    "hybrid_benchmark/contracts.py": "7ecdee52bf18d7b022f70c3523e3ddc4d4342d8c0564ed3b950cc1ea65a739ef",
+    "hybrid_benchmark/development_actions.py": "f46cd590946004b0eb3c864f947ea9bf71f8d1c662fd3f6c11b010f87d71d3c6",
+    "hybrid_benchmark/distribution_audit.py": "a1ea811d143f681c77b5e214709e2a00848f1cfb3e8a4149e491006c9aed9449",
+    "hybrid_benchmark/execution_context.py": "9ab59ff49ef8dbb3d5f4a2db0798bc9257bd3852bdc0c5c266d02fe314bb7e1b",
+    "hybrid_benchmark/forecast.py": "8e668a223f0c8b5caf4f7692c9cf4779aecaeea19a83ac463b4dee8bd35efbd9",
+    "hybrid_benchmark/geometry.py": "4865240132004d78c9f140868e3d90254a5f5b8913a8e0da48379596cb74ded1",
+    "hybrid_benchmark/ground_envelope.py": "c21cf419e55edfe98a70a379015c5b4a540bbd629eaebdc8cc9458647424d803",
+    "hybrid_benchmark/ground_envelope_v2.py": "2433cc9d0f46ee7fd38db47322cdbdf6f9cf782106c6afedcb241c65e8a734e7",
+    "hybrid_benchmark/ground_phases.py": "1ee85e8ff8116a116e90792422af5b556b035d48d6b70e2f2fe5af39fcf6d874",
+    "hybrid_benchmark/ground_phases_v2.py": "1620746479a2538466738d2f47e923327fa813cff65719d1adebd8737add6148",
+    "hybrid_benchmark/logging.py": "4ec7b266fa37323c4163a458f4c0636ef2d413ac52cc8c74371461f7937b365b",
+    "hybrid_benchmark/nominal_ground.py": "b0bd0c72ff2dccc8cceae0b67855ad17a8dfa546cf887975fb6944794b24f683",
+    "hybrid_benchmark/nominal_ground_initial.py": "57623f2edd9dcfff452a6d80ab10fcaf059b1c4d7a8401999e0467344f32cb52",
+    "hybrid_benchmark/phase6_runner.py": "d341f6136fef6e6c83a13dec95125a0e5c960ce019daf06d14591a47c35203d5",
+    "hybrid_benchmark/phase6_statistics.py": "f1be792e852642b577efbdc2fc4062acebc98b97ce751fe18b41e45509b4d869",
+    "hybrid_benchmark/phase7_6_power.py": "e3494199c78264f83a0c4e5ad63a935c8ace62036e6646294671866aca6e0665",
+    "hybrid_benchmark/phase7_6_runner.py": "49a417f7fff90a0938b6437e40ba77b0e1de3175038738abb6b9ae1908b99ad1",
+    "hybrid_benchmark/phase7_6_sets.py": "145e286b41d4db49afb84b968584fea907a056e248e351c7cdf2334bd3bedfc7",
+    "hybrid_benchmark/phase7_6_statistics.py": "a1646b19d9a874909562df863d72f2bed0377508d85501673f6e098bd5638d13",
+    "hybrid_benchmark/phase7_7_certificates.py": "5bb1182d3256f1f3ab9da90f921d8c37fc226e66e309fb114e09fa5813142f93",
+    "hybrid_benchmark/phase7_7_report.py": "c29cc9d6ea417eebddafbd7bd77a7b0e8dc3a86c20b92408ecda755d9b9cfe9d",
+    "hybrid_benchmark/phase7_7_runner.py": "bfaac7f51d5146001ff80d65931535cec31c21ac2c3b81da51ac4da201e8d99b",
+    "hybrid_benchmark/phase7_7_sets.py": "8ad096c00da787b44863b7cbe91c880d9bb4b5e9e73d798abcf7dd3c68d152fc",
+    "hybrid_benchmark/phase7_7_statistics.py": "ad64ad4388e709b09c55c2434f2d68520a08024429ae598d8481b664cb38e0f3",
+    "hybrid_benchmark/phase7_mechanisms.py": "383d8e2aca37a5ce2b072eccb49a01829e8ce7c8945c3c37ed86c0e116de235c",
+    "hybrid_benchmark/phase7_profiling.py": "afd65acc92bc451ad643f576191f77b1856bf23e30eb0040a9db2ac21795251f",
+    "hybrid_benchmark/phase7_runner.py": "14347d5704c4d48dacd96bdcab2847f6200d34a537042ed049bff1192f5b5e0d",
+    "hybrid_benchmark/phase7_sets.py": "d39a4de26ec2358fcc9bd2e5cd1651a50ff9fce3d80d9108b76a04e54a11ab60",
+    "hybrid_benchmark/phase7_statistics.py": "55561f86803fe379d842342368808260d4b46d93f3d93f4dad3b919658c79098",
+    "hybrid_benchmark/phase8b_codex3_audit.py": "811130f9a6962be79242c0fdda4c92374cf8fa3e33f205ae56c9858597d2fe38",
+    "hybrid_benchmark/phase8b_codex3_materials.py": "4844cd6e9f04ad84cb4ce4ce3dfe3595298ab5e34b9c353eda330c059a37f28c",
+    "hybrid_benchmark/phase8b_codex3_report.py": "9df1eaa9f2de5f6c5bfcd97b8baf98a3f93c28649951e6da960cd961286730f4",
+    "hybrid_benchmark/phase8b_codex3_resources.py": "279a904db57e408019b6f01db29298ce051528ccdb3d89b86f1c7e74d8f9bfa3",
+    "hybrid_benchmark/phase8b_evidence.py": "abe1fcac8efbae506b6c489a8dce658b14be469f8783bf12ebf4664d91c26083",
+    "hybrid_benchmark/phase8b_figures.py": "6c3197e143452014604cb06f27082422047e71a71b0c5f6ff6fe6ac1b249e9d4",
+    "hybrid_benchmark/phase8c_cc_fast.py": "72b50b2549e360d327b1039be6df5427a8f7e3ea098bbe292841565215c3fb13",
+    "hybrid_benchmark/phase8c_runner.py": "618ee212d5e263e61b7b135c088b24bd19d54c292c9c3e943ed24b0893eb184a",
+    "hybrid_benchmark/phase8c_statistics.py": "8554f5dd5199a866f8ea5e48a047d496b455ad43d273e4411a3a3004bd35a1ca",
+    "hybrid_benchmark/phase8c_study.py": "4da1adeba3cf0019f6a15085721f08493979223c6572799728d0beedda44d53e",
+    "hybrid_benchmark/planning_budget.py": "f942676a10a556b7806693845f53ce3de69e5152df7c6c331ebb64ee93065653",
+    "hybrid_benchmark/randomness.py": "8479145a9486b205c1b8b5c47bbbbcdfa1172a7fa70a09717a6e10b9a6543104",
+    "hybrid_benchmark/runner.py": "ae7b661833819fa7a513f32213b5419e5b26c3c51f89586f9ca1f2bc7031482b",
+    "hybrid_benchmark/scenario.py": "85267f459d94dd256bbce186ea5c08b56bcdd7fdbee1e7a12843d9d5014b7bae",
+    "hybrid_benchmark/stochastic_viability.py": "3a168b51e05493c287a32483a21af5498c3810425ffc83f963da14085e5cd11e",
+    "hybrid_benchmark/temporal_cc_fast.py": "642c28c6f60e67ad99d6ea7f24753ed71d6549f8c188aaef8fbee7806f216046",
+    "hybrid_benchmark/temporal_runner.py": "6e5af39e7d0c0db1cd2f2652119926f4a056d17cc3b89513f6bfef297c70c08f",
+    "hybrid_benchmark/temporal_study.py": "11de8ca77cfa6de5c98702d5412ff2547871b222c498557622673b97f967830c",
+    "hybrid_benchmark/thr_acceleration_diagnostics.py": "d21796135db416c5a4a12db8238d83485728b93e99401b6040cee7f2c65812ca",
+    "hybrid_benchmark/thr_runner.py": "521870c3cec1213402887fd3e8d6d1e886856aa89a6412d0df65b40069e13aec",
+    "hybrid_benchmark/thr_scenarios.py": "60e2988e2b7cde7a621d77cd2f7e120528af875ffba3662965d2a2824d7188a6",
+    "hybrid_benchmark/thr_v3_cc_fast.py": "14ac0b61c8712048a31cde5354ebf746432a248cb673e7b2446dd84a9f4b4e90",
+    "hybrid_benchmark/thr_v3_runner.py": "a5b875bc795b3446b32c3464ee199346c69087387aa7db09d7922f5cdefbdd53",
+    "hybrid_benchmark/thr_v3_study.py": "27bf3af5b3e99d88004ac1978ca6adaf0413346d4db1a4039511c8d0d85dc085",
+    "planners/__init__.py": "c07cba0c45e6d62c0a2a625dc8024a26a7a61342dd5ef0fba8e3549f0aa4a017",
+    "planners/baseline_common.py": "1ecbbe6f454b2edaa84f5bfb5c95bd7e1dd79902d4aad6223670b3f7dfac6593",
+    "planners/baselines.py": "1cbda4245dd8c2b6347dd224b829a22e1fbc376367839c2e9f473870df6ea159",
+    "planners/bm_mcts.py": "029f03b4b6f13a7c2df11e707d36ea5fe68d8c1263fdb67605310e6b60e2017d",
+    "planners/state_augmented_astar.py": "4e7a7819b6e39fb911476885c1ee47700f30baaaa5f05c93bbb8d921cc62fdb2",
+    "planners/temporal_astar/__init__.py": "915158640a04b762aa228e68a2be74dcefa3885a59d3cfb3fa59c064a815c66e",
+    "planners/temporal_astar/search.py": "c4ca5d4c59916df6e1560637a1ce6f78db5bd8d6ffe1996ba4d3a6cacabc5304",
+    "planners/thr/__init__.py": "71292bdac9349efdc6d42ddec2509528cc5ac448d0398f94b59136a573ce8ef4",
+    "planners/thr/graph.py": "ebeeb87602ccb0c68e376da2044029d7baee8964a86a4dbf69bc4387815e8838",
+    "planners/thr/model.py": "b802729eb7583fced2e3c3921c7ea4a99712d16aa700fba39d5bc15d422ff20f",
+    "planners/thr/model_hf_unknown_fallback_v1.py": "7cc11ea6b38385d231c9d37e04cd5768584346ef726fd2313296e93491455f71",
+    "planners/thr/planner.py": "c432e51aa2701a6b0bb4fc70fc2b97aebd24e8ab25f10f17281ef7aaae9bed96",
+    "planners/thr_v2/__init__.py": "eb6a612d7a4b00307f863be9d7a3a8cc881052ac0abc08a89c8486ae7b8afed1",
+    "planners/thr_v2/adapter.py": "53f4a7343f527072ca3bf073d16d34425ccaad960fd33fdbe394f815f99cb5af",
+    "planners/thr_v2/planner.py": "1be85c40fdd1efe1aaf9a35b4e535963df1fbe2caa1b6d3618753e47ad99aba5",
+    "planners/thr_v2/windows.py": "a60acc24163ac4b5b48855a9e9681353514ac76012ddd0c87b49c8c1e8bcbb79",
+    "planners/thr_v3/__init__.py": "acbb927ef3d07aa1e606c23e0ab4b89579159c1a90b339f2562395600d335e32",
+    "planners/thr_v3/adapter.py": "feca1e263329e46ec379a6832ddcafcf99d7e8a79419719ba7367d88ee07bb20",
+    "planners/thr_v3/planner.py": "78893ed41a5b21e6b06a888fbf1e8de01e747269e56102f12678eda3be92c55b",
+    "planners/thr_v3_ablation/__init__.py": "bdd8c264846e9ea4e8935ef62890597298f0e1a719eae8088a2bb651fd0c5ee2",
+    "planners/thr_v3_ablation/planner.py": "d90db516b691a382d36df077499d43d178357b0be1f70e2ebde826dd23d6b6c2",
+    "results/phase9-e1-public-v1/DEVELOPMENT_REVISION.md": "56ad14ed8b6dad5a74e2c81c6bb56d7d31fda1cbfbe11b61230cf81cd4ab9e5b",
+    "results/phase9-e1-public-v1/METHOD.md": "6c4196b4b26dd352631b4d5f9d79db09d97e52ccbaf388f8d66e635087c178ae",
+    "results/phase9-e1-public-v1/USER_AUTHORIZATION.txt": "4466ce7e72977bb07cc1c1515fbbafc4db15db8d915c50e355f8507d26296514",
+    "scripts/dev_container.sh": "5565246f04e229f1fa1331f13e8a82deb1acb34a87642e277eabaffef4f0c04c",
+    "tests/test_e1_analysis_fixtures.py": "4ff809898709fad2aeb0c81806a7a8be83a6f3e2e6b219ed9ce43f60aaabd705",
+    "tests/test_e1_continuation.py": "7eae1395b8e0f2ef6b2cc42920fc3a235ca7c88476987fbebdea1098a095ce79",
+    "tests/test_e1_public.py": "6a3f7654ba6a77ae37499e0353a156b4b717be2de6dd3331fafbba830ed886a0",
+    "tests/test_e1_runner.py": "8fe075ac7f7425335355b6c9adb7868f347bdb0f4766168576a3807fa9b4919e",
+    "tests/test_e1_statistics.py": "b1f3171e5aa1ee2a7920e19f83c786ce0c6638e3ff6880b8d73b0238091b8ac7",
+    "/workspace/results/paper1-compilation-regimes-v1/streams.py": "7cc87215c5134aecca88edbd4d748cf2e169057ad99910ce7cd3d8ef7df093e3",
+    "/workspace/results/paper1-compilation-regimes-v1/PROTOCOL.md": "a3821ea58ae901c0664c6b0076f9bae20e4f0b6af1159e3fcfb6080f89135490",
+    "/workspace/results/paper1-compilation-regimes-v1/test_streams.py": "bd60544350f764800fcee367ccb530e38b58463cdc8f2fa30528ea9ca7c0aa13",
+    "results/phase9-e1-public-v1/mechanism/input-000.pkl.xz": "ec4dfccb6bb2c53c2fcd3f7688d6c8f893540c9808c94bed1f671eab95a8cea2",
+    "results/phase9-e1-public-v1/mechanism/input-001.pkl.xz": "ebd768dacb20dfba420b29d406868cb6098ba1600259dcaac911caf2b02b5fea",
+    "results/phase9-e1-public-v1/mechanism/input-015.pkl.xz": "b15e2fb019678e140c0d8b1b5dbecece931378e0f7069c2b74c361ad8863fe85",
+    "results/phase9-e1-public-v1/mechanism/input-016.pkl.xz": "44bf26bda9569e7fd1e0ac6e0e6328f8719a512a8bf43d4e868c5f97133e8297",
+    "results/phase9-e1-public-v1/mechanism/input-018.pkl.xz": "0122ab868ce00ac0317f9cc56f1f974cc1e72d0aa73fda21cea2ccda2526557b",
+    "results/phase9-e1-public-v1/mechanism/input-019.pkl.xz": "3d5ae92d5b75ea79b08424e1ab93088807a990b53282f11ff775348187af2f74",
+    "results/phase9-e1-public-v1/mechanism/input-033.pkl.xz": "b8a0f481f6c705e16efe33275aa04e4c33e692f8cb4f3566ff0bab8b59b9084f",
+    "results/phase9-e1-public-v1/mechanism/input-034.pkl.xz": "f317b497371f8cd058ca15152cfcd66e2fd63d50a944ccdbe052074f41e47f13",
+    "results/phase9-e1-public-v1/mechanism/input-036.pkl.xz": "18d91a4597cdf4d6e35a0fd8c6d6a3336344384c4ff8ac5958f0682afa16fecf",
+    "results/phase9-e1-public-v1/mechanism/input-037.pkl.xz": "ebfba71e1be0e3613c0b36c1f8707521718503174a87e29f2c110083990b2060",
+    "results/phase9-e1-public-v1/mechanism/input-051.pkl.xz": "8c119ef3b953d199a75f7da27bca8aa6c8feb8e7a4c9f6799a956cb49fb4ea26",
+    "results/phase9-e1-public-v1/mechanism/input-052.pkl.xz": "9f090d2de7e4a2ec341e9c6a81af062354cce1a2c7404c299cbc8fdcf11e03a9",
+    "results/phase9-e1-public-v1/mechanism/input-054.pkl.xz": "c0d828b6518f35b6ad28988cd1fd7ff9e252da95cd70f0f8c626ce38207e94b1",
+    "results/phase9-e1-public-v1/mechanism/input-055.pkl.xz": "c249f23fd68e6a9e407d626b3ddf023da0b496ac83c29fa37b195b879470b6eb",
+    "results/phase9-e1-public-v1/mechanism/input-069.pkl.xz": "f6c472029494750fe21a82e12bd690213430a246a746f344b18790a005ad25ab",
+    "results/phase9-e1-public-v1/mechanism/input-070.pkl.xz": "c7d4649cd906c209df8de4b67afc7476fac8b02692f62ef066227ddf6eb77dd4"
+  },
+  "frozen_at": 1796121147.3069313,
+  "jobs": [
+    {
+      "base": 0,
+      "family": "short_ground",
+      "queries": 1,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "short_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "short_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "short_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "short_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "fractional_nextafter"
+    },
+    {
+      "base": 0,
+      "family": "long_ground",
+      "queries": 1,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "long_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "long_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "long_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "long_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "fractional_nextafter"
+    },
+    {
+      "base": 0,
+      "family": "vertical",
+      "queries": 1,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "vertical",
+      "queries": 8,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "vertical",
+      "queries": 8,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "vertical",
+      "queries": 128,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "vertical",
+      "queries": 128,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 0,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "fractional_nextafter"
+    },
+    {
+      "base": 5,
+      "family": "short_ground",
+      "queries": 1,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "short_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "short_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "short_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "short_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "fractional_nextafter"
+    },
+    {
+      "base": 5,
+      "family": "long_ground",
+      "queries": 1,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "long_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "long_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "long_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "long_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "fractional_nextafter"
+    },
+    {
+      "base": 5,
+      "family": "vertical",
+      "queries": 1,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "vertical",
+      "queries": 8,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "vertical",
+      "queries": 8,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "vertical",
+      "queries": 128,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "vertical",
+      "queries": 128,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 5,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "fractional_nextafter"
+    },
+    {
+      "base": 6,
+      "family": "short_ground",
+      "queries": 1,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "short_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "short_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "short_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "short_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "fractional_nextafter"
+    },
+    {
+      "base": 6,
+      "family": "long_ground",
+      "queries": 1,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "long_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "long_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "long_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "long_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "fractional_nextafter"
+    },
+    {
+      "base": 6,
+      "family": "vertical",
+      "queries": 1,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "vertical",
+      "queries": 8,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "vertical",
+      "queries": 8,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "vertical",
+      "queries": 128,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "vertical",
+      "queries": 128,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 6,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "fractional_nextafter"
+    },
+    {
+      "base": 11,
+      "family": "short_ground",
+      "queries": 1,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "short_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "short_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "short_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "short_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "fractional_nextafter"
+    },
+    {
+      "base": 11,
+      "family": "long_ground",
+      "queries": 1,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "long_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "long_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "long_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "long_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "fractional_nextafter"
+    },
+    {
+      "base": 11,
+      "family": "vertical",
+      "queries": 1,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "vertical",
+      "queries": 8,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "vertical",
+      "queries": 8,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "vertical",
+      "queries": 128,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "vertical",
+      "queries": 128,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 11,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "fractional_nextafter"
+    },
+    {
+      "base": 12,
+      "family": "short_ground",
+      "queries": 1,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "short_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "short_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "short_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "short_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "fractional_nextafter"
+    },
+    {
+      "base": 12,
+      "family": "long_ground",
+      "queries": 1,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "long_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "long_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "long_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "long_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "fractional_nextafter"
+    },
+    {
+      "base": 12,
+      "family": "vertical",
+      "queries": 1,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "vertical",
+      "queries": 8,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "vertical",
+      "queries": 8,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "vertical",
+      "queries": 128,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "vertical",
+      "queries": 128,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 12,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "fractional_nextafter"
+    },
+    {
+      "base": 17,
+      "family": "short_ground",
+      "queries": 1,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "short_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "short_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "short_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "short_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "fractional_nextafter"
+    },
+    {
+      "base": 17,
+      "family": "long_ground",
+      "queries": 1,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "long_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "long_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "long_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "long_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "fractional_nextafter"
+    },
+    {
+      "base": 17,
+      "family": "vertical",
+      "queries": 1,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "vertical",
+      "queries": 8,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "vertical",
+      "queries": 8,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "vertical",
+      "queries": 128,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "vertical",
+      "queries": 128,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 17,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "fractional_nextafter"
+    },
+    {
+      "base": 18,
+      "family": "short_ground",
+      "queries": 1,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "short_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "short_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "short_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "short_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "fractional_nextafter"
+    },
+    {
+      "base": 18,
+      "family": "long_ground",
+      "queries": 1,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "long_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "long_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "long_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "long_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "fractional_nextafter"
+    },
+    {
+      "base": 18,
+      "family": "vertical",
+      "queries": 1,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "vertical",
+      "queries": 8,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "vertical",
+      "queries": 8,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "vertical",
+      "queries": 128,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "vertical",
+      "queries": 128,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 18,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "fractional_nextafter"
+    },
+    {
+      "base": 23,
+      "family": "short_ground",
+      "queries": 1,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "short_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "short_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "short_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "short_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "short_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "fractional_nextafter"
+    },
+    {
+      "base": 23,
+      "family": "long_ground",
+      "queries": 1,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "long_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "long_ground",
+      "queries": 8,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "long_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "long_ground",
+      "queries": 128,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "long_ground",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "fractional_nextafter"
+    },
+    {
+      "base": 23,
+      "family": "vertical",
+      "queries": 1,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "vertical",
+      "queries": 8,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "vertical",
+      "queries": 8,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 1,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "vertical",
+      "queries": 128,
+      "unique": 4,
+      "refresh": false,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "vertical",
+      "queries": 128,
+      "unique": 4,
+      "refresh": true,
+      "arithmetic": "canonical"
+    },
+    {
+      "base": 23,
+      "family": "vertical",
+      "queries": 32,
+      "unique": 1,
+      "refresh": false,
+      "arithmetic": "fractional_nextafter"
+    }
+  ],
+  "assets": [
+    {
+      "base": 0,
+      "family": "short_ground",
+      "edges": [
+        {
+          "name": "delivery",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.123385793,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "lane1-edge0",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.123385793,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "lane1-edge2",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.123385793,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "stem",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.123385793,
+          "occupancy_samples": 23
+        }
+      ],
+      "inputs": [
+        {
+          "forecast_id": "e1-074ebd23c9be5f23ccc8",
+          "issue_time": 0.0,
+          "observation_time": 0.0
+        },
+        {
+          "forecast_id": "e1-4876d6d270a5d687fcf3",
+          "issue_time": 6.0,
+          "observation_time": 6.0
+        }
+      ]
+    },
+    {
+      "base": 0,
+      "family": "long_ground",
+      "edges": [
+        {
+          "name": "central-corridor",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 17.725043293,
+          "occupancy_samples": 179
+        },
+        {
+          "name": "lane2-edge1",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 14.888378293,
+          "occupancy_samples": 150
+        },
+        {
+          "name": "lane1-edge1",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 14.888378293,
+          "occupancy_samples": 150
+        },
+        {
+          "name": "lane0-edge1",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 14.888378293,
+          "occupancy_samples": 150
+        }
+      ],
+      "inputs": [
+        {
+          "forecast_id": "e1-074ebd23c9be5f23ccc8",
+          "issue_time": 0.0,
+          "observation_time": 0.0
+        },
+        {
+          "forecast_id": "e1-4876d6d270a5d687fcf3",
+          "issue_time": 6.0,
+          "observation_time": 6.0
+        }
+      ]
+    },
+    {
+      "base": 0,
+      "family": "vertical",
+      "edges": [
+        {
+          "name": "transition-fork-AIR",
+          "kind": "TAKEOFF",
+          "from_mode": "GROUND",
+          "to_mode": "AIR",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "transition-fork-GROUND",
+          "kind": "LAND",
+          "from_mode": "AIR",
+          "to_mode": "GROUND",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "transition-goal-GROUND",
+          "kind": "LAND",
+          "from_mode": "AIR",
+          "to_mode": "GROUND",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "transition-lane0-0-AIR",
+          "kind": "TAKEOFF",
+          "from_mode": "GROUND",
+          "to_mode": "AIR",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        }
+      ],
+      "inputs": [
+        {
+          "forecast_id": "e1-074ebd23c9be5f23ccc8",
+          "issue_time": 0.0,
+          "observation_time": 0.0
+        },
+        {
+          "forecast_id": "e1-4876d6d270a5d687fcf3",
+          "issue_time": 6.0,
+          "observation_time": 6.0
+        }
+      ]
+    },
+    {
+      "base": 5,
+      "family": "short_ground",
+      "edges": [
+        {
+          "name": "delivery",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.109058895,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "lane1-edge0",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.109058895,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "lane1-edge7",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.109058895,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "stem",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.109058895,
+          "occupancy_samples": 23
+        }
+      ],
+      "inputs": [
+        {
+          "forecast_id": "e1-e74f11a8a0f01ace8b1f",
+          "issue_time": 0.0,
+          "observation_time": 0.0
+        },
+        {
+          "forecast_id": "e1-ae4e3c99be0674b9e20a",
+          "issue_time": 6.0,
+          "observation_time": 6.0
+        }
+      ]
+    },
+    {
+      "base": 5,
+      "family": "long_ground",
+      "edges": [
+        {
+          "name": "central-corridor",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 34.061620181,
+          "occupancy_samples": 342
+        },
+        {
+          "name": "rung2-1-5",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 6.522200366,
+          "occupancy_samples": 67
+        },
+        {
+          "name": "rung2-1-4",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 6.522200366,
+          "occupancy_samples": 67
+        },
+        {
+          "name": "rung2-1-3",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 6.522200366,
+          "occupancy_samples": 67
+        }
+      ],
+      "inputs": [
+        {
+          "forecast_id": "e1-e74f11a8a0f01ace8b1f",
+          "issue_time": 0.0,
+          "observation_time": 0.0
+        },
+        {
+          "forecast_id": "e1-ae4e3c99be0674b9e20a",
+          "issue_time": 6.0,
+          "observation_time": 6.0
+        }
+      ]
+    },
+    {
+      "base": 5,
+      "family": "vertical",
+      "edges": [
+        {
+          "name": "transition-fork-AIR",
+          "kind": "TAKEOFF",
+          "from_mode": "GROUND",
+          "to_mode": "AIR",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "transition-fork-GROUND",
+          "kind": "LAND",
+          "from_mode": "AIR",
+          "to_mode": "GROUND",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "transition-goal-GROUND",
+          "kind": "LAND",
+          "from_mode": "AIR",
+          "to_mode": "GROUND",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "transition-lane0-0-AIR",
+          "kind": "TAKEOFF",
+          "from_mode": "GROUND",
+          "to_mode": "AIR",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        }
+      ],
+      "inputs": [
+        {
+          "forecast_id": "e1-e74f11a8a0f01ace8b1f",
+          "issue_time": 0.0,
+          "observation_time": 0.0
+        },
+        {
+          "forecast_id": "e1-ae4e3c99be0674b9e20a",
+          "issue_time": 6.0,
+          "observation_time": 6.0
+        }
+      ]
+    },
+    {
+      "base": 6,
+      "family": "short_ground",
+      "edges": [
+        {
+          "name": "delivery",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.14524692,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "lane1-edge0",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.14524692,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "lane1-edge2",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.14524692,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "stem",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.14524692,
+          "occupancy_samples": 23
+        }
+      ],
+      "inputs": [
+        {
+          "forecast_id": "e1-2bf8b923dac914044120",
+          "issue_time": 0.0,
+          "observation_time": 0.0
+        },
+        {
+          "forecast_id": "e1-09a8d00c4dfc78890a77",
+          "issue_time": 6.0,
+          "observation_time": 6.0
+        }
+      ]
+    },
+    {
+      "base": 6,
+      "family": "long_ground",
+      "edges": [
+        {
+          "name": "central-corridor",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 12.369404435,
+          "occupancy_samples": 125
+        },
+        {
+          "name": "lane2-edge1",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 9.448216574,
+          "occupancy_samples": 96
+        },
+        {
+          "name": "lane1-edge1",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 9.448216574,
+          "occupancy_samples": 96
+        },
+        {
+          "name": "lane0-edge1",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 9.448216574,
+          "occupancy_samples": 96
+        }
+      ],
+      "inputs": [
+        {
+          "forecast_id": "e1-2bf8b923dac914044120",
+          "issue_time": 0.0,
+          "observation_time": 0.0
+        },
+        {
+          "forecast_id": "e1-09a8d00c4dfc78890a77",
+          "issue_time": 6.0,
+          "observation_time": 6.0
+        }
+      ]
+    },
+    {
+      "base": 6,
+      "family": "vertical",
+      "edges": [
+        {
+          "name": "transition-fork-AIR",
+          "kind": "TAKEOFF",
+          "from_mode": "GROUND",
+          "to_mode": "AIR",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "transition-fork-GROUND",
+          "kind": "LAND",
+          "from_mode": "AIR",
+          "to_mode": "GROUND",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "transition-goal-GROUND",
+          "kind": "LAND",
+          "from_mode": "AIR",
+          "to_mode": "GROUND",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "transition-lane0-0-AIR",
+          "kind": "TAKEOFF",
+          "from_mode": "GROUND",
+          "to_mode": "AIR",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        }
+      ],
+      "inputs": [
+        {
+          "forecast_id": "e1-2bf8b923dac914044120",
+          "issue_time": 0.0,
+          "observation_time": 0.0
+        },
+        {
+          "forecast_id": "e1-09a8d00c4dfc78890a77",
+          "issue_time": 6.0,
+          "observation_time": 6.0
+        }
+      ]
+    },
+    {
+      "base": 11,
+      "family": "short_ground",
+      "edges": [
+        {
+          "name": "delivery",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.140898493,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "lane1-edge0",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.140898493,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "lane1-edge7",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.140898493,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "stem",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.140898493,
+          "occupancy_samples": 23
+        }
+      ],
+      "inputs": [
+        {
+          "forecast_id": "e1-91f9c25cbc1a01083c91",
+          "issue_time": 0.0,
+          "observation_time": 0.0
+        },
+        {
+          "forecast_id": "e1-54d7497786f39906430a",
+          "issue_time": 6.0,
+          "observation_time": 6.0
+        }
+      ]
+    },
+    {
+      "base": 11,
+      "family": "long_ground",
+      "edges": [
+        {
+          "name": "central-corridor",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 35.545352095,
+          "occupancy_samples": 357
+        },
+        {
+          "name": "rung2-1-5",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 6.754568683,
+          "occupancy_samples": 69
+        },
+        {
+          "name": "rung2-1-4",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 6.754568683,
+          "occupancy_samples": 69
+        },
+        {
+          "name": "rung2-1-3",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 6.754568683,
+          "occupancy_samples": 69
+        }
+      ],
+      "inputs": [
+        {
+          "forecast_id": "e1-91f9c25cbc1a01083c91",
+          "issue_time": 0.0,
+          "observation_time": 0.0
+        },
+        {
+          "forecast_id": "e1-54d7497786f39906430a",
+          "issue_time": 6.0,
+          "observation_time": 6.0
+        }
+      ]
+    },
+    {
+      "base": 11,
+      "family": "vertical",
+      "edges": [
+        {
+          "name": "transition-fork-AIR",
+          "kind": "TAKEOFF",
+          "from_mode": "GROUND",
+          "to_mode": "AIR",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "transition-fork-GROUND",
+          "kind": "LAND",
+          "from_mode": "AIR",
+          "to_mode": "GROUND",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "transition-goal-GROUND",
+          "kind": "LAND",
+          "from_mode": "AIR",
+          "to_mode": "GROUND",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "transition-lane0-0-AIR",
+          "kind": "TAKEOFF",
+          "from_mode": "GROUND",
+          "to_mode": "AIR",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        }
+      ],
+      "inputs": [
+        {
+          "forecast_id": "e1-91f9c25cbc1a01083c91",
+          "issue_time": 0.0,
+          "observation_time": 0.0
+        },
+        {
+          "forecast_id": "e1-54d7497786f39906430a",
+          "issue_time": 6.0,
+          "observation_time": 6.0
+        }
+      ]
+    },
+    {
+      "base": 12,
+      "family": "short_ground",
+      "edges": [
+        {
+          "name": "delivery",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.153059156,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "lane1-edge0",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.153059156,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "lane1-edge2",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.153059156,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "stem",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.153059156,
+          "occupancy_samples": 23
+        }
+      ],
+      "inputs": [
+        {
+          "forecast_id": "e1-1f85346ba9198a42c6fd",
+          "issue_time": 0.0,
+          "observation_time": 0.0
+        },
+        {
+          "forecast_id": "e1-4387a9e943eca0a23632",
+          "issue_time": 6.0,
+          "observation_time": 6.0
+        }
+      ]
+    },
+    {
+      "base": 12,
+      "family": "long_ground",
+      "edges": [
+        {
+          "name": "central-corridor",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 18.379953241,
+          "occupancy_samples": 185
+        },
+        {
+          "name": "lane2-edge1",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 15.429608862,
+          "occupancy_samples": 156
+        },
+        {
+          "name": "lane1-edge1",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 15.429608862,
+          "occupancy_samples": 156
+        },
+        {
+          "name": "lane0-edge1",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 15.429608862,
+          "occupancy_samples": 156
+        }
+      ],
+      "inputs": [
+        {
+          "forecast_id": "e1-1f85346ba9198a42c6fd",
+          "issue_time": 0.0,
+          "observation_time": 0.0
+        },
+        {
+          "forecast_id": "e1-4387a9e943eca0a23632",
+          "issue_time": 6.0,
+          "observation_time": 6.0
+        }
+      ]
+    },
+    {
+      "base": 12,
+      "family": "vertical",
+      "edges": [
+        {
+          "name": "transition-fork-AIR",
+          "kind": "TAKEOFF",
+          "from_mode": "GROUND",
+          "to_mode": "AIR",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "transition-fork-GROUND",
+          "kind": "LAND",
+          "from_mode": "AIR",
+          "to_mode": "GROUND",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "transition-goal-GROUND",
+          "kind": "LAND",
+          "from_mode": "AIR",
+          "to_mode": "GROUND",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "transition-lane0-0-AIR",
+          "kind": "TAKEOFF",
+          "from_mode": "GROUND",
+          "to_mode": "AIR",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        }
+      ],
+      "inputs": [
+        {
+          "forecast_id": "e1-1f85346ba9198a42c6fd",
+          "issue_time": 0.0,
+          "observation_time": 0.0
+        },
+        {
+          "forecast_id": "e1-4387a9e943eca0a23632",
+          "issue_time": 6.0,
+          "observation_time": 6.0
+        }
+      ]
+    },
+    {
+      "base": 17,
+      "family": "short_ground",
+      "edges": [
+        {
+          "name": "delivery",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.127102071,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "lane1-edge0",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.127102071,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "lane1-edge7",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.127102071,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "stem",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.127102071,
+          "occupancy_samples": 23
+        }
+      ],
+      "inputs": [
+        {
+          "forecast_id": "e1-a23f4faec9f7366bfa6a",
+          "issue_time": 0.0,
+          "observation_time": 0.0
+        },
+        {
+          "forecast_id": "e1-151a5c66721521df16bd",
+          "issue_time": 6.0,
+          "observation_time": 6.0
+        }
+      ]
+    },
+    {
+      "base": 17,
+      "family": "long_ground",
+      "edges": [
+        {
+          "name": "central-corridor",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 52.026067265,
+          "occupancy_samples": 522
+        },
+        {
+          "name": "rung2-1-5",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 9.268716285,
+          "occupancy_samples": 94
+        },
+        {
+          "name": "rung2-1-4",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 9.268716285,
+          "occupancy_samples": 94
+        },
+        {
+          "name": "rung2-1-3",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 9.268716285,
+          "occupancy_samples": 94
+        }
+      ],
+      "inputs": [
+        {
+          "forecast_id": "e1-a23f4faec9f7366bfa6a",
+          "issue_time": 0.0,
+          "observation_time": 0.0
+        },
+        {
+          "forecast_id": "e1-151a5c66721521df16bd",
+          "issue_time": 6.0,
+          "observation_time": 6.0
+        }
+      ]
+    },
+    {
+      "base": 17,
+      "family": "vertical",
+      "edges": [
+        {
+          "name": "transition-fork-AIR",
+          "kind": "TAKEOFF",
+          "from_mode": "GROUND",
+          "to_mode": "AIR",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "transition-fork-GROUND",
+          "kind": "LAND",
+          "from_mode": "AIR",
+          "to_mode": "GROUND",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "transition-goal-GROUND",
+          "kind": "LAND",
+          "from_mode": "AIR",
+          "to_mode": "GROUND",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "transition-lane0-0-AIR",
+          "kind": "TAKEOFF",
+          "from_mode": "GROUND",
+          "to_mode": "AIR",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        }
+      ],
+      "inputs": [
+        {
+          "forecast_id": "e1-a23f4faec9f7366bfa6a",
+          "issue_time": 0.0,
+          "observation_time": 0.0
+        },
+        {
+          "forecast_id": "e1-151a5c66721521df16bd",
+          "issue_time": 6.0,
+          "observation_time": 6.0
+        }
+      ]
+    },
+    {
+      "base": 18,
+      "family": "short_ground",
+      "edges": [
+        {
+          "name": "delivery",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.215836513,
+          "occupancy_samples": 24
+        },
+        {
+          "name": "lane1-edge0",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.215836513,
+          "occupancy_samples": 24
+        },
+        {
+          "name": "lane1-edge2",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.215836513,
+          "occupancy_samples": 24
+        },
+        {
+          "name": "stem",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.215836513,
+          "occupancy_samples": 24
+        }
+      ],
+      "inputs": [
+        {
+          "forecast_id": "e1-642f8eaed36d4909756e",
+          "issue_time": 0.0,
+          "observation_time": 0.0
+        },
+        {
+          "forecast_id": "e1-69f3f9f75569e25d0c00",
+          "issue_time": 6.0,
+          "observation_time": 6.0
+        }
+      ]
+    },
+    {
+      "base": 18,
+      "family": "long_ground",
+      "edges": [
+        {
+          "name": "central-corridor",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 16.479665545,
+          "occupancy_samples": 166
+        },
+        {
+          "name": "lane2-edge1",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 13.30992576,
+          "occupancy_samples": 135
+        },
+        {
+          "name": "lane1-edge1",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 13.30992576,
+          "occupancy_samples": 135
+        },
+        {
+          "name": "lane0-edge1",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 13.30992576,
+          "occupancy_samples": 135
+        }
+      ],
+      "inputs": [
+        {
+          "forecast_id": "e1-642f8eaed36d4909756e",
+          "issue_time": 0.0,
+          "observation_time": 0.0
+        },
+        {
+          "forecast_id": "e1-69f3f9f75569e25d0c00",
+          "issue_time": 6.0,
+          "observation_time": 6.0
+        }
+      ]
+    },
+    {
+      "base": 18,
+      "family": "vertical",
+      "edges": [
+        {
+          "name": "transition-fork-AIR",
+          "kind": "TAKEOFF",
+          "from_mode": "GROUND",
+          "to_mode": "AIR",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "transition-fork-GROUND",
+          "kind": "LAND",
+          "from_mode": "AIR",
+          "to_mode": "GROUND",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "transition-goal-GROUND",
+          "kind": "LAND",
+          "from_mode": "AIR",
+          "to_mode": "GROUND",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "transition-lane0-0-AIR",
+          "kind": "TAKEOFF",
+          "from_mode": "GROUND",
+          "to_mode": "AIR",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        }
+      ],
+      "inputs": [
+        {
+          "forecast_id": "e1-642f8eaed36d4909756e",
+          "issue_time": 0.0,
+          "observation_time": 0.0
+        },
+        {
+          "forecast_id": "e1-69f3f9f75569e25d0c00",
+          "issue_time": 6.0,
+          "observation_time": 6.0
+        }
+      ]
+    },
+    {
+      "base": 23,
+      "family": "short_ground",
+      "edges": [
+        {
+          "name": "delivery",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.110277178,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "lane1-edge0",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.110277178,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "lane1-edge7",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.110277178,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "stem",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 2.110277178,
+          "occupancy_samples": 23
+        }
+      ],
+      "inputs": [
+        {
+          "forecast_id": "e1-6f28144d2e988fdc1135",
+          "issue_time": 0.0,
+          "observation_time": 0.0
+        },
+        {
+          "forecast_id": "e1-52cd6e228498d144c5d9",
+          "issue_time": 6.0,
+          "observation_time": 6.0
+        }
+      ]
+    },
+    {
+      "base": 23,
+      "family": "long_ground",
+      "edges": [
+        {
+          "name": "central-corridor",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 42.471466523,
+          "occupancy_samples": 426
+        },
+        {
+          "name": "rung2-1-5",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 7.784757093,
+          "occupancy_samples": 79
+        },
+        {
+          "name": "rung2-1-4",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 7.784757093,
+          "occupancy_samples": 79
+        },
+        {
+          "name": "rung2-1-3",
+          "kind": "MOVE",
+          "from_mode": "GROUND",
+          "to_mode": "GROUND",
+          "duration_s": 7.784757093,
+          "occupancy_samples": 79
+        }
+      ],
+      "inputs": [
+        {
+          "forecast_id": "e1-6f28144d2e988fdc1135",
+          "issue_time": 0.0,
+          "observation_time": 0.0
+        },
+        {
+          "forecast_id": "e1-52cd6e228498d144c5d9",
+          "issue_time": 6.0,
+          "observation_time": 6.0
+        }
+      ]
+    },
+    {
+      "base": 23,
+      "family": "vertical",
+      "edges": [
+        {
+          "name": "transition-fork-AIR",
+          "kind": "TAKEOFF",
+          "from_mode": "GROUND",
+          "to_mode": "AIR",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "transition-fork-GROUND",
+          "kind": "LAND",
+          "from_mode": "AIR",
+          "to_mode": "GROUND",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "transition-goal-GROUND",
+          "kind": "LAND",
+          "from_mode": "AIR",
+          "to_mode": "GROUND",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        },
+        {
+          "name": "transition-lane0-0-AIR",
+          "kind": "TAKEOFF",
+          "from_mode": "GROUND",
+          "to_mode": "AIR",
+          "duration_s": 2.166666667,
+          "occupancy_samples": 23
+        }
+      ],
+      "inputs": [
+        {
+          "forecast_id": "e1-6f28144d2e988fdc1135",
+          "issue_time": 0.0,
+          "observation_time": 0.0
+        },
+        {
+          "forecast_id": "e1-52cd6e228498d144c5d9",
+          "issue_time": 6.0,
+          "observation_time": 6.0
+        }
+      ]
+    }
+  ],
+  "timed_streams": 1440,
+  "instrumented_streams": 480,
+  "independent_scene_claim": false,
+  "exposed_bases": 8,
+  "python": "3.10.12 (main, Mar  3 2026, 11:56:32) [GCC 11.4.0]",
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.35",
+  "per_stream_wall_limit_s": 5.0,
+  "repeats": 3,
+  "seed": 91201,
+  "original_search_caps_unchanged": true
+}

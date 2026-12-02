@@ -1,0 +1,123 @@
+{
+  "method": "Direct",
+  "instrumented": true,
+  "total_ns": 11039730,
+  "answers": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "phases": [
+    {
+      "version": 0,
+      "forecast_id": "e1-642f8eaed36d4909756e",
+      "init_ns": 23517,
+      "start_query": 0,
+      "work": {
+        "feasibility_calls": 8,
+        "forecast_query_calls": 640,
+        "cached_cell_times": 640
+      }
+    }
+  ],
+  "query_measurements": [
+    {
+      "query": 0,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.25,
+      "total_ns": 2271784,
+      "build_ns": 0,
+      "nonbuild_ns": 2271784,
+      "answer": true
+    },
+    {
+      "query": 1,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.2578125,
+      "total_ns": 1681512,
+      "build_ns": 0,
+      "nonbuild_ns": 1681512,
+      "answer": true
+    },
+    {
+      "query": 2,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.265625,
+      "total_ns": 1176829,
+      "build_ns": 0,
+      "nonbuild_ns": 1176829,
+      "answer": true
+    },
+    {
+      "query": 3,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.2734375,
+      "total_ns": 1153501,
+      "build_ns": 0,
+      "nonbuild_ns": 1153501,
+      "answer": true
+    },
+    {
+      "query": 4,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.28125,
+      "total_ns": 1145118,
+      "build_ns": 0,
+      "nonbuild_ns": 1145118,
+      "answer": true
+    },
+    {
+      "query": 5,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.2890625,
+      "total_ns": 1147205,
+      "build_ns": 0,
+      "nonbuild_ns": 1147205,
+      "answer": true
+    },
+    {
+      "query": 6,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.296875,
+      "total_ns": 1151067,
+      "build_ns": 0,
+      "nonbuild_ns": 1151067,
+      "answer": true
+    },
+    {
+      "query": 7,
+      "version": 0,
+      "edge": "delivery",
+      "departure_s": 6.3046875,
+      "total_ns": 1151442,
+      "build_ns": 0,
+      "nonbuild_ns": 1151442,
+      "answer": true
+    }
+  ],
+  "error": null,
+  "completed_queries": 8,
+  "result_sha256": "555e89566ff38fdcdda2236d19775bbcab16949e99dbab373200fcf12b1b1c15",
+  "workload": 181,
+  "repetition": 0,
+  "spec": {
+    "base": 18,
+    "family": "short_ground",
+    "queries": 8,
+    "unique": 1,
+    "refresh": false,
+    "arithmetic": "canonical"
+  }
+}

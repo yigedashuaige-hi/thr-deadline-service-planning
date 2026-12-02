@@ -13,10 +13,10 @@
 \author{Anonymous Submission}\date{}
 \begin{document}\maketitle
 \begin{abstract}
-This supplement gives the numerical semantics and proofs, E0/E1 experimental protocols, detailed outcomes and resources, and recorded task cases. Registered success comparisons use their prespecified populations and multiplicity corrections. Subgroup, component, forecast and case analyses are descriptive; the tail-quantile bootstrap is a post-hoc analysis of the recorded fixed-input timings.
+This supplement gives the numerical semantics and proofs, E0/E1 protocols and complete outcomes, recorded task cases, and a query-level analysis of departure-window compilation. The prespecified success comparisons retain their original populations and multiplicity correction; the additional workload analyses describe computational mechanisms.
 \end{abstract}
 \section{Reproducibility and Experimental Protocols}\label{sec:repro}
-Frozen planners, generators, seed registries, recorded E0/E1 outcomes and public-input streams are available at \url{https://anonymous.4open.science/r/thr-deadline-service-planning-B900/}. The repository provides a development example, full-study entry points, recorded-statistics reconstruction and plotting commands. Its implementation map links paper names to frozen source/configuration identifiers: \texttt{thr-v3-admissible-exact-time-v1} (THR), \texttt{v1-r2} (independent TD-A*) and \texttt{paper1-baselines-v1} (Forward/BM-MCTS-style).
+Planners, generators, seed registries, recorded E0/E1 outcomes, public-input streams, and compilation-workload evidence are available at \url{https://anonymous.4open.science/r/thr-deadline-service-planning-B900/}. The repository provides study entry points, recorded-statistics reconstruction and plotting commands. Its implementation map links paper names to source/configuration identifiers: \texttt{thr-v3-admissible-exact-time-v1} (THR), \texttt{v1-r2} (independent TD-A*) and \texttt{paper1-baselines-v1} (Forward/BM-MCTS-style).
 
 E0 contains 480 independently seeded benchmark instances and nine conditions (4,320 runs). Each instance, called a base in the data, fixes layout, hazard, forecast/perception and action/transition streams. The base is the paired analysis unit; repeated decision calls belong to that base. Nominal and stress have independent namespaces and are analyzed separately. E1 uses separate namespaces for its main, prediction and fixed-input studies (Sections~\ref{sec:e1supp}--\ref{sec:e1mechanisms}). All methods receive the issued public forecast and use the same execution and fee contracts. Realized future hazards remain backend-owned.
 
@@ -36,7 +36,11 @@ With the main paper's sampled occupancy requirements $\mathcal Q_e$, the compile
 \begin{equation}
  W_e=\{z\in\mathcal D_e:\chi_e\}\cap\bigcap_{(\delta,c,\mu)\in\mathcal Q_e}\{z:P_\mu(c,k_I(z/10^9+\delta))=1\}.\label{eq:windows}
 \end{equation}
-Let $I$ and $H$ be the absolute first and last issued valid times. The adjacent-frame index $k_I$ includes the implemented floating-point offset, and $P_\mu$ is the mode/site threshold predicate. The covered integer departure domain $\mathcal D_e$ is defined in the main paper; the static-legality predicate $\chi_e$ makes the window set empty when false. Coverage is checked before membership. Intervals use inclusive integer endpoints. The heap orders $(g+h_E,z+h_T,\rho,g,x)$, reopens improved exact keys, and retains equal-energy alternatives to an incumbent. A cap yields UNKNOWN and discards the incumbent. The following arguments give the complete premises and proofs.
+Let $I$ and $H$ be the absolute first and last issued valid times, with $f\geq2$ uniformly spaced frames of step $\Delta$. The implemented adjacent-frame index is
+\begin{equation}
+k_I(t)=\min\!\left(\left\lfloor\frac{\mathrm{clip}_{[I,H]}(t)-I}{\Delta}+10^{-8}\right\rfloor,f-1\right).
+\end{equation}
+Boundary verification evaluates this expression in its original binary64 order, using integer binary search where needed; its dimensionless offset differs from the admission tolerances. $P_\mu$ is the mode/site threshold predicate. The covered integer departure domain $\mathcal D_e$ is defined in the main paper; static legality $\chi_e$ makes the window set empty when false. Coverage is checked before membership. Intervals use inclusive integer endpoints. Actual service integration checks previous and current speed and displacement with $10^{-8}$ tolerances and uses $10^{-8}$\,s hold/time tolerances. The heap orders $(g+h_E,z+h_T,\rho,g,x)$, reopens improved exact keys, and retains equal-energy alternatives to an incumbent. A cap yields UNKNOWN and discards the incumbent. The following arguments give the complete premises and proofs.
 
 \section{Finite-Model Arguments}\label{app:proofs}
 \subsection{Domain and Assumptions}
@@ -119,7 +123,7 @@ Nominal, Forward &32/1&16.15 [10.94,21.35]&$7.92\times10^{-9}$&$7.92\times10^{-9
 Stress, registered R2 &45/4&14.24 [10.42,18.06]&$8.23\times10^{-10}$&$1.65\times10^{-9}$\\
 \bottomrule
 \end{tabular}
-\captionof{table}{Complete original confirmatory family. Paired intervals are the frozen descriptive stratified bootstrap intervals, not simultaneous confidence intervals.}\label{tab:holm}
+\captionof{table}{E0 prespecified three-test family. Paired intervals are pointwise stratified bootstrap intervals, not simultaneous confidence intervals.}\label{tab:holm}
 \end{minipage}\end{center}
 
 Let $b,c$ be the two discordant success counts. The exact two-sided value is $\min(1,2\sum_{j=0}^{\min(b,c)}\binom{b+c}{j}2^{-(b+c)})$, with value 1 when both are zero. Ordered raw values receive Holm factors 3, 2, and 1 with cumulative maxima. Marginal intervals are 95\% Wilson intervals with $z=1.959963984540054$. Paired descriptive intervals use 10,000 multinomial stratified bootstrap draws, PCG64 seed 93571 reset per contrast, and the original family/topology ordering plus stress scale. Nominal and stress analyses use separate populations. BM-MCTS and component comparisons are descriptive.
@@ -298,7 +302,7 @@ The full nine-condition record contains six before-deadline service timeouts. At
 
 Whole-process peak RSS includes public inputs, forecasts, histories, serialization, and process infrastructure. Full THR mean peak is 100.061/162.701\,MiB nominal/stress. Registered R2 has 99.737/145.496\,MiB; THR uses more whole-process memory in both strata. There are 168 interrupted calls with missing expanded diagnostics: 24 nominal and 96 stress in R1, and 48 stress Forward calls. Observed zero-filled totals for those fields are lower bounds on actual work. Full and component THR counters, wall time, and state-cap rates are jointly reported; expanded states and MCTS simulations are not equal work units.
 
-Bounds, windows, labels, heap and model are rebuilt per decision; complete-decision latency includes this work. The 5\,s signal alarm covers the complete decide; handler/unwinding can slightly exceed its nominal duration. The registered MCTS timeout policy can retain a validated complete sequence, whereas THR discards an interrupted incumbent. No cap event occurred for either full method in this study.
+Bounds, windows, labels, heap and model are rebuilt per decision; complete-decision latency includes this work. The 5\,s signal alarm covers the complete decide; handler/unwinding can slightly exceed its nominal duration. The MCTS timeout policy can retain a validated complete sequence, whereas THR discards an interrupted incumbent. No cap event occurred for either full method in this study.
 
 \subsection{Matched Outcome and Resource Composition}
 The matched groups below separate planning cost from differing failure rates. On joint successes, mean decision counts are 4.84/4.91 nominal and 4.97/5.00 stress (THR/BM-MCTS-style). The cost gap persists with similar call counts. Bounded exact-state search and fixed 256-simulation decisions perform different work; the comparison characterizes that trade-off without attributing it to a single optimization.
@@ -338,7 +342,7 @@ Ground-only THR&72&0&0.023&72 finite-model negative\\\bottomrule
 
 
 \section{E1 Detailed Results}\label{sec:e1supp}
-E1 uses the frozen \texttt{phase9-e1-public-v1} protocol and \texttt{e1-public-dynamic-hazard-v1} environment. Its 576 main bases occupy 144 category/topology/deadline/scale/intensity cells with four independent realizations per cell. The four exogenous seeds are $600000000+4i+j$, $i=0,\ldots,575$, $j=0,\ldots,3$. All seven conditions run once on every base (4,032 episodes). Temporary closures can reopen; permanent collapse does not. The initial public calendar/prior, current measured field, and keyed forecast error generate immutable issued snapshots without a future-truth callback or truth seed. Both studies use the same four-category charged FAST clock.
+E1 uses the separately specified dynamic-hazard protocol and environment. Its 576 main bases occupy 144 cells across category, topology, deadline, scale and intensity, with four independent realizations per cell. The four exogenous seeds are $600000000+4i+j$, $i=0,\ldots,575$, $j=0,\ldots,3$. All seven conditions run once on every base (4,032 episodes). Temporary closures can reopen; permanent collapse does not. The initial public calendar/prior, current measured field, and keyed forecast error generate immutable issued snapshots without a future-truth callback or truth seed. Both studies use the same four-category charged FAST clock.
 
 The E1 three-test family compares THR with Forward, same-core Ground-only, and TD-A*-Windows. Two-sided exact McNemar values retain Holm(3), familywise $\alpha=.05$. Marginal intervals are Wilson 95\%; paired pointwise intervals use 10,000 PCG64(91427) stratified draws reset per contrast, with all five factors preserved. E0's separate original three-test family remains unchanged. E1 BM-MCTS-style, Direct variants, every subgroup and forecast result are descriptive. THR and TD-A*-Windows have equal aggregate delivery with 26 exclusive successes each; their paired interval spans both signs.
 
@@ -516,6 +520,75 @@ THR executes two Ground moves, takeoff and an Air move before attempting LAND. T
 \begin{figure}[!htbp]\centering
 \includegraphics[width=\linewidth]{../figures/Figure8_E1_Full_Supplement.pdf}
 \caption{Full E1 case 0432. Initial public prediction and closed integer departure windows are distinct from the lower recorded execution timeline. LAND rejection at 10.398\,s is the original failed endpoint. Local forecast coverage ends at 60\,s, while the mission requires completed service by 18\,s.}\label{fig:suppcase8}
+\end{figure}
+
+\section{Compilation Workloads and Cost Accounting}\label{sec:compilation-workloads}
+The complete E1 fixed-input comparison holds each public state and forecast constant while swapping Direct and Windows within THR and independently implemented TD-A*. The 72 inputs from 24 independent instances have matched decisions and 1,573 effective expansions per condition. Figure~\ref{fig:suppfixed} retains the marginal and paired latency views. An exploratory split at more than 17 expansions contains 16 inputs (12 instances); Windows is faster on 13/16 for each searcher, with median inputwise Direct/Windows speedups of 1.645 and 1.631. The other 56 inputs remain in the overall estimates in Table~\ref{tab:e1mechanism}. Cache-hit rank association with speedup is 0.750 for THR and 0.754 for TD-A*, compared with 0.416 and 0.417 for expansions. These are descriptive associations of the observed search workloads, not extra search-state reductions by the compiler.
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\linewidth]{../figures/Figure10_E1_ICAPS_Refined.pdf}
+\caption{Original E1 fixed-input latency display: marginal median/p90 and paired Windows-minus-Direct differences across 72 inputs nested within 24 independent instances. Compilation changes occupancy evaluation while search decisions and effective expansions match.}\label{fig:suppfixed}
+\end{figure}
+
+To intervene on occupancy demand, a separate query-level experiment reuses eight public instances in 240 paired workloads. It varies the number of queries $N$, distinct actions $U$, swept-action family, a replacement issued forecast, and declared numerical fallback. Each workload has three uninstrumented Direct/Windows timing pairs; 480 additional streams instrument disjoint cost stages. All 83,136 actual feasible-predicate invocations agree between evaluators, and no stream reaches its cap. These streams do not execute a search or rescue mission. Table~\ref{tab:compilation-regimes} reports every workload cell, including negative gains.
+
+\begingroup\small
+\begin{longtable}{lrrcclrr}
+\caption{All 30 controlled occupancy-workload cells. Each row summarizes eight reused public instances, not eight new rescue scenes. Gain is Direct minus Windows stream time in milliseconds, based on three timing repeats per evaluator; positive values favor Windows. $U$ is the number of distinct actions, $R$ marks one forecast replacement, and $F$ marks the forced nextafter fallback arithmetic (otherwise canonical, $C$). Wins count instances whose three-repeat median favors Windows.}\label{tab:compilation-regimes}\\
+\toprule Family&$N$&$U$&$R$&Arithmetic&Gain (ms)&Speedup&Wins/8\\\midrule\endfirsthead
+\toprule Family&$N$&$U$&$R$&Arithmetic&Gain (ms)&Speedup&Wins/8\\\midrule\endhead
+Long G & 1 & 1 & No & C & -26.78 & 0.41 & 0\\
+Long G & 8 & 1 & No & C & +89.81 & 3.22 & 8\\
+Long G & 8 & 1 & Yes & C & +48.50 & 1.51 & 6\\
+Long G & 32 & 1 & No & C & +475.68 & 12.17 & 8\\
+Long G & 32 & 1 & No & F & +12.60 & 1.04 & 5\\
+Long G & 32 & 1 & Yes & C & +373.35 & 5.94 & 8\\
+Long G & 32 & 4 & No & C & +214.48 & 3.45 & 8\\
+Long G & 32 & 4 & Yes & C & +155.28 & 1.87 & 7\\
+Long G & 128 & 4 & No & C & +1131.09 & 11.77 & 8\\
+Long G & 128 & 4 & Yes & C & +1071.34 & 6.77 & 8\\
+Short G & 1 & 1 & No & C & -4.95 & 0.33 & 0\\
+Short G & 8 & 1 & No & C & +6.96 & 2.40 & 8\\
+Short G & 8 & 1 & Yes & C & +5.14 & 1.46 & 8\\
+Short G & 32 & 1 & No & C & +40.84 & 8.95 & 8\\
+Short G & 32 & 1 & No & F & -2.16 & 0.96 & 3\\
+Short G & 32 & 1 & Yes & C & +48.05 & 4.79 & 8\\
+Short G & 32 & 4 & No & C & +40.45 & 3.33 & 8\\
+Short G & 32 & 4 & Yes & C & +29.36 & 1.83 & 8\\
+Short G & 128 & 4 & No & C & +184.71 & 11.06 & 8\\
+Short G & 128 & 4 & Yes & C & +208.61 & 6.87 & 8\\
+Vertical & 1 & 1 & No & C & +1.10 & 1.28 & 8\\
+Vertical & 8 & 1 & No & C & +33.31 & 9.75 & 8\\
+Vertical & 8 & 1 & Yes & C & +39.75 & 5.31 & 8\\
+Vertical & 32 & 1 & No & C & +134.47 & 38.30 & 8\\
+Vertical & 32 & 1 & No & F & -2.04 & 0.99 & 3\\
+Vertical & 32 & 1 & Yes & C & +144.71 & 19.06 & 8\\
+Vertical & 32 & 4 & No & C & +117.85 & 11.56 & 8\\
+Vertical & 32 & 4 & Yes & C & +125.61 & 6.41 & 8\\
+Vertical & 128 & 4 & No & C & +522.17 & 43.46 & 8\\
+Vertical & 128 & 4 & Yes & C & +583.03 & 24.60 & 8\\
+\bottomrule\end{longtable}\endgroup
+
+
+For one long Ground action and a retained forecast, a single query pays a median 26.78\,ms cost for Windows; eight queries instead gain 89.81\,ms (3.219 median Direct/Windows speedup) on all eight instances. At 32 queries the median speedup is 12.169. With 32 queries spread over four distinct actions it is 3.452; adding one forecast replacement to the eight-query condition gives 1.508 and Windows wins on six of eight. Short Ground and vertical actions follow their own cost regimes. Forced nextafter arithmetic sends 32 queries per workload through Direct fallback and yields median speedups close to one. Figure~\ref{fig:supprefresh} displays the one-action query and refresh comparison; the full matrix distinguishes action diversity and fallback from query count.
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\linewidth]{../figures/Compilation_Controlled_Query_Refresh.pdf}
+\caption{Controlled occupancy-stream Direct-minus-Windows gain for one distinct action. Points and bars are median and interquartile range over eight reused instances; each action family has separate y-axis scale. A forecast replacement changes predicates and invalidates both evaluators' caches. Query counts are within streams, not scene counts.}\label{fig:supprefresh}
+\end{figure}
+
+The main paper's approximate break-even relation summarizes direct query costs against initial/refresh construction and compiled lookup/fallback costs. It is an accounting model over actual query types, not a constant-cost threshold. Figure~\ref{fig:suppcost} separates initial construction, refresh construction, nonbuild queries and loop/guard costs without double-counting nested build time. Calibration on 24 separately instrumented eight-query, one-action, stable workloads predicts gain direction correctly for 184/192 other canonical workloads (95.8\%); the mean and median absolute errors are 175.72 and 24.00\,ms. The largest error involves a four-action mix with markedly different edge durations, illustrating why the model is useful for direction but not as a numerical bound.
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\linewidth]{../figures/Compilation_Cost_Accounting.pdf}
+\caption{Disjoint occupancy cost stages at 32 queries and one distinct action, and gain predictions for 192 held workload conditions after separate eight-query calibration. Predictions use the same exposed instance pool; the diagonal indicates numerical agreement. Instrumented stage totals are separate from primary uninstrumented timing.}\label{fig:suppcost}
+\end{figure}
+
+The original fixed-input features show how these regimes appear during search (Figure~\ref{fig:suppload}). In existing E1 closed-loop call records, THR uses 2,782 complete decisions with 83,422 occupancy calls and 41,930 window hits; TD-A*-Windows uses 2,783 decisions with 82,806 calls and 41,401 hits. Window construction accounts for 85.69\% and 85.78\% of summed complete-decision time, respectively, while 1,971 and 1,973 decisions have no hit. Table~\ref{tab:e1-complete} reports the resulting episode planning times. The query experiment isolates evaluator cost; closed-loop methods can receive different later forecasts and execute different actions. The repository retains the raw streams, all stage and prediction rows, source hashes, and reconstruction scripts.
+
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\linewidth]{../figures/Compilation_Existing_Load_Reuse.pdf}
+\caption{Existing 72-input workload and cache reuse. Panels show inputwise Direct/Windows ratios, observed cache-hit associations and separately instrumented disjoint occupancy costs by exploratory expansion group. Each searcher uses the same 24 independent instances; ratios use medians of three process repeats.}\label{fig:suppload}
 \end{figure}
 
 \end{document}
