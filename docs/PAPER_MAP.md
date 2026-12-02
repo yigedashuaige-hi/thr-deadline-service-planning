@@ -13,7 +13,7 @@
 | Figure8 public forecast, departure windows and actual rejected LAND | `data/paper/e1_case_*`; raw cells `e1/main/3024/`–`e1/main/3030/` (THR:3026) | `python3 -m experiments.unpack_raw --e1-base 432 --output outputs/case-0432` |
 | Figure9 E1 success, control computation and work | `data/e1/methods.csv`, `calls.csv`, `contrasts.csv`, `episodes.csv` | `figures/plot_paper.py` provides data-driven summary views |
 | Fixed-input compiler comparison (Supplement Figure S4) | `data/timing/aggregate.csv`, `paired.csv`, `profile-costs.csv` | Same per-input and base-cluster units as the paper |
-| Controlled compilation regimes (main Figure 4, Supplement Table S23 and Figures S5–S7) | `data/compilation_regimes/new/`, `existing/`, `streams/`, `stream-ledger.jsonl` | 240 paired workloads on eight reused instances; 83,136 matching occupancy-predicate calls. `analyze.py` reconstructs the 30-cell matrix and cost model from retained streams. Query streams are distinct from closed-loop missions. |
+| Controlled compilation regimes (main Figure 4, Supplement Table S23 and Figures S5–S7) | `data/compilation_regimes/new/`, `existing/`, `streams/`, `stream-ledger.jsonl` | 240 paired workloads on eight reused instances; 41,568 matching predicate pairs (83,136 calls across both evaluators). `analyze.py` reconstructs the 30-cell matrix and cost model from retained streams. Query streams are distinct from closed-loop missions. |
 | E1 closed-loop window demand and planning time | `data/compilation_regimes/existing/closed_loop_demand.csv`, `data/e1/episodes.csv` | Existing call-level occupancy demand paired with Supplement Table S12 episode planning time |
 
 ## Publication artwork
@@ -48,3 +48,5 @@ Publication labels use THR and TD-A*; recorded condition identifiers remain in t
 The Ground-bound CSV is the original frozen E0 `analysis/air-mechanisms.csv`, supplied verbatim. `pairing == full_only` selects the THR/Ground-only discordant deliveries; the deadline indicator is evaluated at THR's first public observation using a hazard-ignoring Ground shortest-time relaxation including service. Each canonical instance ID maps to the manifest, public inputs and events through `data/raw/INDEX.csv`.
 
 The manuscripts call the sum of preparation, forecast access, complete planning and dispatch **control computation time**. Original fields such as `paid_s`, paid fee nanoseconds and recorded paid-time timelines retain their data identifiers.
+
+The controlled stream timer starts after public-input loading and action preparation. It includes evaluator initialization, window construction, queries, forecast replacement, and loop/guard overhead under a 5 s stream budget. Shared preparation durations were not separately recorded. Main Figure4 uses symmetric-log axes on the fixed-input panel and discrete tested counts (1, 8, 32) in the controlled panel.

@@ -146,8 +146,8 @@ def regime_figure():
     a.axhline(0, color=GRAY, lw=.75, ls="--")
     a.set_xscale("symlog", linthresh=1); a.set_yscale("symlog", linthresh=10)
     a.set_xticks([0, 10, 100, 500], ["0", "10", "100", "500"])
-    a.set_xlabel("Occupancy queries per fixed input")
-    a.set_ylabel("Direct − Windows (ms)")
+    a.set_xlabel("Occupancy queries per fixed input (symlog)")
+    a.set_ylabel("Direct − Windows (ms; symlog)")
     a.set_title("(a) Matched complete decisions", loc="left", fontweight="bold", color=NAVY)
     a.legend(loc="upper left", frameon=False, fontsize=7)
     rows = sorted((r for r in new if r["family"] == "long_ground" and r["unique"] == "1"
@@ -156,7 +156,7 @@ def regime_figure():
     rows = [r for r in rows if int(r["queries"]) <= 32]
     xx = np.array([int(r["queries"]) for r in rows]); med = np.array([float(r["median_gain_ms"]) for r in rows])
     low = np.array([float(r["gain_q25_ms"]) for r in rows]); high = np.array([float(r["gain_q75_ms"]) for r in rows])
-    b.errorbar(xx, med, yerr=[med-low, high-med], fmt="o-", color=TEAL,
+    b.errorbar(xx, med, yerr=[med-low, high-med], fmt="o", color=TEAL,
                capsize=3, lw=1.5, markersize=4.2)
     b.axhline(0, color=GRAY, lw=.75, ls="--")
     b.set_xticks(xx); b.set_xlabel("Queries of one long Ground action")

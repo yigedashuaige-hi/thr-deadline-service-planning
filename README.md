@@ -51,7 +51,7 @@ The first command reconstructs all original E0/E1 marginal estimates and paired 
 
 E0 and E1 main comprise **8,352 missions**; the separate prediction study brings the release to **8,928 missions**. The window mechanism study contains **72 fixed public inputs from 24 additional bases**, **864 timed calls**, and **288 separately profiled calls**. Calls and timing repeats retain their original analysis units.
 
-A further controlled compilation study reuses eight public instances in **240 paired query workloads**. Its retained streams contain **83,136 matching occupancy-predicate calls** and vary repeated queries, action diversity, forecast refresh and numerical fallback. These are evaluator workloads, separate from the E0/E1 closed-loop missions. The full streams, 30-cell matrix, cost-stage measurements, figures and reconstruction scripts are in [`data/compilation_regimes/`](data/compilation_regimes/); its `SHA256SUMS` verifies the curated evidence package.
+A further controlled compilation study reuses eight public instances in **240 paired query workloads**. Its retained streams contain **41,568 matching predicate pairs (83,136 calls across both evaluators)** and vary repeated queries, action diversity, forecast refresh and numerical fallback. These are evaluator workloads, separate from the E0/E1 closed-loop missions. The full streams, 30-cell matrix, cost-stage measurements, figures and reconstruction scripts are in [`data/compilation_regimes/`](data/compilation_regimes/); its `SHA256SUMS` verifies the curated evidence package.
 
 ### Recorded delivery counts
 
