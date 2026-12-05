@@ -1,0 +1,19 @@
+{
+  "release": "paper1-final-freeze-20261206",
+  "status": "frozen",
+  "date": "2026-12-06",
+  "pdfs": {
+    "ICAPS_Paper.pdf": {
+      "bytes": 514568,
+      "sha256": "a54fee3c87363a983a9d13a7830f58a69d7dd243fc2f7365998d4c1ba06515f4"
+    },
+    "Technical_Supplement.pdf": {
+      "bytes": 1207707,
+      "sha256": "5a31080adf6782a821896deece4c2b100a94c7ab722a8273598c29ec28623b4c"
+    }
+  },
+  "manuscript_pages": 8,
+  "supplement_pages": 18,
+  "compiler_cost_detail": "Technical Supplement Section 3.7",
+  "formal_results_unchanged": true
+}

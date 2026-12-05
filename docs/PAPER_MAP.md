@@ -14,6 +14,8 @@
 | Figure9 E1 success, control computation and work | `data/e1/methods.csv`, `calls.csv`, `contrasts.csv`, `episodes.csv` | `figures/plot_paper.py` provides data-driven summary views |
 | Fixed-input compiler comparison (Supplement Figure S4) | `data/timing/aggregate.csv`, `paired.csv`, `profile-costs.csv` | Same per-input and base-cluster units as the paper |
 | Controlled compilation regimes (main Figure 4, Supplement Table S23 and Figures S5–S7) | `data/compilation_regimes/new/`, `existing/`, `streams/`, `stream-ledger.jsonl` | 240 paired workloads on eight reused instances; 41,568 matching predicate pairs (83,136 calls across both evaluators). `analyze.py` reconstructs the 30-cell matrix and cost model from retained streams. Query streams are distinct from closed-loop missions. |
+| Compiler construction, storage and query costs (main Section 4.3; Supplement Section 3.7) | `planners/thr_v2/windows.py`, `e1_public/occupancy.py`, `planners/thr/model.py` | Grouped requirements, shared frame masks, run construction, two-pointer intersection, verified boundaries, binary-search membership and Direct fallback |
+| Fixed-input cache-hit and expansion rank correlations | `data/compilation_regimes/existing/associations.csv`, `paired_features.csv` | Spearman correlations with paired Direct/Windows speedup over all 72 inputs per searcher; 24 independent instances |
 | E1 closed-loop window demand and planning time | `data/compilation_regimes/existing/closed_loop_demand.csv`, `data/e1/episodes.csv` | Existing call-level occupancy demand paired with Supplement Table S12 episode planning time |
 
 ## Publication artwork
