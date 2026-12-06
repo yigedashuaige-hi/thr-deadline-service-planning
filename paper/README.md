@@ -3,6 +3,7 @@
 - [ICAPS paper](ICAPS_Paper.pdf)
 - [Technical supplement](Technical_Supplement.pdf)
 - [Editable LaTeX](source/icaps/)
+- [ICAPS submission bundle](ICAPS_Submission.zip)
 
 The main paper has 8 pages in total, with non-reference content ending on page 8, and four figures. The supplement contains the complete mathematical arguments, E0/E1 statistical families and results, and the controlled window-compilation workload matrix. Its availability link points to this anonymous artifact.
 
@@ -17,3 +18,5 @@ latexmk -pdf -interaction=nonstopmode -halt-on-error supplement.tex
 The supplied PDFs were built in an isolated writing environment; the experiment runtime is independent of TeX.
 
 The anonymous main paper uses the official AAAI-27 submission mode and the October 2026 Author Kit. All PDF fonts are embedded Type 1; vector figure PDFs use outlined text where needed, with editable SVG sources included. The complete query-study streams and reconstruction code are in [`data/compilation_regimes/`](../data/compilation_regimes/).
+
+The ICAPS submission bundle contains only the conference paper, its corresponding technical supplement and the source/figure files needed to compile them. The source version of the experimental planners remains `paper1-final-freeze-20261206-r2`; the manuscript release is identified in `RELEASE.json`.

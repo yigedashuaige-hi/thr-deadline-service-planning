@@ -15,7 +15,7 @@
   "registered_matrices_match": true,
   "raw_case_roundtrip": "All7methods for E1 base432; manifest/summary/resources/event/public-input/realized-hazard logical bytes identical",
   "frozen_source_byte_equality": "E0:88 scientific/test files;E1:109 scientific/test files; all match original snapshots",
-  "pdfs": "ICAPS8pages/4figures;Supplement15pages;RAS11pages;all fonts embedded,no Type3,no undefined refs,no overfull",
+  "pdfs": "ICAPS8pages/4figures;Supplement18pages;all fonts embedded,no Type3,no undefined refs,no overfull",
   "reproduction_docker": "Built isolated Python3.10.12 image; resolved packages in environment/requirements-lock.txt",
   "clean_docker_statistics": "Original E0/E1 statistics and existing p90 bootstrap reproduced",
   "clean_docker_tests": "62/62 original tests pass in a fresh source copy on3GiB ephemeral test filesystem",

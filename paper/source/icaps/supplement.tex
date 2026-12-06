@@ -11,6 +11,7 @@
 \newcommand{\NV}{\textsc{NotViable}}\newcommand{\Unk}{\textsc{Unknown}}\newcommand{\Via}{\textsc{Viable}}
 \title{Technical Supplement: Departure-Window Compilation for Deadline--Service Ground--Air Rescue}
 \author{Anonymous Submission}\date{}
+\hyphenation{unknown notviable}
 \begin{document}\maketitle
 \begin{abstract}
 This supplement gives the numerical semantics and proofs, E0/E1 protocols and complete outcomes, recorded task cases, and a query-level analysis of departure-window compilation. The prespecified success comparisons retain their original populations and multiplicity correction; the additional workload analyses describe computational mechanisms.
@@ -25,7 +26,7 @@ THR uses Windows, recorded as \texttt{THR-Full} in E1. Direct evaluates sampled 
 \emph{Complete-decision latency} covers one full planner call, including model construction, bounds, occupancy evaluation and search. \emph{Episode planning time} sums these calls; \emph{control computation time} additionally includes preparation, forecast access and dispatch. Fixed-input summaries reduce three process repeats to one median per input. The main paper supplies the related-work bibliography; the following sections give numerical semantics, full proofs and complete statistical results.
 
 \section{Formal Definitions and Numerical Semantics}
-The main manuscripts define the same finite action model. Here $x=(v,m,z)$ is a vertex, mode, and integer-nanosecond arrival; $g$ is exact accumulated energy and $\rho$ the local action-rank sequence. Durations are quantized once. In $\pi=(e_1,\ldots,e_\ell)$, each index denotes an action occurrence, including repeated uses of one edge. Its departure tick is $z_i=z_0+\sum_{j<i}q_{e_j}$. A covered feasible sequence ends in Ground service and satisfies
+The main paper defines the finite action model. Here $x=(v,m,z)$ is a vertex, mode, and integer-nanosecond arrival; $g$ is exact accumulated energy and $\rho$ the local action-rank sequence. Durations are quantized once. In $\pi=(e_1,\ldots,e_\ell)$, each index denotes an action occurrence, including repeated uses of one edge. Its departure tick is $z_i=z_0+\sum_{j<i}q_{e_j}$. A covered feasible sequence ends in Ground service and satisfies
 \begin{equation}
  T_\pi\leq D+10^{-7}\,\mathrm{s},\qquad
  \operatorname{RN}_{64}\!\left(\sum_{i=1}^{\ell}c_{e_i}\right)\leq B-R+10^{-7}\,\mathrm{J}.\label{eq:task}
@@ -75,7 +76,7 @@ The usual relaxed shortest-path bound assumes constant-time adjacency and arithm
 \begin{equation}
  \begin{aligned}
  &C_{\rm model}+C_{\rm win}+O((N+M)\log N)\\
- &\qquad+O(Kd+A L+Q\log Q\,L).
+ &\qquad+O(Kd+A L+QL\log Q).
 \end{aligned}
 \end{equation}
 under bounded-cost arithmetic, with bit-width factors added for exact integers. $C_{\rm model}$ includes literal graph/occupancy construction and $C_{\rm win}$ the total window build/query/fallback work. $K$ counts effective pops and may exceed the number of unique keys through reopening; $A$ counts outgoing-primitive examinations and $Q$ total queued entries. Storage contains shared model/windows plus retained paths and heap ranks, up to $O((K_u+Q)L)$ path/rank entries. Exact energy/time integers additionally require storage proportional to their bit widths; that term is not captured by counting Python labels alone. These expressions expose costs hidden by a constant-size-label abstraction. No polynomial bound in spatial graph size alone follows.
@@ -520,7 +521,7 @@ THR service timeout&Stress cross-modal 0043&1&service timeout / delivery\\\botto
 \captionof{table}{Reproducible case selection: the smallest canonical ID in each category across the complete paired matrix. Categories can overlap; these are five unique bases, not six independent samples. Counts span both original strata for selection only; statistical analyses remain separate. The THR-only category includes both sampling and execution endpoints, as do the reverse discordances.}\label{tab:e0cases}
 \end{minipage}\end{center}
 
-The RAS Figure~4 illustration uses nominal \path{dynamic_multi_route/0000}, the first of 14 cases with THR delivery, Forward failure and different executed macro sequences. Its released raw records are indexed by \path{nominal/dynamic_multi_route/0000} in \texttt{data/recorded\_summaries.jsonl.gz} and by \path{e0/nominal/dynamic_multi_route/0000/} in \path{data/raw/INDEX.csv}. This illustration uses a separate category from Table~\ref{tab:e0cases}. The accompanying \texttt{case\_catalog.csv} maps all catalog-selected methods to raw event locators and complete outcome/fee summaries. \texttt{case\_timeline.csv} exports logged decisions and actual macro starts/ends. The full selected event payloads are retained in \texttt{representative\_cases.json}. The task plot reconstructs the retained records. The accompanying per-entry forecast-cut results identify its public-input basis.
+The recorded nominal case \path{dynamic_multi_route/0000} is the first of 14 cases with THR delivery, Forward failure and different executed macro sequences. Its released raw records are indexed by \path{nominal/dynamic_multi_route/0000} in \texttt{data/recorded\_summaries.jsonl.gz} and by \path{e0/nominal/dynamic_multi_route/0000/} in \path{data/raw/INDEX.csv}. This selection uses a separate category from Table~\ref{tab:e0cases}. The accompanying \texttt{case\_catalog.csv} maps all catalog-selected methods to raw event locators and complete outcome/fee summaries. \texttt{case\_timeline.csv} exports logged decisions and actual macro starts/ends. The full selected event payloads are retained in \texttt{representative\_cases.json}. The accompanying per-entry forecast-cut results identify its public-input basis.
 
 \subsection{E1 Boundary Semantics and Recorded Case}\label{sec:case8}
 All stored compiled intervals have inclusive integer-nanosecond endpoints. For a rejected boundary $b$, the previous safe run ends at $b-1$. A continuous schematic $[8,22)$\,s therefore corresponds to $[8000000000,21999999999]\cap\mathbb Z$ on the aligned grid. The schematic illustrates the interval construction; E1 boundaries are verified using the original binary64 index expression and coverage tolerance. A local primitive window can extend beyond the mission deadline because complete service feasibility is checked by the search, not encoded by changing the forecast horizon.

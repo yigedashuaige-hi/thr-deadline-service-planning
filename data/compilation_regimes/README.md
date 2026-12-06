@@ -1,6 +1,6 @@
 # Reproduction and data guide
 
-Study: `paper1-compilation-regimes-v1` (2026-12-01). Start with [RESULTS.md](RESULTS.md), then `PROTOCOL.md`. Three figures and their captions are in `figures/`; `ENGLISH_MATERIAL.md` is optional manuscript-ready material, not an edit to a manuscript.
+Study: `paper1-compilation-regimes-v1` (2026-12-01). Start with [RESULTS.md](RESULTS.md), then `PROTOCOL.md`. Three figures and their captions are in `figures/`.
 
 ## Reconstruct from retained raw
 
@@ -33,7 +33,7 @@ The original measurement entry point is `streams.py freeze` followed by `streams
 |`freeze.json`|133 premeasurement protocol/source/input bindings; includes original frozen source bindings.|
 |`RAW_SOURCE_BINDINGS.json`, `REVIEW.json`|3,072 original/new raw hashes; same-executor deterministic numerical/arithmetic check. This is not an independent human/agent scientific review.|
 
-Missing witness geometry and preparation timers are blank/UNKNOWN, not zero. Stage cost has no implication of mission cost admission or physical success time. Predictive errors and losses remain in the complete tables. Original E0/E1 runs, planner code, manuscript and all HF/Phase8A records are unchanged.
+Missing witness geometry and preparation timers are blank/UNKNOWN, not zero. Stage cost has no implication of mission cost admission or physical success time. Predictive errors and losses remain in the complete tables. The study preserves the E0/E1 episode records and planner code.
 
 ## Interpretation boundaries
 
@@ -45,4 +45,4 @@ Missing witness geometry and preparation timers are blank/UNKNOWN, not zero. Sta
 
 ## Figure reproduction checks
 
-`materials.py` exports PDF/SVG and 300-dpi PNG previews without altering original Paper1 images. `figures/CAPTIONS.md` specifies units, sample structure and limitations; `figures/SOURCES.json` binds numerical tables. Static preflight is `figures/figure-source-check.json`; actual PDF text is checked in `figures/pdf-text-audit.json`. PNG is a preview, vector files are the paper source; TIFF is unnecessary for this mechanism handoff.
+`materials.py` exports PDF/SVG and 300-dpi PNG previews without altering original Paper1 images. `figures/CAPTIONS.md` specifies units, sample structure and limitations; `figures/SOURCES.json` binds numerical tables. Static preflight is `figures/figure-source-check.json`; actual PDF text is checked in `figures/pdf-text-audit.json`. PNG is a preview, vector files are the paper source; Editable vector source files accompany the paper figures.
