@@ -16,7 +16,7 @@ from matplotlib.patches import Circle, Rectangle
 
 HERE = Path(__file__).resolve().parents[1]
 EVIDENCE = HERE / "evidence/compilation"
-STUDY = Path(__file__).resolve().parents[3] / "results/paper1-compilation-regimes-v1"
+STUDY = HERE.parent.parent / "results/paper1-compilation-regimes-v1"
 OUT = HERE / "figures"
 
 
@@ -99,8 +99,8 @@ def window_schematic():
 
 
 def e0_figure():
-    fig, axes = plt.subplots(1, 2, figsize=(7.2, 2.7), gridspec_kw={"width_ratios": [1.42, 1]})
-    fig.subplots_adjust(left=.15, right=.98, bottom=.28, top=.86, wspace=.35)
+    fig, axes = plt.subplots(1, 2, figsize=(7.2, 2.9), gridspec_kw={"width_ratios": [1.25, 1]})
+    fig.subplots_adjust(left=.15, right=.98, bottom=.32, top=.86, wspace=.60)
     a, b = axes
     names = ["Forward", "BM-MCTS-style", "Ground-only THR"]
     nominal = [(16.15, 10.94, 21.35), (2.08, -1.56, 5.73), (39.06, 33.85, 44.27)]
@@ -113,7 +113,7 @@ def e0_figure():
                    lw=1.2, color=color, label=label)
     a.axvline(0, ls="--", lw=.8, color=GRAY)
     a.set_yticks(y, names); a.set_xlim(-8, 68)
-    a.set_xlabel("THR minus comparator (percentage points)")
+    a.set_xlabel("THR minus comparator\n(percentage points)")
     a.set_title("(a) Paired delivery difference", loc="left", fontweight="bold", color=NAVY)
     handles, labels = a.get_legend_handles_labels()
     fig.legend(handles, labels, loc="lower center", ncol=2, fontsize=7, frameon=False,
@@ -124,8 +124,8 @@ def e0_figure():
         b.plot(stressv, yy-.11, "s", color=ORANGE, ms=4.2)
     b.set_yticks(y, ["THR", "Forward", "BM-MCTS-style"])
     b.set_xscale("log"); b.set_xlim(40, 2900)
-    b.set_xticks([50, 100, 200, 500, 1000, 2000], ["50", "100", "200", "500", "1,000", "2,000"])
-    b.set_xlabel("Complete-decision latency (ms; log scale)")
+    b.set_xticks([50, 100, 500, 2000], ["50", "100", "500", "2,000"])
+    b.set_xlabel("Complete-decision latency\n(ms; log scale)")
     save(fig, "Figure5_Main_Results")
 
 
