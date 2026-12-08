@@ -137,14 +137,16 @@ def regime_figure():
     fig, axes = plt.subplots(1, 2, figsize=(7.2, 2.65), gridspec_kw={"width_ratios": [1.25, 1]})
     fig.subplots_adjust(left=.1, right=.98, bottom=.25, top=.85, wspace=.35)
     a, b = axes
-    for searcher, col, marker, offset in [("THR", TEAL, "o", -.05), ("TD-Astar", ORANGE, "x", .05)]:
+    for searcher, col, marker in [("THR", TEAL, "o"), ("TD-Astar", ORANGE, "x")]:
         rows = [r for r in old if r["searcher"] == searcher]
         x = np.array([float(r["queries"]) for r in rows])
         y = np.array([float(r["gain_ms"]) for r in rows])
-        a.scatter(x+offset, y, s=17, alpha=.8, c=col, marker=marker,
-                  linewidths=1.0, label="TD-A*" if searcher == "TD-Astar" else "THR")
+        style = {"facecolors": "none", "edgecolors": col} if marker == "o" else {"c": col}
+        a.scatter(x, y, s=21 if marker == "o" else 16, alpha=.65, marker=marker,
+                  linewidths=.8, label="TD-A*" if searcher == "TD-Astar" else "THR", **style)
     a.axhline(0, color=GRAY, lw=.75, ls="--")
-    a.set_xscale("symlog", linthresh=1); a.set_yscale("symlog", linthresh=10)
+    a.set_xscale("symlog", linthresh=10); a.set_yscale("symlog", linthresh=10)
+    a.set_xlim(-.75, 650); a.set_ylim(-100, 1600)
     a.set_xticks([0, 10, 100, 500], ["0", "10", "100", "500"])
     a.set_xlabel("Occupancy queries per fixed input (symlog)")
     a.set_ylabel("Direct − Windows (ms; symlog)")
@@ -162,8 +164,11 @@ def regime_figure():
     b.set_xticks(xx); b.set_xlabel("Queries of one long Ground action")
     b.set_ylabel("Median gain and IQR (ms)")
     b.set_title("(b) Controlled query reuse", loc="left", fontweight="bold", color=NAVY)
-    b.text(.05, .88, "8 queries: 3.22×", transform=b.transAxes,
-           color=NAVY, fontsize=7.5)
+    # Ratios and millisecond gains are different summaries of the same streams.
+    for row, x, y, offset, align in zip(rows, xx, med, [(5, 10), (5, 9), (-5, 12)], ["left", "left", "right"]):
+        b.annotate(f"{float(row['median_speedup']):.2f}×", (x, y),
+                   xytext=offset, textcoords="offset points", ha=align,
+                   fontsize=8, color=NAVY)
     save(fig, "Figure11_Compilation_Regimes")
 
 

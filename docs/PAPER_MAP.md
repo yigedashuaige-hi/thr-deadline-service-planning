@@ -52,3 +52,5 @@ The Ground-bound CSV is the original frozen E0 `analysis/air-mechanisms.csv`, su
 The manuscripts call the sum of preparation, forecast access, complete planning and dispatch **control computation time**. Original fields such as `paid_s`, paid fee nanoseconds and recorded paid-time timelines retain their data identifiers.
 
 The controlled stream timer starts after public-input loading and action preparation. It includes evaluator initialization, window construction, queries, forecast replacement, and loop/guard overhead under a 5 s stream budget. Shared preparation durations were not separately recorded. Main Figure4 uses symmetric-log axes on the fixed-input panel and discrete tested counts (1, 8, 32) in the controlled panel.
+
+The current Figure 4 export preserves all fixed-input observations and the three controlled-query median gains/IQR. Rebuild it with `paper/source/analysis/rebuild_mechanism_figure.sh`; its evidence files and dependency requirements are documented alongside that script.

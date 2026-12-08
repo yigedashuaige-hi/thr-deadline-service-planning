@@ -21,7 +21,7 @@ Planners, generators, seed registries, recorded E0/E1 outcomes, public-input str
 
 E0 contains 480 independently seeded benchmark instances and nine conditions (4,320 runs). Each instance, called a base in the data, fixes layout, hazard, forecast/perception and action/transition streams. The base is the paired analysis unit; repeated decision calls belong to that base. Nominal and stress have independent namespaces and are analyzed separately. E1 uses separate namespaces for its main, prediction and fixed-input studies (Sections~\ref{sec:e1supp}--\ref{sec:e1mechanisms}). All methods receive the issued public forecast and use the same execution and fee contracts. Realized future hazards remain backend-owned.
 
-BM-MCTS-style is abbreviated BM-MCTS in some data tables. THR uses Windows, recorded as \texttt{THR-Full} in E1. Direct evaluates sampled occupancy pointwise; Windows queries compiled departure sets. TD-A*-Direct/Windows retain the raw identifiers \texttt{TD-Astar-Direct/Windows}. E0 registered references R1/R2 map to \texttt{charged-thr}/\texttt{charged-thr\_v2}; the stress comparison with R2 belongs to the prespecified three-test family. The accompanying E0 episode table and \texttt{e1\_episodes.csv}, \texttt{e1\_terminations.csv} and \texttt{e1\_methods.csv} retain every method and endpoint, including all 1,053 E1 non-deliveries (962 main, 91 prediction).
+BM-MCTS-style is abbreviated BM-MCTS in some data tables. THR uses Windows, recorded as \texttt{THR-Full} in E1. Direct evaluates sampled occupancy pointwise; Windows queries compiled departure sets. TD-A*-Direct/Windows retain the raw identifiers \texttt{TD-Astar-Direct/Windows}. E0 implementation references R1/R2 map to \texttt{charged-thr}/\texttt{charged-thr\_v2}; the stress comparison with R2 belongs to the prespecified three-test family. The accompanying E0 episode table and \texttt{e1\_episodes.csv}, \texttt{e1\_terminations.csv} and \texttt{e1\_methods.csv} retain every method and endpoint, including all 1,053 E1 non-deliveries (962 main, 91 prediction).
 
 \emph{Complete-decision latency} covers one full planner call, including model construction, bounds, occupancy evaluation and search. \emph{Episode planning time} sums these calls; \emph{control computation time} additionally includes preparation, forecast access and dispatch. Fixed-input summaries reduce three process repeats to one median per input. The main paper supplies the related-work bibliography; the following sections give numerical semantics, full proofs and complete statistical results.
 
@@ -125,8 +125,8 @@ Algorithm~\ref{alg:thr-detail} expands the compressed main-paper procedure witho
 \end{algorithm}
 
 \section{E0 Detailed Results}
-\subsection{Original Statistical Family}
-E0 uses three prespecified two-sided exact McNemar tests with Holm correction at $\alpha=.05$. The full family includes nominal Forward and Ground-only comparisons and a stress comparison with registered implementation reference R2. Table~\ref{tab:holm} reports all three contrasts.
+\subsection{Prespecified Statistical Family}
+E0 uses three prespecified two-sided exact McNemar tests with Holm correction at $\alpha=.05$. The full family includes nominal Forward and Ground-only comparisons and a stress comparison with implementation reference R2. Table~\ref{tab:holm} reports all three contrasts.
 
 \begin{center}\begin{minipage}{\linewidth}\centering
 \begin{tabular}{lrrrr}
@@ -135,7 +135,7 @@ Contrast &THR-only / reference-only&Difference (pp), 95\% CI&Exact $p$&Holm(3) $
 \midrule
 Nominal, Ground-only THR &75/0&39.06 [33.85,44.27]&$5.29\times10^{-23}$&$1.59\times10^{-22}$\\
 Nominal, Forward &32/1&16.15 [10.94,21.35]&$7.92\times10^{-9}$&$7.92\times10^{-9}$\\
-Stress, registered R2 &45/4&14.24 [10.42,18.06]&$8.23\times10^{-10}$&$1.65\times10^{-9}$\\
+Stress, R2 &45/4&14.24 [10.42,18.06]&$8.23\times10^{-10}$&$1.65\times10^{-9}$\\
 \bottomrule
 \end{tabular}
 \captionof{table}{E0 prespecified three-test family. Paired intervals are pointwise stratified bootstrap intervals, not simultaneous confidence intervals.}\label{tab:holm}
@@ -156,10 +156,10 @@ Ground-only THR & 72/192 & 31.0--44.5 & 41/288 & 10.7--18.7 \\
 No dominance & 147/192 & 70.1--82.0 & 209/288 & 67.1--77.4 \\
 No bounds & 148/192 & 70.6--82.5 & 210/288 & 67.5--77.7 \\
 No incumbent pruning & 151/192 & 72.3--83.9 & 185/288 & 58.5--69.6 \\
-Registered reference R1 & 115/192 & 52.8--66.6 & 134/288 & 40.9--52.3 \\
-Registered reference R2 & 147/192 & 70.1--82.0 & 170/288 & 53.3--64.6 \\
+Reference R1 & 115/192 & 52.8--66.6 & 134/288 & 40.9--52.3 \\
+Reference R2 & 147/192 & 70.1--82.0 & 170/288 & 53.3--64.6 \\
 \bottomrule\end{tabular}
-\captionof{table}{All nine original conditions. R1/R2 are registered implementation references, retained under their original source identities in the released condition mapping.}\label{tab:e0conditions}\end{minipage}\end{center}
+\captionof{table}{All nine E0 conditions. R1/R2 are implementation references with source identities defined in Section~1.}\label{tab:e0conditions}\end{minipage}\end{center}
 \begin{center}\begin{minipage}{\linewidth}\centering
 \begin{tabular}{llrrrr}\toprule
 Population & family &THR&Forward&BM-MCTS&Ground-only\\\midrule
@@ -190,7 +190,7 @@ Window & stress & 0 & 70/96 & 12/96 & 70/96 & 0/96 \\
 Window & stress & 1 & 70/96 & 33/96 & 69/96 & 4/96 \\
 Window & stress & 2 & 71/96 & 61/96 & 70/96 & 37/96 \\
 \bottomrule\end{tabular}
-\captionof{table}{Complete E0 topology, scale and window delivery breakdowns. These overlapping descriptive strata retain their original denominators.}
+\captionof{table}{Complete E0 topology, scale and window delivery breakdowns. Denominators refer to each overlapping descriptive stratum.}
 \end{minipage}\end{center}
 \begin{center}\begin{minipage}{\linewidth}\centering
 \begin{tabular}{lrrrr}\toprule
@@ -225,7 +225,7 @@ Stress&THR&2023.79&0&9.36&30.90&1.198&0.560\\
 &Ground-only THR&144.79&0&6.96&0&0&0.358\\
 \bottomrule
 \end{tabular}
-\captionof{table}{All-run means, including early failures and negative decisions. Energy includes charged compute holds; exposure uses the frozen metric. Resource consumption is interpreted jointly with mission delivery.}\label{tab:allsecondary}
+\captionof{table}{All-run means, including early failures and negative decisions. Energy includes charged compute holds; exposure uses the shared execution metric. Resource consumption is interpreted jointly with mission delivery.}\label{tab:allsecondary}
 \end{minipage}\end{center}
 
 
@@ -315,7 +315,7 @@ Every stress transition-constrained base fails for every main method. THR's nega
 
 The full nine-condition record contains six before-deadline service timeouts. At residual-speed boundaries, the previous-speed rule denies the first stationary-credit tick, leaving 0.4124--0.4893\,s of a required 0.5\,s before macro timeout. The full THR occurrence is stress cross-modal base 0043, with 0.489300770\,s credited. All six episodes terminate as failures; their credited service durations are recorded with the endpoints.
 
-Whole-process peak RSS includes public inputs, forecasts, histories, serialization, and process infrastructure. Full THR mean peak is 100.061/162.701\,MiB nominal/stress. Registered R2 has 99.737/145.496\,MiB; THR uses more whole-process memory in both strata. There are 168 interrupted calls with missing expanded diagnostics: 24 nominal and 96 stress in R1, and 48 stress Forward calls. Observed zero-filled totals for those fields are lower bounds on actual work. Full and component THR counters, wall time, and state-cap rates are jointly reported; expanded states and MCTS simulations are not equal work units.
+Whole-process peak RSS includes public inputs, forecasts, histories, serialization, and process infrastructure. Full THR mean peak is 100.061/162.701\,MiB nominal/stress. R2 has 99.737/145.496\,MiB; THR uses more whole-process memory in both strata. There are 168 interrupted calls with missing expanded diagnostics: 24 nominal and 96 stress in R1, and 48 stress Forward calls. Observed zero-filled totals for those fields are lower bounds on actual work. Full and component THR counters, wall time, and state-cap rates are jointly reported; expanded states and MCTS simulations are not equal work units.
 
 Bounds, windows, labels, heap and model are rebuilt per decision; complete-decision latency includes this work. The 5\,s signal alarm covers the complete decide; handler/unwinding can slightly exceed its nominal duration. The MCTS timeout policy can retain a validated complete sequence, whereas THR discards an interrupted incumbent. No cap event occurred for either full method in this study.
 
@@ -593,7 +593,7 @@ Vertical & 128 & 4 & Yes & C & +583.03 & 24.60 & 8\\
 
 
 \subsection{Reuse, Refresh and Action Diversity}
-For one long Ground action and a retained forecast, a single query incurs a median 26.78\,ms overhead for Windows relative to Direct; eight queries at different departure times of that same action under the same forecast instead gain 89.81\,ms (3.219 median Direct/Windows speedup) on all eight instances. At 32 queries the median speedup is 12.169. With 32 queries spread over four distinct actions it is 3.452; adding one forecast replacement to the eight-query condition gives 1.508 and Windows wins on six of eight. Short Ground and vertical actions follow their own cost regimes. Forced nextafter arithmetic sends 32 queries per workload through Direct fallback and yields median speedups close to one. Figure~\ref{fig:supprefresh} displays the one-action query and refresh comparison; the full matrix distinguishes action diversity and fallback from query count.
+For one long Ground action and an unchanged forecast, a single query incurs a median 26.78\,ms overhead for Windows relative to Direct; eight queries at different departure times of that same action under the same forecast instead gain 89.81\,ms (3.219 median Direct/Windows speedup) on all eight instances. At 32 queries the median speedup is 12.169. With 32 queries spread over four distinct actions it is 3.452; adding one forecast replacement to the eight-query condition gives 1.508 and Windows wins on six of eight. Short Ground and vertical actions follow their own cost regimes. Forced nextafter arithmetic sends 32 queries per workload through Direct fallback and yields median speedups close to one. Figure~\ref{fig:supprefresh} displays the one-action query and refresh comparison; the full matrix distinguishes action diversity and fallback from query count.
 
 \begin{figure}[!htbp]\centering
 \includegraphics[width=\linewidth]{../figures/Compilation_Controlled_Query_Refresh.pdf}

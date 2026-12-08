@@ -1,4 +1,4 @@
-\begin{thebibliography}{18}
+\begin{thebibliography}{19}
 \providecommand{\natexlab}[1]{#1}
 
 \bibitem[{Agranovskiy(2026)}]{agranovskiy2026}
@@ -6,6 +6,11 @@ Agranovskiy, M. 2026.
 \newblock {Path Planning with Motion Primitives in Dynamic Environments: SIPP
   on Lattices}.
 \newblock arXiv:2609.31803v1.
+
+\bibitem[{Agranovskiy and Yakovlev(2026)}]{meshsipp2026}
+Agranovskiy, M.; and Yakovlev, K. 2026.
+\newblock {MeshSIPP}: Efficient Lattice Planning in Dynamic Environment.
+\newblock arXiv:2610.09652v1.
 
 \bibitem[{Ali and Yakovlev(2023)}]{ali2023}
 Ali, Z.~A.; and Yakovlev, K. 2023.
