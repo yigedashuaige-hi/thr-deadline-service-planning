@@ -58,15 +58,26 @@ def window_schematic():
     a, b, c = axes
     for ax in axes:
         ax.set_facecolor("white")
-    a.set_title("(a) One issued forecast", loc="left", color=NAVY, fontweight="bold")
+    a.set_title("(a) Deadline–service rescue", loc="left", color=NAVY, fontweight="bold")
     a.set_xlim(0, 10); a.set_ylim(-.4, 3.15); a.axis("off")
-    for j, t in enumerate((0, 10, 20)):
-        y = 2.52 - j*.87
-        a.add_patch(Rectangle((.3, y-.28), 9.2, .64, facecolor="#f7f9f9", edgecolor=LIGHT, lw=.7))
-        a.plot([1.4, 3.2, 5.25, 7.0, 8.35], [y-.04, y+.11, y-.09, y+.08, y-.01], color=GRAY, lw=1.2)
-        a.add_patch(Circle((4.0+j*.65, y+.03), .31+j*.08, color="#e8a89d", alpha=.55))
-        a.text(.52, y+.16, f"{t} s", fontsize=7.5, color=NAVY, weight="bold")
-    a.text(.45, -.27, "Valid-time slices; public forecast", color=GRAY, fontsize=7)
+    a.text(.15, 3.02, "Road open now;", fontsize=7.5, color=NAVY)
+    a.text(.15, 2.69, "closed before arrival", fontsize=7.5, color=NAVY)
+    # A task illustration, not a recorded route or experimental observation.
+    a.plot([.65, 2.6], [1.3, 1.3], color=TEAL, lw=2)
+    a.plot([2.6, 7.3], [1.3, 1.3], color=GRAY, lw=1.5, ls=":")
+    a.plot([7.3, 9.25], [1.3, 1.3], color=TEAL, lw=2)
+    a.add_patch(Rectangle((4.1, .99), 1.7, .62, facecolor="#f1c9c3", edgecolor="none", alpha=.8))
+    a.plot([4.45, 5.45], [1.08, 1.52], color="#bb5149", lw=1.8)
+    a.plot([4.45, 5.45], [1.52, 1.08], color="#bb5149", lw=1.8)
+    a.plot([2.6, 3.65, 6.25, 7.3], [1.3, 2.15, 2.15, 1.3],
+           color=ORANGE, lw=1.8, ls="--")
+    a.text(4.9, 2.34, "Air", ha="center", fontsize=7.5, color=ORANGE, weight="bold")
+    for x in [.65, 2.6, 7.3, 9.25]:
+        a.plot(x, 1.3, "o", ms=4.2, mfc="white", mec=TEAL, mew=1)
+    for x, y, label in [(.65, .45, "Start"), (2.6, .83, "Takeoff"),
+                         (7.3, .83, "Land"), (9.25, .45, "Target")]:
+        a.text(x, y, label, ha="center", fontsize=7, color=NAVY)
+    a.text(.15, -.15, r"Land, then serve before $D$", fontsize=7.5, color=NAVY)
 
     b.set_title("(b) Whole-action requirements", loc="left", color=NAVY, fontweight="bold")
     b.set_xlim(0, 10); b.set_ylim(-.4, 3.15); b.axis("off")

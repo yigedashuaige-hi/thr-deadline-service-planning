@@ -1,33 +1,37 @@
 {
-  "release": "paper1-submission-final-20261208",
+  "release": "paper1-submission-final-20261209",
   "status": "frozen",
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "experimental_code_version": "paper1-final-freeze-20261206-r2",
   "pdfs": {
     "ICAPS_Paper.pdf": {
-      "bytes": 538855,
-      "sha256": "e206e0cc78eba8072dc6733a474647afa17c5ab226cc7f0fc0345e005d1bf430"
+      "bytes": 546485,
+      "sha256": "9699fb85bea38fbd9d6689438c5d278868222a9dad93403a6d974db7e7346dd2"
     },
     "Technical_Supplement.pdf": {
-      "bytes": 1207931,
-      "sha256": "04935c7129b6c6b2209a7a7863d685403032d962c2c2171eeda1f185f9f93cc2"
+      "bytes": 1208594,
+      "sha256": "25b36cafc2426327049a1ac300df40e2b8ca0f73aa66dbf8195ab180fd8585d0"
     }
   },
   "submission_bundle": {
     "file": "ICAPS_Submission.zip",
-    "bytes": 2943938,
-    "sha256": "7790e5a7090a37244e3c9022594bfdc481885a2c8cf68ab2cf919f2039b6b41a"
+    "bytes": 2959639,
+    "sha256": "e510a71c39936b5b40f095dcbd4aab84f95c39c6164777174f6e2dc3144d5293"
   },
-  "manuscript_pages": 8,
-  "supplement_pages": 18,
+  "manuscript_pages": 9,
+  "supplement_pages": 19,
   "compiler_cost_detail": "Technical Supplement Section 3.7",
   "formal_results_unchanged": true,
-  "basis": "paper1-submission-final-20261207-r2",
+  "basis": "paper1-submission-final-20261208",
   "abstract": {
     "file": "Abstract.txt",
     "plain_text_words": 165,
-    "matches_manuscript": true
+    "matches_manuscript": true,
+    "revision": "Minor within-searcher scope clarification; title and all quantitative content unchanged"
   },
   "figure4_all_144_observations_preserved": true,
-  "references": 19
+  "references": 19,
+  "nonreference_pages": 8,
+  "Figure_1_task_schematic": true,
+  "subsequent_changes": "Scientific/data errors, anonymity leaks, format violations or compilation failures only"
 }

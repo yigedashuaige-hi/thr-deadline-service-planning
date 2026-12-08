@@ -6,7 +6,7 @@
 - [ICAPS submission bundle](ICAPS_Submission.zip)
 - [Plain-text abstract](Abstract.txt)
 
-The main paper has 8 pages in total, with non-reference content ending on page 8, and four figures. The supplement contains the complete mathematical arguments, E0/E1 statistical families and results, and the controlled window-compilation workload matrix. Its availability link points to this anonymous artifact.
+The main paper has 9 pages in total, with non-reference content ending on page 8, and four figures. The supplement contains the complete mathematical arguments, E0/E1 statistical families and results, and the controlled window-compilation workload matrix. Its availability link points to this anonymous artifact.
 
 With a standard TeX Live installation including the required AAAI/newtx packages, compile the flattened sources with:
 
@@ -25,3 +25,5 @@ The ICAPS submission bundle contains only the conference paper, its correspondin
 The current display wraps both E0 axis labels and leaves room for method labels. Its point estimates, confidence-interval endpoints, method order and p90 values are unchanged. Supplement Section 9.1 includes the existing cache-hit/expansion rank-association intervals from `associations.csv`. The plot source and rebuild instructions are in `source/analysis/`.
 
 The current local refinement distinguishes cross-searcher integration, matched-input semantic agreement and controlled-query amortization. Figure 4 plots all 144 fixed-input observations at their exact coordinates, with symmetric-log axes and three recorded speedup annotations; `source/analysis/MECHANISM_FIGURE.md` describes its reproducible export. The experimental code version, mathematical arguments and formal results are unchanged.
+
+Figure 1(a) illustrates the rescue task; it is a schematic rather than a measured execution. Panels (b)/(c) retain the departure-window construction. Rebuild instructions are in `source/analysis/WINDOWS_FIGURE.md`. The final experimental narrative distinguishes full-task reasoning, within-searcher Direct/Windows agreement and query amortization. The release is final; subsequent changes are restricted to factual/scientific/data errors, anonymity leaks, format violations or build failures.

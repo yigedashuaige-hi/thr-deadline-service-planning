@@ -15,7 +15,7 @@ family = {"long_ground": "Long G", "short_ground": "Short G", "vertical": "Verti
 with dst.open("w") as f:
     f.write(r"""\begingroup\small
 \begin{longtable}{lrrcclrr}
-\caption{All 30 controlled occupancy-workload cells. Each row summarizes eight public instances reused across workload conditions. Gain is Direct minus Windows stream time in milliseconds, based on three timing repeats per evaluator; positive values favor Windows. $U$ is the number of distinct actions, $R$ marks one forecast replacement, and $F$ marks the forced nextafter fallback arithmetic (otherwise canonical, $C$). Wins count instances whose three-repeat median favors Windows.}\label{tab:compilation-regimes}\\
+\caption{All 30 controlled occupancy-workload cells. Each row summarizes eight public instances reused across workload conditions. Gain is Direct minus Windows stream time in milliseconds, based on three timing repeats per evaluator; positive values favor Windows. $U$ is the number of distinct actions, $R$ marks one forecast replacement, and $F$ marks the forced nextafter fallback arithmetic (otherwise standard binary64, $C$). Wins count instances whose three-repeat median favors Windows.}\label{tab:compilation-regimes}\\
 \toprule Family&$N$&$U$&$R$&Arithmetic&Gain (ms)&Speedup&Wins/8\\\midrule\endfirsthead
 \toprule Family&$N$&$U$&$R$&Arithmetic&Gain (ms)&Speedup&Wins/8\\\midrule\endhead
 """)
