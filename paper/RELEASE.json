@@ -1,35 +1,38 @@
 {
   "release": "v1.0",
   "status": "final",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "scientific_manifest": "../MANIFEST.json",
   "experimental_provenance": "../docs/EXPERIMENT_PROVENANCE.md",
   "pdfs": {
     "ICAPS_Paper.pdf": {
-      "bytes": 539348,
-      "sha256": "da76ec97bb7ea5bb4c282edc7395551e3c1166748a37c340fec48d24e61da657"
+      "bytes": 538557,
+      "sha256": "42b913ada0db16222b74323cb437641b2f484180ee040062335cf03635ae4a9e"
     },
     "Technical_Supplement.pdf": {
-      "bytes": 1209118,
-      "sha256": "b9c40a6bbc412aae63906005852567b6aa48e752420140da1b67a253cdb7d173"
+      "bytes": 1209126,
+      "sha256": "2eb944a9852efa0adcf930e825a0cb3050139b27c6fdcf1fc23cf7f70b6f5b46"
     }
   },
   "submission_bundle": {
     "file": "ICAPS_Submission.zip",
-    "bytes": 2956344,
-    "sha256": "16f2cc00c499205faa0360b2d190ca26501bd337c96125d3f9bce71d65c55866"
+    "bytes": 2954968,
+    "sha256": "a7cd6bd1fe63d526094c8df433ae4684bf1b7b267fd229ff90afed218722caab"
   },
   "manuscript_pages": 8,
   "nonreference_pages": 8,
   "supplement_pages": 19,
-  "references": 19,
+  "references": 17,
   "abstract": {
     "file": "Abstract.txt",
     "plain_text_words": 173,
     "matches_manuscript": true,
-    "revision": "Minor legal-landing and feasible-completion clarifications; title and quantitative results unchanged"
+    "revision": "Minor conditional-landing and optimal-feasible-completion clarifications; quantitative claims unchanged"
   },
   "scientific_code_configs_and_data_unchanged": true,
   "figure4_unchanged": true,
-  "subsequent_changes": "Scientific, data or citation errors, anonymity leaks, format violations or compilation failures only"
+  "subsequent_changes": "Scientific, data or citation errors, anonymity leaks, format violations or compilation failures only",
+  "code_release": "v1.0",
+  "code_commit": "fe2d5d2a6d3f9b39b54570c69fe1b0cd2eee434c",
+  "code_tag_unchanged": true
 }

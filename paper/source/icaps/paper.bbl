@@ -1,4 +1,4 @@
-\begin{thebibliography}{19}
+\begin{thebibliography}{17}
 \providecommand{\natexlab}[1]{#1}
 
 \bibitem[{Agranovskiy(2026)}]{agranovskiy2026}
@@ -17,13 +17,6 @@ Ali, Z.~A.; and Yakovlev, K. 2023.
 \newblock {Safe Interval Path Planning with Kinodynamic Constraints}.
 \newblock In \emph{Proceedings of the AAAI Conference on Artificial
   Intelligence}, volume~37, 12330--12337.
-
-\bibitem[{Caballero et~al.(2026)Caballero, Bejar, Heredia, and
-  Ollero}]{caballero2026}
-Caballero, A.; Bejar, M.; Heredia, G.; and Ollero, A. 2026.
-\newblock {Hybrid motion planning with dynamics awareness for aerial-ground
-  robots in industrial inspection and maintenance}.
-\newblock \emph{Robotics and Autonomous Systems}, 201: 105433.
 
 \bibitem[{Cortez et~al.(2023)Cortez, Ford, Nayak, Narayanan, and
   Kumar}]{cortez2023}
@@ -44,12 +37,6 @@ Fan, D.~D.; Thakker, R.; Bartlett, T.; {Ben Miled}, M.; Kim, L.; Theodorou, E.;
   and {Agha-mohammadi}, A.-a. 2020.
 \newblock {Autonomous Hybrid Ground/Aerial Mobility in Unknown Environments}.
 \newblock arXiv:2009.05631v1.
-
-\bibitem[{Fisac et~al.(2015)Fisac, Chen, Tomlin, and Sastry}]{fisac2015}
-Fisac, J.~F.; Chen, M.; Tomlin, C.~J.; and Sastry, S.~S. 2015.
-\newblock {Reach-Avoid Problems with Time-Varying Dynamics, Targets and
-  Constraints}.
-\newblock In \emph{Hybrid Systems: Computation and Control}, 11--20.
 
 \bibitem[{Gao(2025)}]{gaosupp2025}
 Gao, Y. 2025.
