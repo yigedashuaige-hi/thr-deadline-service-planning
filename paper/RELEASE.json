@@ -1,37 +1,35 @@
 {
-  "release": "paper1-submission-final-20261209",
-  "status": "frozen",
+  "release": "v1.0",
+  "status": "final",
   "date": "2026-12-09",
-  "experimental_code_version": "paper1-final-freeze-20261206-r2",
+  "scientific_manifest": "../MANIFEST.json",
+  "experimental_provenance": "../docs/EXPERIMENT_PROVENANCE.md",
   "pdfs": {
     "ICAPS_Paper.pdf": {
-      "bytes": 546485,
-      "sha256": "9699fb85bea38fbd9d6689438c5d278868222a9dad93403a6d974db7e7346dd2"
+      "bytes": 539348,
+      "sha256": "da76ec97bb7ea5bb4c282edc7395551e3c1166748a37c340fec48d24e61da657"
     },
     "Technical_Supplement.pdf": {
-      "bytes": 1208594,
-      "sha256": "25b36cafc2426327049a1ac300df40e2b8ca0f73aa66dbf8195ab180fd8585d0"
+      "bytes": 1209118,
+      "sha256": "b9c40a6bbc412aae63906005852567b6aa48e752420140da1b67a253cdb7d173"
     }
   },
   "submission_bundle": {
     "file": "ICAPS_Submission.zip",
-    "bytes": 2959639,
-    "sha256": "e510a71c39936b5b40f095dcbd4aab84f95c39c6164777174f6e2dc3144d5293"
+    "bytes": 2956344,
+    "sha256": "16f2cc00c499205faa0360b2d190ca26501bd337c96125d3f9bce71d65c55866"
   },
-  "manuscript_pages": 9,
+  "manuscript_pages": 8,
+  "nonreference_pages": 8,
   "supplement_pages": 19,
-  "compiler_cost_detail": "Technical Supplement Section 3.7",
-  "formal_results_unchanged": true,
-  "basis": "paper1-submission-final-20261208",
+  "references": 19,
   "abstract": {
     "file": "Abstract.txt",
-    "plain_text_words": 165,
+    "plain_text_words": 173,
     "matches_manuscript": true,
-    "revision": "Minor within-searcher scope clarification; title and all quantitative content unchanged"
+    "revision": "Minor legal-landing and feasible-completion clarifications; title and quantitative results unchanged"
   },
-  "figure4_all_144_observations_preserved": true,
-  "references": 19,
-  "nonreference_pages": 8,
-  "Figure_1_task_schematic": true,
-  "subsequent_changes": "Scientific/data errors, anonymity leaks, format violations or compilation failures only"
+  "scientific_code_configs_and_data_unchanged": true,
+  "figure4_unchanged": true,
+  "subsequent_changes": "Scientific, data or citation errors, anonymity leaks, format violations or compilation failures only"
 }

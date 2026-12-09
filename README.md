@@ -2,7 +2,7 @@
 
 **Time-Dependent Hybrid Reachability (THR)** plans deadline-feasible rescue sequences: a legal sequence of Ground/Air motion and transitions, sufficient battery reserve, and stationary delivery service before a mission deadline. Departure-window compilation turns swept forecast-occupancy checks into reusable temporal queries for both THR and an independently implemented time-dependent A* planner.
 
-This repository accompanies **Departure-Window Compilation for Deadline–Service Ground–Air Rescue**. It contains the frozen algorithms, the computation-charged FAST simulator, E0/E1 generators and seeds, recorded outcomes and public observations, and the statistical and visualization tools used to study delivery, modal restoration and computation.
+This repository accompanies **Departure-Window Compilation for Deadline–Service Ground–Air Rescue**. Release **v1.0** contains the planner implementations, the computation-charged FAST simulator, E0/E1 generators and seeds, recorded outcomes and public observations, and the statistical and visualization tools used to study delivery, modal restoration and computation.
 
 [Paper](paper/ICAPS_Paper.pdf) · [Technical supplement](paper/Technical_Supplement.pdf) · [Evidence map](docs/PAPER_MAP.md)
 
@@ -40,7 +40,7 @@ python3 analysis/e0_ground_bound_counts.py
 python3 figures/plot_paper.py --output outputs/figures
 ```
 
-The first command reconstructs all original E0/E1 marginal estimates and paired comparisons, including their registered multiplicity handling, and checks them against the recorded analysis. It also reproduces the existing descriptive p90 bootstrap using the 24 base clusters. It runs no planner. The Ground-bound command reports the recorded nominal/stress mechanism counts. The plot command produces vector PDF/SVG and PNG summary plots directly from released tables. Original publication artwork is in `figures/assets/`; figure sources and table mappings are listed in [docs/PAPER_MAP.md](docs/PAPER_MAP.md).
+The first command reconstructs all original E0/E1 marginal estimates and paired comparisons, including their prespecified multiplicity correction, and checks them against the recorded analysis. It also reproduces the existing descriptive p90 bootstrap using the 24 base clusters. It runs no planner. The Ground-bound command reports the recorded nominal/stress mechanism counts. The plot command produces vector PDF/SVG and PNG summary plots directly from released tables. Original publication artwork is in `figures/assets/`; figure sources and table mappings are listed in [docs/PAPER_MAP.md](docs/PAPER_MAP.md).
 
 | Study | Independent bases | Methods / conditions | Recorded tasks |
 |---|---:|---:|---:|
@@ -66,12 +66,12 @@ A further controlled compilation study reuses eight public instances in **240 pa
 
 All methods, component interventions and terminal categories are retained in the complete tables. The BM-MCTS-style implementation adapts bimodal tree sampling to the shared rescue task; its source and resource settings are supplied alongside the other methods.
 
-## Execute the frozen studies
+## Execute the studies
 
 Each invocation creates a new output directory, and each mission runs in a fresh process with the original method order and budgets. CPU execution is serial; no GPU is needed. Start with the development demo before scheduling the complete studies.
 
 ```bash
-# E0: 480 bases × 9 conditions, including the registered components.
+# E0: 480 bases × 9 conditions, including component comparisons.
 python3 -m experiments.reproduce_e0 --output results/reproductions/e0
 
 # E1 main: 576 bases × 7 methods.
@@ -106,20 +106,20 @@ Extraction streams the archive and recompresses event/public-input payloads as g
 
 | Directory | Contents |
 |---|---|
-| `planners/` | Frozen THR, Forward, BM-MCTS-style, independent temporal A*, and component controls |
+| `planners/` | THR, Forward, BM-MCTS-style, independent temporal A*, and component controls |
 | `hybrid_benchmark/` | Shared contracts, E0 generator, public observation model, FAST backend, metrics and charged execution |
-| `e1_public/` | E1 correlated hazards, issued forecasts, Direct/Windows evaluators and frozen analysis |
+| `e1_public/` | E1 correlated hazards, issued forecasts, Direct/Windows evaluators and analysis |
 | `experiments/` | Portable demo, full-study, fixed-input timing, raw extraction and statistics entry points |
 | `configs/` | Original protocols, complete registries, seeds and method configurations |
 | `data/` | Recorded episode tables, summaries, paired analyses, timing inputs and full raw records |
 | `data/compilation_regimes/` | Controlled query streams, existing-call reuse measurements, cost-model analysis and source figures |
-| `analysis/` | Frozen E0 statistical routines and the existing-data tail analysis |
+| `analysis/` | E0 statistical routines and the existing-data tail analysis |
 | `figures/` | Data-driven plot command and publication SVG/PDF/PNG assets |
 | `tests/` | Original nonphysical correctness and runner tests |
 | `paper/` | Anonymous manuscript, technical supplement and LaTeX source |
-| `results/paper1-thr-v3-adoption-v1/` | Two original analysis helpers at the paths required by frozen regression tests |
+| `results/paper1-thr-v3-adoption-v1/` | Analysis helpers at the paths required by regression tests |
 
-THR is the paper name. Internal identifiers such as `thr_v3` and `THR-Full` retain the exact source/condition mapping; earlier code modules implement inherited components and registered reference conditions. The common 85 planner/backend files in the E0 and E1 snapshots are byte-identical. The release adds execution wrappers around these kernels without changing the scientific algorithms or their parameterization. See [docs/IMPLEMENTATION_MAP.md](docs/IMPLEMENTATION_MAP.md).
+All methods are distributed in **v1.0**, identified by the Git tag and [`VERSION`](VERSION). [`MANIFEST.json`](MANIFEST.json) records the scientific source/configuration trees and module checksums. The [implementation map](docs/IMPLEMENTATION_MAP.md) gives method entry points; [experimental provenance](docs/EXPERIMENT_PROVENANCE.md) preserves the source identities, configuration mappings and earlier code hashes used by the recorded experiments. Code and evidence paths remain compatible with those records.
 
 ## Correctness checks
 

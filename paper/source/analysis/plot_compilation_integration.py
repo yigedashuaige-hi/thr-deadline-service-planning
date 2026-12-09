@@ -59,7 +59,7 @@ def window_schematic():
     for ax in axes:
         ax.set_facecolor("white")
     a.set_title("(a) Deadline–service rescue", loc="left", color=NAVY, fontweight="bold")
-    a.set_xlim(0, 10); a.set_ylim(-.4, 3.15); a.axis("off")
+    a.set_xlim(0, 10); a.set_ylim(-.6, 3.15); a.axis("off")
     a.text(.15, 3.02, "Road open now;", fontsize=7.5, color=NAVY)
     a.text(.15, 2.69, "closed before arrival", fontsize=7.5, color=NAVY)
     # A task illustration, not a recorded route or experimental observation.
@@ -71,13 +71,14 @@ def window_schematic():
     a.plot([4.45, 5.45], [1.52, 1.08], color="#bb5149", lw=1.8)
     a.plot([2.6, 3.65, 6.25, 7.3], [1.3, 2.15, 2.15, 1.3],
            color=ORANGE, lw=1.8, ls="--")
-    a.text(4.9, 2.34, "Air", ha="center", fontsize=7.5, color=ORANGE, weight="bold")
+    a.text(4.9, 2.34, "Air", ha="center", fontsize=8, color="#976018", weight="bold")
     for x in [.65, 2.6, 7.3, 9.25]:
         a.plot(x, 1.3, "o", ms=4.2, mfc="white", mec=TEAL, mew=1)
     for x, y, label in [(.65, .45, "Start"), (2.6, .83, "Takeoff"),
                          (7.3, .83, "Land"), (9.25, .45, "Target")]:
-        a.text(x, y, label, ha="center", fontsize=7, color=NAVY)
-    a.text(.15, -.15, r"Land, then serve before $D$", fontsize=7.5, color=NAVY)
+        a.text(x, y, label, ha="center", fontsize=7.5, color=NAVY)
+    a.text(.15, -.15, r"Land, then serve before $D$", fontsize=8, color=NAVY)
+    a.text(.15, -.52, "Battery ≥ reserve", fontsize=8, color=NAVY)
 
     b.set_title("(b) Whole-action requirements", loc="left", color=NAVY, fontweight="bold")
     b.set_xlim(0, 10); b.set_ylim(-.4, 3.15); b.axis("off")

@@ -17,7 +17,17 @@
 This supplement gives the numerical semantics and proofs, E0/E1 protocols and complete outcomes, recorded task cases, and a query-level analysis of departure-window compilation. Prespecified success comparisons use the E0/E1 populations and multiplicity correction defined below; additional workload analyses describe computational mechanisms.
 \end{abstract}
 \section{Reproducibility and Experimental Protocols}\label{sec:repro}
-Planners, generators, seed registries, recorded E0/E1 outcomes, public-input streams, and compilation-workload evidence are available at \url{https://anonymous.4open.science/r/thr-deadline-service-planning-B900/}. The evaluated code is tagged \path{paper1-final-freeze-20261206-r2}. The repository provides experiment, statistical-analysis and plotting commands. Its implementation map links paper names to source/configuration identifiers: \texttt{thr-v3-admissible-exact-time-v1} (THR), \texttt{v1-r2} (independent TD-A*) and \texttt{paper1-baselines-v1} (Forward/BM-MCTS-style).
+Planners, generators, seed registries, recorded E0/E1 outcomes, public-input streams, and compilation-workload evidence are available at \url{https://anonymous.4open.science/r/thr-deadline-service-planning-B900/}. Release v1.0 includes the planner implementations, benchmark generators, configurations and reproduction commands. The modules below implement the methods used in the paper; \path{docs/EXPERIMENT_PROVENANCE.md} preserves the experimental source identifiers, code hashes and configuration mappings.
+
+\begin{center}
+\begin{tabular}{lll}\toprule
+Method & Implementation module & Release\\\midrule
+THR & \path{planners/thr_v3/planner.py} & v1.0\\
+TD-A* & \path{planners/temporal_astar/search.py} & v1.0\\
+Forward & \path{planners/baselines.py} & v1.0\\
+BM-MCTS-style & \path{planners/bm_mcts.py} & v1.0\\\bottomrule
+\end{tabular}
+\end{center}
 
 E0 contains 480 independently seeded benchmark instances and nine conditions (4,320 runs). Each instance, called a base in the data, fixes layout, hazard, forecast/perception and action/transition streams. The base is the paired analysis unit; repeated decision calls belong to that base. Nominal and stress instances are analyzed separately. E1 uses distinct instance sets for its main, prediction and fixed-input studies (Sections~\ref{sec:e1supp}--\ref{sec:e1mechanisms}). All methods receive the issued public forecast and use the same execution and computation-accounting rules. Planners receive issued forecasts; realized future hazards are used only during execution.
 

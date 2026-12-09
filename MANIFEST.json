@@ -1,0 +1,33 @@
+{
+  "release": "v1.0",
+  "version_file": "VERSION",
+  "scientific_git_trees": {
+    "planners": "3be85def460f28e300df8cabaac3064476126dee",
+    "hybrid_benchmark": "f0f7fc396a7300f23be64d665a98ff6120c054b2",
+    "e1_public": "b416b0f18ce17ae9bacc6082c4d3eaa16b88ce88",
+    "experiments": "8d12cea46114a9b39a8e3d60d1e6b231a25b89eb",
+    "configs": "0f24a0dde4f0e8fad5770d099f988eaca1d5ab4c",
+    "data": "3e30fa84b365471821aa4ce412f940c332f30039",
+    "tests": "320fc08b2ed7b6096f3d90fe65df5b23e6156546",
+    "environment": "3aedddf8b08c45a78e97a1b2d8c8a4a0bb10e982",
+    "analysis": "7035fdfe8b08133ba1effd98e7d0cb30000996df"
+  },
+  "module_and_protocol_sha256": {
+    "planners/thr_v3/planner.py": "78893ed41a5b21e6b06a888fbf1e8de01e747269e56102f12678eda3be92c55b",
+    "planners/temporal_astar/search.py": "c4ca5d4c59916df6e1560637a1ce6f78db5bd8d6ffe1996ba4d3a6cacabc5304",
+    "planners/baselines.py": "1cbda4245dd8c2b6347dd224b829a22e1fbc376367839c2e9f473870df6ea159",
+    "planners/bm_mcts.py": "029f03b4b6f13a7c2df11e707d36ea5fe68d8c1263fdb67605310e6b60e2017d",
+    "configs/e0/freeze.json": "461523456f709eb3f662fff8448ef724ac988e34f3002fd90a7e90ffe09a6638",
+    "configs/e1/freeze.json": "58e2754e08719057a274f02d60152ae53952047fef7584448e00e5607982e792"
+  },
+  "experimental_provenance": "docs/EXPERIMENT_PROVENANCE.md",
+  "paper_manifest": "paper/RELEASE.json",
+  "recorded_runtime": {
+    "os": "Ubuntu 22.04.5",
+    "python": "3.10.12",
+    "numpy": "1.21.5"
+  },
+  "portable_analysis_dependencies": "environment/requirements-lock.txt",
+  "reproduction_entry_points": "README.md",
+  "scientific_code_configs_and_data_unchanged": true
+}
