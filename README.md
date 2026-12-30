@@ -4,7 +4,7 @@ THR (Time-Dependent Hybrid Reachability) plans how a ground–air robot can reac
 
 This repository supplies the **v1.0 scientific software and recorded evidence** for the current manuscript, **Planning Rescue Missions for Ground–Air Robots under Dynamic Hazards and Deadlines**. The accompanying manuscript is prepared for submission to Robotics and Autonomous Systems. The v1.0 tag and its historical ICAPS manuscript remain unchanged. A revision of the manuscript or this documentation is not a new scientific software release.
 
-[Quick Start](QUICKSTART.md) · [Reproduction guide](REPRODUCTION.md) · [Data index](DATA_INDEX.md) · [Implementation map](docs/IMPLEMENTATION_MAP.md) · [Citation](CITATION.cff)
+[Manuscript](paper/ras/Manuscript.pdf) · [Technical Supplement](paper/ras/Technical_Supplement.pdf) · [Quick Start](QUICKSTART.md) · [Reproduction guide](REPRODUCTION.md) · [Data index](DATA_INDEX.md) · [Implementation map](docs/IMPLEMENTATION_MAP.md) · [Citation](CITATION.cff)
 
 ## Choose a starting point
 

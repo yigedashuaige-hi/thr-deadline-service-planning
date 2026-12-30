@@ -39,3 +39,7 @@ The RAS topology study covers 18 independent inputs across three graph families 
 The raw stream has 32 parts, 50,491 logical files, 1,572,797,851 compressed bytes and 69,224,949,906 logical bytes. A selective extraction still scans all parts. Use [data/raw/INDEX.csv](data/raw/INDEX.csv) to choose a case before extraction. No additional raw download is needed to inspect the tabulated outcomes.
 
 [MANIFEST.json](MANIFEST.json) binds the original scientific trees and key implementations. The controlled-study package additionally supplies [SHA256SUMS](data/compilation_regimes/SHA256SUMS) and [RAW_SOURCE_BINDINGS.json](data/compilation_regimes/RAW_SOURCE_BINDINGS.json). The stable archive plan retains these files and adds downloadable-file checksums without rewriting historical evidence.
+
+## Independent RAS topology study
+
+[Complete topology data archive](data/ras-topology/RAS_Supplementary_Data.zip): all 18 inputs, 216 timed calls, 72 separately profiled calls, complete analysis and an independent read-only reconstruction script. This dataset is separate from v1.0 E0/E1 and is not pooled with its results. The archive includes licensing notices and a manifest.
