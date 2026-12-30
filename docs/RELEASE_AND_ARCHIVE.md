@@ -19,6 +19,8 @@ The anonymous v1.0 snapshot was accessible without authentication on 2026-12-30;
 
 Before applying the split, inventory third-party material and confirm the applicable contributor/employer permissions. Record which paths each approved license covers, retain notices and add exclusions. The current branch deliberately supplies neither an effective top-level LICENSE nor a license assertion in `CITATION.cff`.
 
+Reviewable non-effective files: [licensing proposals](licensing-proposals/README.md), [full MIT template](licensing-proposals/MIT_CODE_LICENSE_TEMPLATE.txt), [CC BY 4.0 data scope](licensing-proposals/CC_BY_4_DATA_PROPOSAL.md), and [third-party exclusions](licensing-proposals/THIRD_PARTY_AND_EXCLUSIONS.md).
+
 ## Proposed deposits — approval required
 
 1. **Scientific artifact:** archive the original v1.0 code/configuration/evidence identity with `MANIFEST.json`, `VERSION`, provenance, dependencies, reproduction commands, complete outcome tables and raw records. Supply SHA-256 checksums for the downloadable files. Any accompanying new navigation must explicitly identify itself as later documentation.
