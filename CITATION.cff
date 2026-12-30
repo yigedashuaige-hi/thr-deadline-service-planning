@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: >-
+  Cite the v1.0 scientific software when using its code or recorded evidence.
+  The preferred manuscript citation is an unpublished RAS revision, not a
+  journal publication or the manuscript originally accompanying v1.0.
+title: "THR: Deadline–Service Ground–Air Rescue Planning — scientific software and evidence"
+type: software
+version: "v1.0"
+commit: "fe2d5d2a6d3f9b39b54570c69fe1b0cd2eee434c"
+authors:
+  - family-names: Wang
+    given-names: Hongxin
+  - family-names: Wang
+    given-names: Kaibo
+  - family-names: Liu
+    given-names: Qiaoling
+  - family-names: Shi
+    given-names: Yifan
+preferred-citation:
+  type: unpublished
+  title: "Planning Rescue Missions for Ground–Air Robots under Dynamic Hazards and Deadlines"
+  authors:
+    - family-names: Wang
+      given-names: Hongxin
+    - family-names: Wang
+      given-names: Kaibo
+    - family-names: Liu
+      given-names: Qiaoling
+    - family-names: Shi
+      given-names: Yifan
+  year: 2026
+  notes: "Unpublished manuscript; RAS submission in preparation."

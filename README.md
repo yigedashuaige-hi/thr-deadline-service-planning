@@ -1,59 +1,34 @@
-# THR: Deadline–Service Ground–Air Rescue Planning
+# THR: Rescue Mission Planning for Ground–Air Robots
 
-**Time-Dependent Hybrid Reachability (THR)** plans deadline-feasible rescue sequences: a legal sequence of Ground/Air motion and transitions, sufficient battery reserve, and stationary delivery service before a mission deadline. Departure-window compilation turns swept forecast-occupancy checks into reusable temporal queries for both THR and an independently implemented time-dependent A* planner.
+THR (Time-Dependent Hybrid Reachability) plans how a ground–air robot can reach a rescue site, land if it flies, and finish stationary ground service before a deadline while preserving battery reserve. Dynamic hazards make action feasibility depend on departure time. A departure-window compiler checks each action against an issued hazard forecast and makes the permitted departure times reusable by THR and an independent time-dependent A* search.
 
-This repository accompanies **Departure-Window Compilation for Deadline–Service Ground–Air Rescue**. Release **v1.0** contains the planner implementations, the computation-charged FAST simulator, E0/E1 generators and seeds, recorded outcomes and public observations, and the statistical and visualization tools used to study delivery, modal restoration and computation.
+This repository supplies the **v1.0 scientific software and recorded evidence** for the current manuscript, **Planning Rescue Missions for Ground–Air Robots under Dynamic Hazards and Deadlines**. The RAS manuscript is in preparation; an approved public manuscript link has not yet been added. The v1.0 tag and its historical ICAPS manuscript remain unchanged. A revision of the manuscript or this documentation is not a new scientific software release.
 
-[Paper](paper/ICAPS_Paper.pdf) · [Technical supplement](paper/Technical_Supplement.pdf) · [Evidence map](docs/PAPER_MAP.md)
+[Quick Start](QUICKSTART.md) · [Reproduction guide](REPRODUCTION.md) · [Data index](DATA_INDEX.md) · [Implementation map](docs/IMPLEMENTATION_MAP.md) · [Citation](CITATION.cff)
 
-<p align="center"><img src="figures/assets/Figure2_THR_Architecture.png" width="760" alt="THR planning and feedback architecture"></p>
+## Choose a starting point
 
-## Quick start
+| Goal | Entry |
+|---|---|
+| Check the recorded experiment matrices without running a planner | `python3 -m validation.validate_release` |
+| Reconstruct the original E0/E1 statistics | [Quick Start](QUICKSTART.md#reconstruct-recorded-statistics) |
+| Try one development mission | [Development demo](QUICKSTART.md#run-one-development-mission) |
+| Inspect a recorded rescue execution or hazard forecast | [Raw-record extraction](REPRODUCTION.md#extract-recorded-executions-and-forecasts) |
+| Repeat the full studies or fixed-input timings | [Fresh runs and budgets](REPRODUCTION.md#fresh-runs-and-budgets) |
+| Find the code and configurations behind a method | [Method map](docs/IMPLEMENTATION_MAP.md), [source provenance](docs/EXPERIMENT_PROVENANCE.md) |
 
-Python 3.10.12 runs the FAST planning core with the standard library. For analysis and plotting, install the pinned dependencies in a separate environment:
+Download or clone the scientific artifact and run commands from its root. The existing [anonymous v1.0 snapshot](https://anonymous.4open.science/r/thr-deadline-service-planning-B900/) was checked on 2026-12-30 and currently lists availability through 2027-04-19. A durable author-approved code/data archive is being prepared; no archive DOI has been assigned here.
 
-```bash
-python3 -m venv .venv
-. .venv/bin/activate
-python3 -m pip install -r environment/requirements-lock.txt
-python3 -m experiments.run_missions --demo \
-  --output results/reproductions/demo
-```
+## Evidence at a glance
 
-The demo runs one fixed E1 development scene with THR, printing the delivery outcome, terminal reason, decision count and planning time. Its output directory contains the manifest, public planner observations, complete event stream, fees and execution feedback. The terminal outcome is measured from execution; a forecast witness and completed delivery are distinct results.
-
-Docker provides the same commands in an isolated runtime:
-
-```bash
-docker build -f environment/Dockerfile -t thr-paper1:reproduction .
-bash environment/run.sh -m experiments.run_missions --demo \
-  --output results/reproductions/docker-demo
-```
-
-The release image uses Python 3.10.12 with pinned analysis packages. The recorded studies used Ubuntu 22.04.5 / Python 3.10.12 / NumPy 1.21.5 on an Intel i7-14650HX. `environment/original_dev_container.sh` preserves that original local-image launcher; an already imported original image can also be selected with `THR_IMAGE=ubuntu2204:backup bash environment/run.sh ...`. Control-side computation is charged to mission time, so fresh execution timings and closed-loop outcomes depend on the machine. Recomputing recorded statistics gives the paper's original evidence directly.
-
-## Recompute the paper results
-
-```bash
-python3 -m experiments.reproduce_statistics --output outputs/statistics
-python3 analysis/e0_ground_bound_counts.py
-python3 figures/plot_paper.py --output outputs/figures
-```
-
-The first command reconstructs all original E0/E1 marginal estimates and paired comparisons, including their prespecified multiplicity correction, and checks them against the recorded analysis. It also reproduces the existing descriptive p90 bootstrap using the 24 base clusters. It runs no planner. The Ground-bound command reports the recorded nominal/stress mechanism counts. The plot command produces vector PDF/SVG and PNG summary plots directly from released tables. Original publication artwork is in `figures/assets/`; figure sources and table mappings are listed in [docs/PAPER_MAP.md](docs/PAPER_MAP.md).
-
-| Study | Independent bases | Methods / conditions | Recorded tasks |
+| Study | Independent instances | Conditions per instance | Recorded missions |
 |---|---:|---:|---:|
 | E0 nominal | 192 | 9 | 1,728 |
 | E0 stress | 288 | 9 | 2,592 |
 | E1 main | 576 | 7 | 4,032 |
-| E1 prediction | 96 | 3 × 2 prediction regimes | 576 |
+| E1 prediction | 96 | 3 methods × 2 prediction regimes | 576 |
 
-E0 and E1 main comprise **8,352 missions**; the separate prediction study brings the release to **8,928 missions**. The window mechanism study contains **72 fixed public inputs from 24 additional bases**, **864 timed calls**, and **288 separately profiled calls**. Calls and timing repeats retain their original analysis units.
-
-A further controlled compilation study reuses eight public instances in **240 paired query workloads**. Its retained streams contain **41,568 matching predicate pairs (83,136 calls across both evaluators)** and vary repeated queries, action diversity, forecast refresh and numerical fallback. For the same long Ground action under one forecast, median Direct/Windows speedup is 0.41× at one departure-time query, 3.22× at eight distinct times and 12.17× at thirty-two. These are evaluator workloads, separate from the E0/E1 closed-loop missions. Implementation-based construction, storage and query costs are detailed in Supplement Section 3.7. The full streams, 30-cell matrix, cost-stage measurements, figures and reconstruction scripts are in [`data/compilation_regimes/`](data/compilation_regimes/); its `SHA256SUMS` verifies the curated evidence package.
-
-### Recorded delivery counts
+The release contains **8,928 recorded missions**, plus a fixed-input study with 72 public inputs from 24 other instances, 864 timed calls, and 288 separately profiled calls. A controlled compilation study contains 240 paired query workloads on eight reused instances, with 41,568 matching predicate pairs (83,136 evaluator calls).
 
 | Method | E0 nominal /192 | E0 stress /288 | E1 main /576 |
 |---|---:|---:|---:|
@@ -64,67 +39,34 @@ A further controlled compilation study reuses eight public instances in **240 pa
 | TD-A*-Windows | — | — | 522 |
 | TD-A*-Direct | — | — | 521 |
 
-All methods, component interventions and terminal categories are retained in the complete tables. The BM-MCTS-style implementation adapts bimodal tree sampling to the shared rescue task; its source and resource settings are supplied alongside the other methods.
+THR and TD-A*-Windows have equal E1 delivery totals but different successful instances. BM-MCTS-style adapts bimodal tree sampling to the shared rescue task. Complete method conditions, paired outcomes, uncertainty estimates, execution records and computational costs are indexed in [DATA_INDEX.md](DATA_INDEX.md).
 
-## Execute the studies
+Compilation benefits depend on the cost of constructing windows and how often they are reused. For one long Ground action under one issued forecast, the recorded median Direct/Windows speedup changes from 0.41× at one departure-time query to 3.22× at eight and 12.17× at thirty-two. These are occupancy-query workloads, separate from whole-mission outcomes. Additional RAS topology checks are a separate study; they do not alter the original v1.0 data or these analysis units.
 
-Each invocation creates a new output directory, and each mission runs in a fresh process with the original method order and budgets. CPU execution is serial; no GPU is needed. Start with the development demo before scheduling the complete studies.
+## Runtime and reproducibility
 
-```bash
-# E0: 480 bases × 9 conditions, including component comparisons.
-python3 -m experiments.reproduce_e0 --output results/reproductions/e0
+The planning core uses Python's standard library. The portable analysis environment is pinned in [environment/requirements-lock.txt](environment/requirements-lock.txt); the Docker runtime uses Python 3.10.12. The recorded studies used Ubuntu 22.04.5, Python 3.10.12 and NumPy 1.21.5 on an Intel i7-14650HX. The portable analysis lock uses NumPy 1.26.4. [REPRODUCTION.md](REPRODUCTION.md) explains these environment identities, computation timing, original budgets and fresh-run commands.
 
-# E1 main: 576 bases × 7 methods.
-python3 -m experiments.reproduce_e1 --output results/reproductions/e1
-
-# E1 prediction: 96 bases × 3 methods × 2 issued-prediction regimes.
-python3 -m experiments.run_missions --study e1 --suite degradation \
-  --output results/reproductions/prediction
-
-# Fixed public-input timing: 72 inputs × 4 configurations × 3 repetitions.
-python3 -m experiments.reproduce_timing --output outputs/timing
-```
-
-For targeted execution, use `--base`, `--method` or `--limit` with the mission runner; the complete design is saved before execution. Recorded files stay in `data/`; new missions are written under `results/reproductions/`. Deterministic searches use an expansion cap of 3,000, BM-MCTS-style retains 256 simulations and depth 64, and all methods retain the 5 s decision guard and 64-macro episode ceiling. Full serial studies should be scheduled as CPU batch jobs; the released resource tables provide per-episode computation and memory measurements. The original 4,608 E1 missions consumed 3.43 aggregate fresh-process hours on the recorded host.
-
-## Inspect original execution and public forecasts
-
-`data/raw/` contains a 32-part, approximately 1.5GiB lossless compressed stream covering every recorded mission and the fixed-input study. Install the standard `zstd` command to extract records. A base selector or raw-path prefix keeps the extracted selection small. The base-to-cell mapping is in `data/raw/INDEX.csv`:
-
-```bash
-# The E1/main/0432 forecast-window and LAND-rejection case used in Figure8.
-python3 -m experiments.unpack_raw --e1-base 432 \
-  --output outputs/case-0432
-
-# Complete release: events, manifests, summaries, public inputs and resource records.
-python3 -m experiments.unpack_raw --output outputs/raw-records
-```
-
-Extraction streams the archive and recompresses event/public-input payloads as gzip, avoiding a 69GB uncompressed intermediate. The scientific payloads preserve the original decompressed bytes. Experiment-scheduler authorization tokens are excluded. Public-input pickles retain their original Python classes, so load trusted release pickles with this repository on `PYTHONPATH`. Realized-hazard records are execution evidence; planners receive only the issued public observation/forecast interface.
+Reconstructing statistics reads the recorded outcomes and runs no planner. Fresh mission outcomes can change with hardware because control computation consumes mission time. There is no process memory cap in the original protocol; peak resident memory is recorded.
 
 ## Repository layout
 
-| Directory | Contents |
+| Path | Contents |
 |---|---|
-| `planners/` | THR, Forward, BM-MCTS-style, independent temporal A*, and component controls |
-| `hybrid_benchmark/` | Shared contracts, E0 generator, public observation model, FAST backend, metrics and charged execution |
-| `e1_public/` | E1 correlated hazards, issued forecasts, Direct/Windows evaluators and analysis |
-| `experiments/` | Portable demo, full-study, fixed-input timing, raw extraction and statistics entry points |
-| `configs/` | Original protocols, complete registries, seeds and method configurations |
-| `data/` | Recorded episode tables, summaries, paired analyses, timing inputs and full raw records |
-| `data/compilation_regimes/` | Controlled query streams, existing-call reuse measurements, cost-model analysis and source figures |
-| `analysis/` | E0 statistical routines and the existing-data tail analysis |
-| `figures/` | Data-driven plot command and publication SVG/PDF/PNG assets |
-| `tests/` | Original nonphysical correctness and runner tests |
-| `paper/` | Anonymous manuscript, technical supplement and LaTeX source |
-| `results/paper1-thr-v3-adoption-v1/` | Analysis helpers at the paths required by regression tests |
+| `planners/` | THR, independent temporal A*, Forward, BM-MCTS-style and component controls |
+| `hybrid_benchmark/`, `e1_public/` | Task contracts, generators, forecasts, FAST execution and charged control computation |
+| `experiments/` | Study runners, statistics reconstruction, fixed-input timing and raw extraction |
+| `configs/` | Original protocols, seeds, method settings and complete registries |
+| `data/` | Recorded mission tables, summaries, fixed-input evidence and indexed raw records |
+| `data/compilation_regimes/` | Controlled query streams, complete results and original analysis scripts |
+| `analysis/`, `figures/` | Statistical routines, summary plotting and historical publication assets |
+| `tests/` | Original search, interface, occupancy, statistics and runner checks |
+| `paper/` | Preserved ICAPS manuscript, supplement and source; see [historical-paper guide](paper/README.md) |
 
-All methods are distributed in **v1.0**, identified by the Git tag and [`VERSION`](VERSION). [`MANIFEST.json`](MANIFEST.json) records the scientific source/configuration trees and module checksums. The [implementation map](docs/IMPLEMENTATION_MAP.md) gives method entry points; [experimental provenance](docs/EXPERIMENT_PROVENANCE.md) preserves the source identities, configuration mappings and earlier code hashes used by the recorded experiments. Code and evidence paths remain compatible with those records.
+[VERSION](VERSION), [MANIFEST.json](MANIFEST.json) and [experimental provenance](docs/EXPERIMENT_PROVENANCE.md) identify v1.0, its scientific source trees and the original code/configuration mappings. [docs/PAPER_MAP.md](docs/PAPER_MAP.md) is the historical ICAPS evidence map; its figure numbering is not the RAS figure numbering.
 
-## Correctness checks
+## Citation and reuse
 
-```bash
-bash environment/check.sh
-```
+[CITATION.cff](CITATION.cff) identifies the scientific software as v1.0 and separately records the current unpublished manuscript. It contains no invented journal publication or DOI. Final author confirmation and a stable archive are required before publishing this documentation update.
 
-Allow at least 2 GB free space in the test filesystem for the original runner-storage checks. This runs the 62 original tests included with the E0/E1 snapshots: finite-model search and component properties, public-input separation, occupancy/window agreement, statistical fixtures, charged dispatch, interruption persistence and output protection. The release validation also exercises the fixed development demo, original-statistics reconstruction and data-driven plotting.
+The repository currently has no approved top-level reuse license. A code/data licensing and archive proposal is provided in [docs/RELEASE_AND_ARCHIVE.md](docs/RELEASE_AND_ARCHIVE.md); it does not itself grant a license. Third-party software and publication assets keep their own applicable rights.
