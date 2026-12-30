@@ -6,6 +6,8 @@ message: >-
 title: "THR: Deadline–Service Ground–Air Rescue Planning — scientific software and evidence"
 type: software
 version: "v1.0"
+license: MIT
+repository-code: "https://github.com/yigedashuaige-hi/thr-deadline-service-planning"
 commit: "fe2d5d2a6d3f9b39b54570c69fe1b0cd2eee434c"
 authors:
   - family-names: Wang

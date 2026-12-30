@@ -1,21 +1,6 @@
-DRAFT TEMPLATE ONLY — NOT AN EFFECTIVE LICENSE GRANT
-
-Do not treat this file as the repository LICENSE. The year and copyright
-holder(s), authority to license, and file scope remain for rights-holder
-approval. No author or institution is presumed to own rights by this draft.
-
-Proposed scope after approval: original project software and reproduction
-scripts specifically listed in the approved scope notice. Data, manuscripts,
-publication assets, third-party software/templates and the exclusions in
-THIRD_PARTY_AND_EXCLUSIONS.md do not inherit this proposed license.
-
-Official source: https://opensource.org/license/mit
-
---- BEGIN STANDARD MIT LICENSE TEMPLATE ---
-
 MIT License
 
-Copyright (c) [YEAR(S) TO BE CONFIRMED] [COPYRIGHT HOLDER(S) TO BE CONFIRMED]
+Copyright (c) 2026 Hongxin Wang, Kaibo Wang, Qiaoling Liu and Yifan Shi
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -34,5 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
-
---- END STANDARD MIT LICENSE TEMPLATE ---

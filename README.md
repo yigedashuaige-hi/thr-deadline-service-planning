@@ -2,7 +2,7 @@
 
 THR (Time-Dependent Hybrid Reachability) plans how a ground–air robot can reach a rescue site, land if it flies, and finish stationary ground service before a deadline while preserving battery reserve. Dynamic hazards make action feasibility depend on departure time. A departure-window compiler checks each action against an issued hazard forecast and makes the permitted departure times reusable by THR and an independent time-dependent A* search.
 
-This repository supplies the **v1.0 scientific software and recorded evidence** for the current manuscript, **Planning Rescue Missions for Ground–Air Robots under Dynamic Hazards and Deadlines**. The RAS manuscript is in preparation; an approved public manuscript link has not yet been added. The v1.0 tag and its historical ICAPS manuscript remain unchanged. A revision of the manuscript or this documentation is not a new scientific software release.
+This repository supplies the **v1.0 scientific software and recorded evidence** for the current manuscript, **Planning Rescue Missions for Ground–Air Robots under Dynamic Hazards and Deadlines**. The accompanying manuscript is prepared for submission to Robotics and Autonomous Systems. The v1.0 tag and its historical ICAPS manuscript remain unchanged. A revision of the manuscript or this documentation is not a new scientific software release.
 
 [Quick Start](QUICKSTART.md) · [Reproduction guide](REPRODUCTION.md) · [Data index](DATA_INDEX.md) · [Implementation map](docs/IMPLEMENTATION_MAP.md) · [Citation](CITATION.cff)
 
@@ -17,7 +17,7 @@ This repository supplies the **v1.0 scientific software and recorded evidence** 
 | Repeat the full studies or fixed-input timings | [Fresh runs and budgets](REPRODUCTION.md#fresh-runs-and-budgets) |
 | Find the code and configurations behind a method | [Method map](docs/IMPLEMENTATION_MAP.md), [source provenance](docs/EXPERIMENT_PROVENANCE.md) |
 
-Download or clone the scientific artifact and run commands from its root. The existing [anonymous v1.0 snapshot](https://anonymous.4open.science/r/thr-deadline-service-planning-B900/) was checked on 2026-12-30 and currently lists availability through 2027-04-19. A durable author-approved code/data archive is being prepared; no archive DOI has been assigned here.
+Download or clone the scientific artifact and run commands from its root. The existing [anonymous v1.0 snapshot](https://anonymous.4open.science/r/thr-deadline-service-planning-B900/) was checked on 2026-12-30 and currently lists availability through 2027-04-19. The public GitHub repository provides code, configurations, data indices and reproduction commands. Long-term archive details are recorded in [the archive guide](docs/RELEASE_AND_ARCHIVE.md).
 
 ## Evidence at a glance
 
@@ -67,6 +67,6 @@ Reconstructing statistics reads the recorded outcomes and runs no planner. Fresh
 
 ## Citation and reuse
 
-[CITATION.cff](CITATION.cff) identifies the scientific software as v1.0 and separately records the current unpublished manuscript. It contains no invented journal publication or DOI. Final author confirmation and a stable archive are required before publishing this documentation update.
+[CITATION.cff](CITATION.cff) identifies the scientific software as v1.0 and separately records the current unpublished manuscript. The manuscript is identified as unpublished until a formal publication exists.
 
-The repository currently has no approved top-level reuse license. A code/data licensing and archive proposal is provided in [docs/RELEASE_AND_ARCHIVE.md](docs/RELEASE_AND_ARCHIVE.md); it does not itself grant a license. Third-party software and publication assets keep their own applicable rights.
+Original software uses the [MIT license](LICENSE); original generated experimental data use [CC BY 4.0](DATA_LICENSE.md). [Licensing scope and exclusions](docs/LICENSING.md) preserve third-party terms and distinguish publication artwork from code and data.
