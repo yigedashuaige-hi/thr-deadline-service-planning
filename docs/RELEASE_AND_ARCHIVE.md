@@ -6,4 +6,6 @@ Public repository: https://github.com/yigedashuaige-hi/thr-deadline-service-plan
 
 Original software is MIT; original generated data are CC BY 4.0. See [scope](LICENSING.md). The independent topology study contains all 18 inputs and complete results, separate from E0/E1. Original raw records are supplied in 32 unchanged fragments with their original indices and checksums.
 
-A Zenodo record will be linked here after publication and unauthenticated download verification. A reserved draft identifier is not a published archive.
+The complete original v1.0 evidence is archived at **[https://doi.org/10.5281/zenodo.25796825](https://doi.org/10.5281/zenodo.25796825)** ([Zenodo record](https://zenodo.org/records/25796825)). The published record has 36 files: code and indexed evidence, the independent topology attachment, archive metadata, and all 32 unchanged original raw fragments. All 36 upload checksums were verified; unauthenticated full downloads of six representative files (including first/last raw fragments and both scientific ZIPs) matched their local SHA-256 values on 2027-01-02.
+
+The independent 2027-01-02 MCTS budget study is supplied in [its complete data archive](../data/ras-mcts-budget/RAS_MCTS_Budget_Data.zip) and the RAS Supplement, separately from the published original v1.0 archive. No original tag, source or recorded outcome is replaced.

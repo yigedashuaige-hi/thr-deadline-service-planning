@@ -1,0 +1,2559 @@
+{
+  "analysis": {
+    "primary": [
+      "success_count_by_condition",
+      "per_input_median_decision_latency_then_group_p90",
+      "episode_total_planning_ms"
+    ],
+    "retain": "all budgets, all selected inputs, all outcomes; no outcome-based stopping or tuning",
+    "secondary": [
+      "all_decision_p90",
+      "total_control_computation_ms",
+      "energy_and_deadline_slack_on_joint_success"
+    ],
+    "uncertainty": "paired base-instance bootstrap, 10000 resamples; exploratory subset, no pooled E1 inference"
+  },
+  "budgets": [
+    32,
+    64,
+    128,
+    256,
+    512
+  ],
+  "client_date": "2027-01-02",
+  "conditions": [
+    "MCTS-32",
+    "MCTS-64",
+    "MCTS-128",
+    "MCTS-256",
+    "MCTS-512",
+    "THR-Full",
+    "TD-Astar-Windows"
+  ],
+  "driver_sha256": "6b560ace074c09238abbb70456fa6e12239fc4fb072da48d86353a3a5d313eb1",
+  "entries": [
+    {
+      "category": "C0-dynamic-control",
+      "entry": {
+        "family": "control",
+        "instance_id": "phase9-e1-public-v1/main/0000",
+        "mission_window": 0,
+        "ood_dimension": null,
+        "scale": 1,
+        "seeds": {
+          "action_transition": 600000003,
+          "forecast_perception": 600000002,
+          "hazard": 600000001,
+          "layout": 600000000
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "parallel",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 0,
+      "intensity": "low",
+      "suite": "main"
+    },
+    {
+      "category": "C0-dynamic-control",
+      "entry": {
+        "family": "control",
+        "instance_id": "phase9-e1-public-v1/main/0013",
+        "mission_window": 0,
+        "ood_dimension": null,
+        "scale": 2,
+        "seeds": {
+          "action_transition": 600000055,
+          "forecast_perception": 600000054,
+          "hazard": 600000053,
+          "layout": 600000052
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "parallel",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 13,
+      "intensity": "high",
+      "suite": "main"
+    },
+    {
+      "category": "C0-dynamic-control",
+      "entry": {
+        "family": "control",
+        "instance_id": "phase9-e1-public-v1/main/0033",
+        "mission_window": 1,
+        "ood_dimension": null,
+        "scale": 2,
+        "seeds": {
+          "action_transition": 600000135,
+          "forecast_perception": 600000134,
+          "hazard": 600000133,
+          "layout": 600000132
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "parallel",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 33,
+      "intensity": "low",
+      "suite": "main"
+    },
+    {
+      "category": "C0-dynamic-control",
+      "entry": {
+        "family": "control",
+        "instance_id": "phase9-e1-public-v1/main/0046",
+        "mission_window": 1,
+        "ood_dimension": null,
+        "scale": 3,
+        "seeds": {
+          "action_transition": 600000187,
+          "forecast_perception": 600000186,
+          "hazard": 600000185,
+          "layout": 600000184
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "parallel",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 46,
+      "intensity": "high",
+      "suite": "main"
+    },
+    {
+      "category": "C0-dynamic-control",
+      "entry": {
+        "family": "control",
+        "instance_id": "phase9-e1-public-v1/main/0055",
+        "mission_window": 2,
+        "ood_dimension": null,
+        "scale": 1,
+        "seeds": {
+          "action_transition": 600000223,
+          "forecast_perception": 600000222,
+          "hazard": 600000221,
+          "layout": 600000220
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "parallel",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 55,
+      "intensity": "high",
+      "suite": "main"
+    },
+    {
+      "category": "C0-dynamic-control",
+      "entry": {
+        "family": "control",
+        "instance_id": "phase9-e1-public-v1/main/0066",
+        "mission_window": 2,
+        "ood_dimension": null,
+        "scale": 3,
+        "seeds": {
+          "action_transition": 600000267,
+          "forecast_perception": 600000266,
+          "hazard": 600000265,
+          "layout": 600000264
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "parallel",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 66,
+      "intensity": "low",
+      "suite": "main"
+    },
+    {
+      "category": "C0-dynamic-control",
+      "entry": {
+        "family": "control",
+        "instance_id": "phase9-e1-public-v1/main/0082",
+        "mission_window": 0,
+        "ood_dimension": null,
+        "scale": 2,
+        "seeds": {
+          "action_transition": 600000331,
+          "forecast_perception": 600000330,
+          "hazard": 600000329,
+          "layout": 600000328
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "ladder",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 82,
+      "intensity": "low",
+      "suite": "main"
+    },
+    {
+      "category": "C0-dynamic-control",
+      "entry": {
+        "family": "control",
+        "instance_id": "phase9-e1-public-v1/main/0095",
+        "mission_window": 0,
+        "ood_dimension": null,
+        "scale": 3,
+        "seeds": {
+          "action_transition": 600000383,
+          "forecast_perception": 600000382,
+          "hazard": 600000381,
+          "layout": 600000380
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "ladder",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 95,
+      "intensity": "high",
+      "suite": "main"
+    },
+    {
+      "category": "C0-dynamic-control",
+      "entry": {
+        "family": "control",
+        "instance_id": "phase9-e1-public-v1/main/0100",
+        "mission_window": 1,
+        "ood_dimension": null,
+        "scale": 1,
+        "seeds": {
+          "action_transition": 600000403,
+          "forecast_perception": 600000402,
+          "hazard": 600000401,
+          "layout": 600000400
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "ladder",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 100,
+      "intensity": "high",
+      "suite": "main"
+    },
+    {
+      "category": "C0-dynamic-control",
+      "entry": {
+        "family": "control",
+        "instance_id": "phase9-e1-public-v1/main/0115",
+        "mission_window": 1,
+        "ood_dimension": null,
+        "scale": 3,
+        "seeds": {
+          "action_transition": 600000463,
+          "forecast_perception": 600000462,
+          "hazard": 600000461,
+          "layout": 600000460
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "ladder",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 115,
+      "intensity": "low",
+      "suite": "main"
+    },
+    {
+      "category": "C0-dynamic-control",
+      "entry": {
+        "family": "control",
+        "instance_id": "phase9-e1-public-v1/main/0120",
+        "mission_window": 2,
+        "ood_dimension": null,
+        "scale": 1,
+        "seeds": {
+          "action_transition": 600000483,
+          "forecast_perception": 600000482,
+          "hazard": 600000481,
+          "layout": 600000480
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "ladder",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 120,
+      "intensity": "low",
+      "suite": "main"
+    },
+    {
+      "category": "C0-dynamic-control",
+      "entry": {
+        "family": "control",
+        "instance_id": "phase9-e1-public-v1/main/0133",
+        "mission_window": 2,
+        "ood_dimension": null,
+        "scale": 2,
+        "seeds": {
+          "action_transition": 600000535,
+          "forecast_perception": 600000534,
+          "hazard": 600000533,
+          "layout": 600000532
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "ladder",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 133,
+      "intensity": "high",
+      "suite": "main"
+    },
+    {
+      "category": "C1-correlated-fire",
+      "entry": {
+        "family": "dynamic_multi_route",
+        "instance_id": "phase9-e1-public-v1/main/0153",
+        "mission_window": 0,
+        "ood_dimension": null,
+        "scale": 2,
+        "seeds": {
+          "action_transition": 600000615,
+          "forecast_perception": 600000614,
+          "hazard": 600000613,
+          "layout": 600000612
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "parallel",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 153,
+      "intensity": "low",
+      "suite": "main"
+    },
+    {
+      "category": "C1-correlated-fire",
+      "entry": {
+        "family": "dynamic_multi_route",
+        "instance_id": "phase9-e1-public-v1/main/0166",
+        "mission_window": 0,
+        "ood_dimension": null,
+        "scale": 3,
+        "seeds": {
+          "action_transition": 600000667,
+          "forecast_perception": 600000666,
+          "hazard": 600000665,
+          "layout": 600000664
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "parallel",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 166,
+      "intensity": "high",
+      "suite": "main"
+    },
+    {
+      "category": "C1-correlated-fire",
+      "entry": {
+        "family": "dynamic_multi_route",
+        "instance_id": "phase9-e1-public-v1/main/0175",
+        "mission_window": 1,
+        "ood_dimension": null,
+        "scale": 1,
+        "seeds": {
+          "action_transition": 600000703,
+          "forecast_perception": 600000702,
+          "hazard": 600000701,
+          "layout": 600000700
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "parallel",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 175,
+      "intensity": "high",
+      "suite": "main"
+    },
+    {
+      "category": "C1-correlated-fire",
+      "entry": {
+        "family": "dynamic_multi_route",
+        "instance_id": "phase9-e1-public-v1/main/0186",
+        "mission_window": 1,
+        "ood_dimension": null,
+        "scale": 3,
+        "seeds": {
+          "action_transition": 600000747,
+          "forecast_perception": 600000746,
+          "hazard": 600000745,
+          "layout": 600000744
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "parallel",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 186,
+      "intensity": "low",
+      "suite": "main"
+    },
+    {
+      "category": "C1-correlated-fire",
+      "entry": {
+        "family": "dynamic_multi_route",
+        "instance_id": "phase9-e1-public-v1/main/0195",
+        "mission_window": 2,
+        "ood_dimension": null,
+        "scale": 1,
+        "seeds": {
+          "action_transition": 600000783,
+          "forecast_perception": 600000782,
+          "hazard": 600000781,
+          "layout": 600000780
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "parallel",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 195,
+      "intensity": "low",
+      "suite": "main"
+    },
+    {
+      "category": "C1-correlated-fire",
+      "entry": {
+        "family": "dynamic_multi_route",
+        "instance_id": "phase9-e1-public-v1/main/0204",
+        "mission_window": 2,
+        "ood_dimension": null,
+        "scale": 2,
+        "seeds": {
+          "action_transition": 600000819,
+          "forecast_perception": 600000818,
+          "hazard": 600000817,
+          "layout": 600000816
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "parallel",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 204,
+      "intensity": "high",
+      "suite": "main"
+    },
+    {
+      "category": "C1-correlated-fire",
+      "entry": {
+        "family": "dynamic_multi_route",
+        "instance_id": "phase9-e1-public-v1/main/0220",
+        "mission_window": 0,
+        "ood_dimension": null,
+        "scale": 1,
+        "seeds": {
+          "action_transition": 600000883,
+          "forecast_perception": 600000882,
+          "hazard": 600000881,
+          "layout": 600000880
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "ladder",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 220,
+      "intensity": "high",
+      "suite": "main"
+    },
+    {
+      "category": "C1-correlated-fire",
+      "entry": {
+        "family": "dynamic_multi_route",
+        "instance_id": "phase9-e1-public-v1/main/0235",
+        "mission_window": 0,
+        "ood_dimension": null,
+        "scale": 3,
+        "seeds": {
+          "action_transition": 600000943,
+          "forecast_perception": 600000942,
+          "hazard": 600000941,
+          "layout": 600000940
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "ladder",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 235,
+      "intensity": "low",
+      "suite": "main"
+    },
+    {
+      "category": "C1-correlated-fire",
+      "entry": {
+        "family": "dynamic_multi_route",
+        "instance_id": "phase9-e1-public-v1/main/0240",
+        "mission_window": 1,
+        "ood_dimension": null,
+        "scale": 1,
+        "seeds": {
+          "action_transition": 600000963,
+          "forecast_perception": 600000962,
+          "hazard": 600000961,
+          "layout": 600000960
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "ladder",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 240,
+      "intensity": "low",
+      "suite": "main"
+    },
+    {
+      "category": "C1-correlated-fire",
+      "entry": {
+        "family": "dynamic_multi_route",
+        "instance_id": "phase9-e1-public-v1/main/0253",
+        "mission_window": 1,
+        "ood_dimension": null,
+        "scale": 2,
+        "seeds": {
+          "action_transition": 600001015,
+          "forecast_perception": 600001014,
+          "hazard": 600001013,
+          "layout": 600001012
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "ladder",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 253,
+      "intensity": "high",
+      "suite": "main"
+    },
+    {
+      "category": "C1-correlated-fire",
+      "entry": {
+        "family": "dynamic_multi_route",
+        "instance_id": "phase9-e1-public-v1/main/0273",
+        "mission_window": 2,
+        "ood_dimension": null,
+        "scale": 2,
+        "seeds": {
+          "action_transition": 600001095,
+          "forecast_perception": 600001094,
+          "hazard": 600001093,
+          "layout": 600001092
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "ladder",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 273,
+      "intensity": "low",
+      "suite": "main"
+    },
+    {
+      "category": "C1-correlated-fire",
+      "entry": {
+        "family": "dynamic_multi_route",
+        "instance_id": "phase9-e1-public-v1/main/0286",
+        "mission_window": 2,
+        "ood_dimension": null,
+        "scale": 3,
+        "seeds": {
+          "action_transition": 600001147,
+          "forecast_perception": 600001146,
+          "hazard": 600001145,
+          "layout": 600001144
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "ladder",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 286,
+      "intensity": "high",
+      "suite": "main"
+    },
+    {
+      "category": "C2-road-and-sites",
+      "entry": {
+        "family": "transition_constrained",
+        "instance_id": "phase9-e1-public-v1/main/0295",
+        "mission_window": 0,
+        "ood_dimension": null,
+        "scale": 1,
+        "seeds": {
+          "action_transition": 600001183,
+          "forecast_perception": 600001182,
+          "hazard": 600001181,
+          "layout": 600001180
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "parallel",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 295,
+      "intensity": "high",
+      "suite": "main"
+    },
+    {
+      "category": "C2-road-and-sites",
+      "entry": {
+        "family": "transition_constrained",
+        "instance_id": "phase9-e1-public-v1/main/0306",
+        "mission_window": 0,
+        "ood_dimension": null,
+        "scale": 3,
+        "seeds": {
+          "action_transition": 600001227,
+          "forecast_perception": 600001226,
+          "hazard": 600001225,
+          "layout": 600001224
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "parallel",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 306,
+      "intensity": "low",
+      "suite": "main"
+    },
+    {
+      "category": "C2-road-and-sites",
+      "entry": {
+        "family": "transition_constrained",
+        "instance_id": "phase9-e1-public-v1/main/0315",
+        "mission_window": 1,
+        "ood_dimension": null,
+        "scale": 1,
+        "seeds": {
+          "action_transition": 600001263,
+          "forecast_perception": 600001262,
+          "hazard": 600001261,
+          "layout": 600001260
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "parallel",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 315,
+      "intensity": "low",
+      "suite": "main"
+    },
+    {
+      "category": "C2-road-and-sites",
+      "entry": {
+        "family": "transition_constrained",
+        "instance_id": "phase9-e1-public-v1/main/0324",
+        "mission_window": 1,
+        "ood_dimension": null,
+        "scale": 2,
+        "seeds": {
+          "action_transition": 600001299,
+          "forecast_perception": 600001298,
+          "hazard": 600001297,
+          "layout": 600001296
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "parallel",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 324,
+      "intensity": "high",
+      "suite": "main"
+    },
+    {
+      "category": "C2-road-and-sites",
+      "entry": {
+        "family": "transition_constrained",
+        "instance_id": "phase9-e1-public-v1/main/0344",
+        "mission_window": 2,
+        "ood_dimension": null,
+        "scale": 2,
+        "seeds": {
+          "action_transition": 600001379,
+          "forecast_perception": 600001378,
+          "hazard": 600001377,
+          "layout": 600001376
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "parallel",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 344,
+      "intensity": "low",
+      "suite": "main"
+    },
+    {
+      "category": "C2-road-and-sites",
+      "entry": {
+        "family": "transition_constrained",
+        "instance_id": "phase9-e1-public-v1/main/0357",
+        "mission_window": 2,
+        "ood_dimension": null,
+        "scale": 3,
+        "seeds": {
+          "action_transition": 600001431,
+          "forecast_perception": 600001430,
+          "hazard": 600001429,
+          "layout": 600001428
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "parallel",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 357,
+      "intensity": "high",
+      "suite": "main"
+    },
+    {
+      "category": "C2-road-and-sites",
+      "entry": {
+        "family": "transition_constrained",
+        "instance_id": "phase9-e1-public-v1/main/0360",
+        "mission_window": 0,
+        "ood_dimension": null,
+        "scale": 1,
+        "seeds": {
+          "action_transition": 600001443,
+          "forecast_perception": 600001442,
+          "hazard": 600001441,
+          "layout": 600001440
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "ladder",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 360,
+      "intensity": "low",
+      "suite": "main"
+    },
+    {
+      "category": "C2-road-and-sites",
+      "entry": {
+        "family": "transition_constrained",
+        "instance_id": "phase9-e1-public-v1/main/0373",
+        "mission_window": 0,
+        "ood_dimension": null,
+        "scale": 2,
+        "seeds": {
+          "action_transition": 600001495,
+          "forecast_perception": 600001494,
+          "hazard": 600001493,
+          "layout": 600001492
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "ladder",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 373,
+      "intensity": "high",
+      "suite": "main"
+    },
+    {
+      "category": "C2-road-and-sites",
+      "entry": {
+        "family": "transition_constrained",
+        "instance_id": "phase9-e1-public-v1/main/0393",
+        "mission_window": 1,
+        "ood_dimension": null,
+        "scale": 2,
+        "seeds": {
+          "action_transition": 600001575,
+          "forecast_perception": 600001574,
+          "hazard": 600001573,
+          "layout": 600001572
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "ladder",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 393,
+      "intensity": "low",
+      "suite": "main"
+    },
+    {
+      "category": "C2-road-and-sites",
+      "entry": {
+        "family": "transition_constrained",
+        "instance_id": "phase9-e1-public-v1/main/0406",
+        "mission_window": 1,
+        "ood_dimension": null,
+        "scale": 3,
+        "seeds": {
+          "action_transition": 600001627,
+          "forecast_perception": 600001626,
+          "hazard": 600001625,
+          "layout": 600001624
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "ladder",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 406,
+      "intensity": "high",
+      "suite": "main"
+    },
+    {
+      "category": "C2-road-and-sites",
+      "entry": {
+        "family": "transition_constrained",
+        "instance_id": "phase9-e1-public-v1/main/0415",
+        "mission_window": 2,
+        "ood_dimension": null,
+        "scale": 1,
+        "seeds": {
+          "action_transition": 600001663,
+          "forecast_perception": 600001662,
+          "hazard": 600001661,
+          "layout": 600001660
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "ladder",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 415,
+      "intensity": "high",
+      "suite": "main"
+    },
+    {
+      "category": "C2-road-and-sites",
+      "entry": {
+        "family": "transition_constrained",
+        "instance_id": "phase9-e1-public-v1/main/0426",
+        "mission_window": 2,
+        "ood_dimension": null,
+        "scale": 3,
+        "seeds": {
+          "action_transition": 600001707,
+          "forecast_perception": 600001706,
+          "hazard": 600001705,
+          "layout": 600001704
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "ladder",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 426,
+      "intensity": "low",
+      "suite": "main"
+    },
+    {
+      "category": "C3-compound",
+      "entry": {
+        "family": "cross_modal",
+        "instance_id": "phase9-e1-public-v1/main/0435",
+        "mission_window": 0,
+        "ood_dimension": null,
+        "scale": 1,
+        "seeds": {
+          "action_transition": 600001743,
+          "forecast_perception": 600001742,
+          "hazard": 600001741,
+          "layout": 600001740
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "parallel",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 435,
+      "intensity": "low",
+      "suite": "main"
+    },
+    {
+      "category": "C3-compound",
+      "entry": {
+        "family": "cross_modal",
+        "instance_id": "phase9-e1-public-v1/main/0444",
+        "mission_window": 0,
+        "ood_dimension": null,
+        "scale": 2,
+        "seeds": {
+          "action_transition": 600001779,
+          "forecast_perception": 600001778,
+          "hazard": 600001777,
+          "layout": 600001776
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "parallel",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 444,
+      "intensity": "high",
+      "suite": "main"
+    },
+    {
+      "category": "C3-compound",
+      "entry": {
+        "family": "cross_modal",
+        "instance_id": "phase9-e1-public-v1/main/0464",
+        "mission_window": 1,
+        "ood_dimension": null,
+        "scale": 2,
+        "seeds": {
+          "action_transition": 600001859,
+          "forecast_perception": 600001858,
+          "hazard": 600001857,
+          "layout": 600001856
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "parallel",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 464,
+      "intensity": "low",
+      "suite": "main"
+    },
+    {
+      "category": "C3-compound",
+      "entry": {
+        "family": "cross_modal",
+        "instance_id": "phase9-e1-public-v1/main/0477",
+        "mission_window": 1,
+        "ood_dimension": null,
+        "scale": 3,
+        "seeds": {
+          "action_transition": 600001911,
+          "forecast_perception": 600001910,
+          "hazard": 600001909,
+          "layout": 600001908
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "parallel",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 477,
+      "intensity": "high",
+      "suite": "main"
+    },
+    {
+      "category": "C3-compound",
+      "entry": {
+        "family": "cross_modal",
+        "instance_id": "phase9-e1-public-v1/main/0486",
+        "mission_window": 2,
+        "ood_dimension": null,
+        "scale": 1,
+        "seeds": {
+          "action_transition": 600001947,
+          "forecast_perception": 600001946,
+          "hazard": 600001945,
+          "layout": 600001944
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "parallel",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 486,
+      "intensity": "high",
+      "suite": "main"
+    },
+    {
+      "category": "C3-compound",
+      "entry": {
+        "family": "cross_modal",
+        "instance_id": "phase9-e1-public-v1/main/0497",
+        "mission_window": 2,
+        "ood_dimension": null,
+        "scale": 3,
+        "seeds": {
+          "action_transition": 600001991,
+          "forecast_perception": 600001990,
+          "hazard": 600001989,
+          "layout": 600001988
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "parallel",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 497,
+      "intensity": "low",
+      "suite": "main"
+    },
+    {
+      "category": "C3-compound",
+      "entry": {
+        "family": "cross_modal",
+        "instance_id": "phase9-e1-public-v1/main/0513",
+        "mission_window": 0,
+        "ood_dimension": null,
+        "scale": 2,
+        "seeds": {
+          "action_transition": 600002055,
+          "forecast_perception": 600002054,
+          "hazard": 600002053,
+          "layout": 600002052
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "ladder",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 513,
+      "intensity": "low",
+      "suite": "main"
+    },
+    {
+      "category": "C3-compound",
+      "entry": {
+        "family": "cross_modal",
+        "instance_id": "phase9-e1-public-v1/main/0526",
+        "mission_window": 0,
+        "ood_dimension": null,
+        "scale": 3,
+        "seeds": {
+          "action_transition": 600002107,
+          "forecast_perception": 600002106,
+          "hazard": 600002105,
+          "layout": 600002104
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "ladder",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 526,
+      "intensity": "high",
+      "suite": "main"
+    },
+    {
+      "category": "C3-compound",
+      "entry": {
+        "family": "cross_modal",
+        "instance_id": "phase9-e1-public-v1/main/0535",
+        "mission_window": 1,
+        "ood_dimension": null,
+        "scale": 1,
+        "seeds": {
+          "action_transition": 600002143,
+          "forecast_perception": 600002142,
+          "hazard": 600002141,
+          "layout": 600002140
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "ladder",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 535,
+      "intensity": "high",
+      "suite": "main"
+    },
+    {
+      "category": "C3-compound",
+      "entry": {
+        "family": "cross_modal",
+        "instance_id": "phase9-e1-public-v1/main/0546",
+        "mission_window": 1,
+        "ood_dimension": null,
+        "scale": 3,
+        "seeds": {
+          "action_transition": 600002187,
+          "forecast_perception": 600002186,
+          "hazard": 600002185,
+          "layout": 600002184
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "ladder",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 546,
+      "intensity": "low",
+      "suite": "main"
+    },
+    {
+      "category": "C3-compound",
+      "entry": {
+        "family": "cross_modal",
+        "instance_id": "phase9-e1-public-v1/main/0555",
+        "mission_window": 2,
+        "ood_dimension": null,
+        "scale": 1,
+        "seeds": {
+          "action_transition": 600002223,
+          "forecast_perception": 600002222,
+          "hazard": 600002221,
+          "layout": 600002220
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "ladder",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 555,
+      "intensity": "low",
+      "suite": "main"
+    },
+    {
+      "category": "C3-compound",
+      "entry": {
+        "family": "cross_modal",
+        "instance_id": "phase9-e1-public-v1/main/0564",
+        "mission_window": 2,
+        "ood_dimension": null,
+        "scale": 2,
+        "seeds": {
+          "action_transition": 600002259,
+          "forecast_perception": 600002258,
+          "hazard": 600002257,
+          "layout": 600002256
+        },
+        "split": "held-out-formal-candidate",
+        "topology": "ladder",
+        "version": "dynamic-hybrid-rescue-v2"
+      },
+      "index": 564,
+      "intensity": "high",
+      "suite": "main"
+    }
+  ],
+  "environment": {
+    "affinity": [
+      2
+    ],
+    "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.35",
+    "python": "3.10.12 (main, Mar  3 2026, 11:56:32) [GCC 11.4.0]"
+  },
+  "frozen_before_measurement": true,
+  "jobs": [
+    {
+      "condition": "MCTS-32",
+      "index": 0
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 0
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 0
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 0
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 0
+    },
+    {
+      "condition": "THR-Full",
+      "index": 0
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 0
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 13
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 13
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 13
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 13
+    },
+    {
+      "condition": "THR-Full",
+      "index": 13
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 13
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 13
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 33
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 33
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 33
+    },
+    {
+      "condition": "THR-Full",
+      "index": 33
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 33
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 33
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 33
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 46
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 46
+    },
+    {
+      "condition": "THR-Full",
+      "index": 46
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 46
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 46
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 46
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 46
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 55
+    },
+    {
+      "condition": "THR-Full",
+      "index": 55
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 55
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 55
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 55
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 55
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 55
+    },
+    {
+      "condition": "THR-Full",
+      "index": 66
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 66
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 66
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 66
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 66
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 66
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 66
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 82
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 82
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 82
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 82
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 82
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 82
+    },
+    {
+      "condition": "THR-Full",
+      "index": 82
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 95
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 95
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 95
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 95
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 95
+    },
+    {
+      "condition": "THR-Full",
+      "index": 95
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 95
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 100
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 100
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 100
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 100
+    },
+    {
+      "condition": "THR-Full",
+      "index": 100
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 100
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 100
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 115
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 115
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 115
+    },
+    {
+      "condition": "THR-Full",
+      "index": 115
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 115
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 115
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 115
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 120
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 120
+    },
+    {
+      "condition": "THR-Full",
+      "index": 120
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 120
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 120
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 120
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 120
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 133
+    },
+    {
+      "condition": "THR-Full",
+      "index": 133
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 133
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 133
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 133
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 133
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 133
+    },
+    {
+      "condition": "THR-Full",
+      "index": 153
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 153
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 153
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 153
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 153
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 153
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 153
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 166
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 166
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 166
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 166
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 166
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 166
+    },
+    {
+      "condition": "THR-Full",
+      "index": 166
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 175
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 175
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 175
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 175
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 175
+    },
+    {
+      "condition": "THR-Full",
+      "index": 175
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 175
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 186
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 186
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 186
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 186
+    },
+    {
+      "condition": "THR-Full",
+      "index": 186
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 186
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 186
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 195
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 195
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 195
+    },
+    {
+      "condition": "THR-Full",
+      "index": 195
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 195
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 195
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 195
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 204
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 204
+    },
+    {
+      "condition": "THR-Full",
+      "index": 204
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 204
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 204
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 204
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 204
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 220
+    },
+    {
+      "condition": "THR-Full",
+      "index": 220
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 220
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 220
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 220
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 220
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 220
+    },
+    {
+      "condition": "THR-Full",
+      "index": 235
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 235
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 235
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 235
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 235
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 235
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 235
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 240
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 240
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 240
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 240
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 240
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 240
+    },
+    {
+      "condition": "THR-Full",
+      "index": 240
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 253
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 253
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 253
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 253
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 253
+    },
+    {
+      "condition": "THR-Full",
+      "index": 253
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 253
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 273
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 273
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 273
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 273
+    },
+    {
+      "condition": "THR-Full",
+      "index": 273
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 273
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 273
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 286
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 286
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 286
+    },
+    {
+      "condition": "THR-Full",
+      "index": 286
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 286
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 286
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 286
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 295
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 295
+    },
+    {
+      "condition": "THR-Full",
+      "index": 295
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 295
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 295
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 295
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 295
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 306
+    },
+    {
+      "condition": "THR-Full",
+      "index": 306
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 306
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 306
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 306
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 306
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 306
+    },
+    {
+      "condition": "THR-Full",
+      "index": 315
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 315
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 315
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 315
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 315
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 315
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 315
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 324
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 324
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 324
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 324
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 324
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 324
+    },
+    {
+      "condition": "THR-Full",
+      "index": 324
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 344
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 344
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 344
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 344
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 344
+    },
+    {
+      "condition": "THR-Full",
+      "index": 344
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 344
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 357
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 357
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 357
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 357
+    },
+    {
+      "condition": "THR-Full",
+      "index": 357
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 357
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 357
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 360
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 360
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 360
+    },
+    {
+      "condition": "THR-Full",
+      "index": 360
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 360
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 360
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 360
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 373
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 373
+    },
+    {
+      "condition": "THR-Full",
+      "index": 373
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 373
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 373
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 373
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 373
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 393
+    },
+    {
+      "condition": "THR-Full",
+      "index": 393
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 393
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 393
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 393
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 393
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 393
+    },
+    {
+      "condition": "THR-Full",
+      "index": 406
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 406
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 406
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 406
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 406
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 406
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 406
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 415
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 415
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 415
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 415
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 415
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 415
+    },
+    {
+      "condition": "THR-Full",
+      "index": 415
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 426
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 426
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 426
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 426
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 426
+    },
+    {
+      "condition": "THR-Full",
+      "index": 426
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 426
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 435
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 435
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 435
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 435
+    },
+    {
+      "condition": "THR-Full",
+      "index": 435
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 435
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 435
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 444
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 444
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 444
+    },
+    {
+      "condition": "THR-Full",
+      "index": 444
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 444
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 444
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 444
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 464
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 464
+    },
+    {
+      "condition": "THR-Full",
+      "index": 464
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 464
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 464
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 464
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 464
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 477
+    },
+    {
+      "condition": "THR-Full",
+      "index": 477
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 477
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 477
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 477
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 477
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 477
+    },
+    {
+      "condition": "THR-Full",
+      "index": 486
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 486
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 486
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 486
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 486
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 486
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 486
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 497
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 497
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 497
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 497
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 497
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 497
+    },
+    {
+      "condition": "THR-Full",
+      "index": 497
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 513
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 513
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 513
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 513
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 513
+    },
+    {
+      "condition": "THR-Full",
+      "index": 513
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 513
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 526
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 526
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 526
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 526
+    },
+    {
+      "condition": "THR-Full",
+      "index": 526
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 526
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 526
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 535
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 535
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 535
+    },
+    {
+      "condition": "THR-Full",
+      "index": 535
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 535
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 535
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 535
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 546
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 546
+    },
+    {
+      "condition": "THR-Full",
+      "index": 546
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 546
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 546
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 546
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 546
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 555
+    },
+    {
+      "condition": "THR-Full",
+      "index": 555
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 555
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 555
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 555
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 555
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 555
+    },
+    {
+      "condition": "THR-Full",
+      "index": 564
+    },
+    {
+      "condition": "TD-Astar-Windows",
+      "index": 564
+    },
+    {
+      "condition": "MCTS-32",
+      "index": 564
+    },
+    {
+      "condition": "MCTS-64",
+      "index": 564
+    },
+    {
+      "condition": "MCTS-128",
+      "index": 564
+    },
+    {
+      "condition": "MCTS-256",
+      "index": 564
+    },
+    {
+      "condition": "MCTS-512",
+      "index": 564
+    }
+  ],
+  "macro_cap": 64,
+  "max_depth": 64,
+  "scientific_release": "v1.0",
+  "search_seed": 1729,
+  "selection_rule": "one case per category x topology x deadline x intensity; scale=1+(c+t+d+h)%3; replicate=(c+2t+d+h)%4; no outcomes used",
+  "source": {
+    "e1_public/__init__.py": "6b8009c3e8d417b40b868b084f839823b5dc189bd3d3198c2d35f7caacf80c45",
+    "e1_public/analysis.py": "3145995ffaa40d8fe746e0a4972b4aa3606291e8b6308f619b6739e83c382f12",
+    "e1_public/audit.py": "b54b05e059efadaf313ac3bd9fc0738a911fe25c441053be9fab6bcefa89c44e",
+    "e1_public/design.py": "0c0d2a587345411c952991e0817a5ea977c73f399b9c2e453bfdf077620aec6f",
+    "e1_public/environment.py": "0d2434f18eb80b33ca06123395dc12abcb7092bbc15db2448f6cf593809972fe",
+    "e1_public/materials.py": "ed10b662bf27c94e8da033648fc702c2ad7d8717e0d29c9af90e11a3785bcff2",
+    "e1_public/mechanism.py": "2b8361253329124fdf612983ccc2a8a86115701bb35dfca747137a9a76eb4ec0",
+    "e1_public/methods.py": "c3d403b6c023400330fe7300d61724a7120dd9aa1c8508dbb4ec9190ebf77e95",
+    "e1_public/occupancy.py": "d7cf448672e20cb099f8afcf14bb5e60ba84b50c85646b930373a0b6d25ad56b",
+    "e1_public/pipeline.py": "292bf003bb8120e95f551e7830777172cd74bbf1e0c107b786173933dc4d100d",
+    "e1_public/preflight.py": "d03e23e74ea000d2ba702b4d95cdd18621320146028ed4d06c2f868d98c5d9a4",
+    "e1_public/revalidate.py": "75c94d374232b310532721c3173a0a2a65ab7d80fb62842f897c61c0edcc898e",
+    "e1_public/runner.py": "e6284e6888a5775923623e7e29e0a0f1db5e477a1607b64b5f37ecd2fb35de44",
+    "e1_public/runtime.py": "77a600f511508d09ff0ec58438e7061ed8530db76435233b6bffe610e5f5b3ed",
+    "hybrid_benchmark/__init__.py": "50a39b8db45c7c145f1b59d6734aedbd25efefe7a98192c556556a64ceaded06",
+    "hybrid_benchmark/_runtime/__init__.py": "320adb553c6f76226fd11d040a4db861155d8b626e5ca28ca8534ad2c9bd0baf",
+    "hybrid_benchmark/_runtime/backend.py": "946a196965eb77993480b007556597809b64ae60487cac137755585f7ba9842c",
+    "hybrid_benchmark/_runtime/hazard.py": "57ffa995d857b89d9875c5ed115a8b8eabc2af41cc0f70f0c3a3677ad10ea236",
+    "hybrid_benchmark/_runtime/paired.py": "3a8087649ce23bd3a770b208c33b5bcf14fb1856129229515c039fc8bb994458",
+    "hybrid_benchmark/_runtime/viability_oracle.py": "88c465b86e59ffa6de7f60f64950453e23786a1ede1171dd16a33a4c30c0ab5d",
+    "hybrid_benchmark/benchmark_generator.py": "fb5f75cae25e57a8c27c387bfa94512cb8696f4316cc538e46a78b0d5a71134c",
+    "hybrid_benchmark/benchmark_metrics.py": "6583c7bdd8b3ce15e99e6a8cb4bf4202174918505c722c0da341087e352a109a",
+    "hybrid_benchmark/benchmark_registry.py": "2404b2e9746cb81fffc7c8c6518d0690810da2f0fefad0d85837a258797046ff",
+    "hybrid_benchmark/benchmark_runner.py": "2b6fcee14eed5778698eb1ca0412dca1f1e990449dfd175af644b2f770a1cda1",
+    "hybrid_benchmark/benchmark_sanity.py": "975963ae0c26df66a9e86d664b0820d967c3183fcebd690d54591c9658fb55f9",
+    "hybrid_benchmark/benchmark_structure.py": "3aca51e12f8f602ad364b814aa8b366e0b7d6dbaeffeb3b188d11ca96f6b0271",
+    "hybrid_benchmark/cc_fast.py": "a62cfcdc3c11f1fd6b5eb34300e37beac18b0fc8bf9932a0fc38e5886a9aa839",
+    "hybrid_benchmark/cde_runner.py": "f686e928a2cf604ec7541813ef405a35c65593cb33fe343597dbde6c345954c3",
+    "hybrid_benchmark/cde_sensitivity.py": "2d06a4ca98ac5e88290cf3467a11f2e29ca42f5d18de4a01f7e9be71c97210c3",
+    "hybrid_benchmark/computation_modality.py": "e0bd774200d7615e091f6459c8d70cb3d34d5149d1b39401899e55097a411935",
+    "hybrid_benchmark/contracts.py": "7ecdee52bf18d7b022f70c3523e3ddc4d4342d8c0564ed3b950cc1ea65a739ef",
+    "hybrid_benchmark/development_actions.py": "f46cd590946004b0eb3c864f947ea9bf71f8d1c662fd3f6c11b010f87d71d3c6",
+    "hybrid_benchmark/distribution_audit.py": "a1ea811d143f681c77b5e214709e2a00848f1cfb3e8a4149e491006c9aed9449",
+    "hybrid_benchmark/execution_context.py": "9ab59ff49ef8dbb3d5f4a2db0798bc9257bd3852bdc0c5c266d02fe314bb7e1b",
+    "hybrid_benchmark/forecast.py": "8e668a223f0c8b5caf4f7692c9cf4779aecaeea19a83ac463b4dee8bd35efbd9",
+    "hybrid_benchmark/geometry.py": "4865240132004d78c9f140868e3d90254a5f5b8913a8e0da48379596cb74ded1",
+    "hybrid_benchmark/ground_envelope.py": "c21cf419e55edfe98a70a379015c5b4a540bbd629eaebdc8cc9458647424d803",
+    "hybrid_benchmark/ground_envelope_v2.py": "2433cc9d0f46ee7fd38db47322cdbdf6f9cf782106c6afedcb241c65e8a734e7",
+    "hybrid_benchmark/ground_phases.py": "1ee85e8ff8116a116e90792422af5b556b035d48d6b70e2f2fe5af39fcf6d874",
+    "hybrid_benchmark/ground_phases_v2.py": "1620746479a2538466738d2f47e923327fa813cff65719d1adebd8737add6148",
+    "hybrid_benchmark/logging.py": "4ec7b266fa37323c4163a458f4c0636ef2d413ac52cc8c74371461f7937b365b",
+    "hybrid_benchmark/nominal_ground.py": "b0bd0c72ff2dccc8cceae0b67855ad17a8dfa546cf887975fb6944794b24f683",
+    "hybrid_benchmark/nominal_ground_initial.py": "57623f2edd9dcfff452a6d80ab10fcaf059b1c4d7a8401999e0467344f32cb52",
+    "hybrid_benchmark/phase6_runner.py": "d341f6136fef6e6c83a13dec95125a0e5c960ce019daf06d14591a47c35203d5",
+    "hybrid_benchmark/phase6_statistics.py": "f1be792e852642b577efbdc2fc4062acebc98b97ce751fe18b41e45509b4d869",
+    "hybrid_benchmark/phase7_6_power.py": "e3494199c78264f83a0c4e5ad63a935c8ace62036e6646294671866aca6e0665",
+    "hybrid_benchmark/phase7_6_runner.py": "49a417f7fff90a0938b6437e40ba77b0e1de3175038738abb6b9ae1908b99ad1",
+    "hybrid_benchmark/phase7_6_sets.py": "145e286b41d4db49afb84b968584fea907a056e248e351c7cdf2334bd3bedfc7",
+    "hybrid_benchmark/phase7_6_statistics.py": "a1646b19d9a874909562df863d72f2bed0377508d85501673f6e098bd5638d13",
+    "hybrid_benchmark/phase7_7_certificates.py": "5bb1182d3256f1f3ab9da90f921d8c37fc226e66e309fb114e09fa5813142f93",
+    "hybrid_benchmark/phase7_7_report.py": "c29cc9d6ea417eebddafbd7bd77a7b0e8dc3a86c20b92408ecda755d9b9cfe9d",
+    "hybrid_benchmark/phase7_7_runner.py": "bfaac7f51d5146001ff80d65931535cec31c21ac2c3b81da51ac4da201e8d99b",
+    "hybrid_benchmark/phase7_7_sets.py": "8ad096c00da787b44863b7cbe91c880d9bb4b5e9e73d798abcf7dd3c68d152fc",
+    "hybrid_benchmark/phase7_7_statistics.py": "ad64ad4388e709b09c55c2434f2d68520a08024429ae598d8481b664cb38e0f3",
+    "hybrid_benchmark/phase7_mechanisms.py": "383d8e2aca37a5ce2b072eccb49a01829e8ce7c8945c3c37ed86c0e116de235c",
+    "hybrid_benchmark/phase7_profiling.py": "afd65acc92bc451ad643f576191f77b1856bf23e30eb0040a9db2ac21795251f",
+    "hybrid_benchmark/phase7_runner.py": "14347d5704c4d48dacd96bdcab2847f6200d34a537042ed049bff1192f5b5e0d",
+    "hybrid_benchmark/phase7_sets.py": "d39a4de26ec2358fcc9bd2e5cd1651a50ff9fce3d80d9108b76a04e54a11ab60",
+    "hybrid_benchmark/phase7_statistics.py": "55561f86803fe379d842342368808260d4b46d93f3d93f4dad3b919658c79098",
+    "hybrid_benchmark/phase8b_codex3_audit.py": "811130f9a6962be79242c0fdda4c92374cf8fa3e33f205ae56c9858597d2fe38",
+    "hybrid_benchmark/phase8b_codex3_materials.py": "4844cd6e9f04ad84cb4ce4ce3dfe3595298ab5e34b9c353eda330c059a37f28c",
+    "hybrid_benchmark/phase8b_codex3_report.py": "9df1eaa9f2de5f6c5bfcd97b8baf98a3f93c28649951e6da960cd961286730f4",
+    "hybrid_benchmark/phase8b_codex3_resources.py": "279a904db57e408019b6f01db29298ce051528ccdb3d89b86f1c7e74d8f9bfa3",
+    "hybrid_benchmark/phase8b_evidence.py": "abe1fcac8efbae506b6c489a8dce658b14be469f8783bf12ebf4664d91c26083",
+    "hybrid_benchmark/phase8b_figures.py": "6c3197e143452014604cb06f27082422047e71a71b0c5f6ff6fe6ac1b249e9d4",
+    "hybrid_benchmark/phase8c_cc_fast.py": "72b50b2549e360d327b1039be6df5427a8f7e3ea098bbe292841565215c3fb13",
+    "hybrid_benchmark/phase8c_runner.py": "618ee212d5e263e61b7b135c088b24bd19d54c292c9c3e943ed24b0893eb184a",
+    "hybrid_benchmark/phase8c_statistics.py": "8554f5dd5199a866f8ea5e48a047d496b455ad43d273e4411a3a3004bd35a1ca",
+    "hybrid_benchmark/phase8c_study.py": "4da1adeba3cf0019f6a15085721f08493979223c6572799728d0beedda44d53e",
+    "hybrid_benchmark/planning_budget.py": "f942676a10a556b7806693845f53ce3de69e5152df7c6c331ebb64ee93065653",
+    "hybrid_benchmark/randomness.py": "8479145a9486b205c1b8b5c47bbbbcdfa1172a7fa70a09717a6e10b9a6543104",
+    "hybrid_benchmark/runner.py": "ae7b661833819fa7a513f32213b5419e5b26c3c51f89586f9ca1f2bc7031482b",
+    "hybrid_benchmark/scenario.py": "85267f459d94dd256bbce186ea5c08b56bcdd7fdbee1e7a12843d9d5014b7bae",
+    "hybrid_benchmark/stochastic_viability.py": "3a168b51e05493c287a32483a21af5498c3810425ffc83f963da14085e5cd11e",
+    "hybrid_benchmark/temporal_cc_fast.py": "642c28c6f60e67ad99d6ea7f24753ed71d6549f8c188aaef8fbee7806f216046",
+    "hybrid_benchmark/temporal_runner.py": "6e5af39e7d0c0db1cd2f2652119926f4a056d17cc3b89513f6bfef297c70c08f",
+    "hybrid_benchmark/temporal_study.py": "11de8ca77cfa6de5c98702d5412ff2547871b222c498557622673b97f967830c",
+    "hybrid_benchmark/thr_acceleration_diagnostics.py": "d21796135db416c5a4a12db8238d83485728b93e99401b6040cee7f2c65812ca",
+    "hybrid_benchmark/thr_runner.py": "521870c3cec1213402887fd3e8d6d1e886856aa89a6412d0df65b40069e13aec",
+    "hybrid_benchmark/thr_scenarios.py": "60e2988e2b7cde7a621d77cd2f7e120528af875ffba3662965d2a2824d7188a6",
+    "hybrid_benchmark/thr_v3_cc_fast.py": "14ac0b61c8712048a31cde5354ebf746432a248cb673e7b2446dd84a9f4b4e90",
+    "hybrid_benchmark/thr_v3_runner.py": "a5b875bc795b3446b32c3464ee199346c69087387aa7db09d7922f5cdefbdd53",
+    "hybrid_benchmark/thr_v3_study.py": "27bf3af5b3e99d88004ac1978ca6adaf0413346d4db1a4039511c8d0d85dc085",
+    "planners/__init__.py": "c07cba0c45e6d62c0a2a625dc8024a26a7a61342dd5ef0fba8e3549f0aa4a017",
+    "planners/baseline_common.py": "1ecbbe6f454b2edaa84f5bfb5c95bd7e1dd79902d4aad6223670b3f7dfac6593",
+    "planners/baselines.py": "1cbda4245dd8c2b6347dd224b829a22e1fbc376367839c2e9f473870df6ea159",
+    "planners/bm_mcts.py": "029f03b4b6f13a7c2df11e707d36ea5fe68d8c1263fdb67605310e6b60e2017d",
+    "planners/state_augmented_astar.py": "4e7a7819b6e39fb911476885c1ee47700f30baaaa5f05c93bbb8d921cc62fdb2",
+    "planners/temporal_astar/__init__.py": "915158640a04b762aa228e68a2be74dcefa3885a59d3cfb3fa59c064a815c66e",
+    "planners/temporal_astar/search.py": "c4ca5d4c59916df6e1560637a1ce6f78db5bd8d6ffe1996ba4d3a6cacabc5304",
+    "planners/thr/__init__.py": "71292bdac9349efdc6d42ddec2509528cc5ac448d0398f94b59136a573ce8ef4",
+    "planners/thr/graph.py": "ebeeb87602ccb0c68e376da2044029d7baee8964a86a4dbf69bc4387815e8838",
+    "planners/thr/model.py": "b802729eb7583fced2e3c3921c7ea4a99712d16aa700fba39d5bc15d422ff20f",
+    "planners/thr/model_hf_unknown_fallback_v1.py": "7cc11ea6b38385d231c9d37e04cd5768584346ef726fd2313296e93491455f71",
+    "planners/thr/planner.py": "c432e51aa2701a6b0bb4fc70fc2b97aebd24e8ab25f10f17281ef7aaae9bed96",
+    "planners/thr_v2/__init__.py": "eb6a612d7a4b00307f863be9d7a3a8cc881052ac0abc08a89c8486ae7b8afed1",
+    "planners/thr_v2/adapter.py": "53f4a7343f527072ca3bf073d16d34425ccaad960fd33fdbe394f815f99cb5af",
+    "planners/thr_v2/planner.py": "1be85c40fdd1efe1aaf9a35b4e535963df1fbe2caa1b6d3618753e47ad99aba5",
+    "planners/thr_v2/windows.py": "a60acc24163ac4b5b48855a9e9681353514ac76012ddd0c87b49c8c1e8bcbb79",
+    "planners/thr_v3/__init__.py": "acbb927ef3d07aa1e606c23e0ab4b89579159c1a90b339f2562395600d335e32",
+    "planners/thr_v3/adapter.py": "feca1e263329e46ec379a6832ddcafcf99d7e8a79419719ba7367d88ee07bb20",
+    "planners/thr_v3/planner.py": "78893ed41a5b21e6b06a888fbf1e8de01e747269e56102f12678eda3be92c55b",
+    "planners/thr_v3_ablation/__init__.py": "bdd8c264846e9ea4e8935ef62890597298f0e1a719eae8088a2bb651fd0c5ee2",
+    "planners/thr_v3_ablation/planner.py": "d90db516b691a382d36df077499d43d178357b0be1f70e2ebde826dd23d6b6c2"
+  },
+  "study": "Independent MCTS budget sensitivity",
+  "wall_guard_s": 5
+}

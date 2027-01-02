@@ -4,7 +4,7 @@ THR (Time-Dependent Hybrid Reachability) plans how a ground–air robot can reac
 
 This repository supplies the **v1.0 scientific software and recorded evidence** for the current manuscript, **Planning Rescue Missions for Ground–Air Robots under Dynamic Hazards and Deadlines**. The accompanying manuscript is prepared for submission to Robotics and Autonomous Systems. The v1.0 tag and its historical ICAPS manuscript remain unchanged. A revision of the manuscript or this documentation is not a new scientific software release.
 
-[Manuscript](paper/ras/Manuscript.pdf) · [Technical Supplement](paper/ras/Technical_Supplement.pdf) · [Quick Start](QUICKSTART.md) · [Reproduction guide](REPRODUCTION.md) · [Data index](DATA_INDEX.md) · [Implementation map](docs/IMPLEMENTATION_MAP.md) · [Citation](CITATION.cff)
+[Manuscript](paper/ras/Manuscript.pdf) · [Technical Supplement](paper/ras/Technical_Supplement.pdf) · [Quick Start](QUICKSTART.md) · [Reproduction guide](REPRODUCTION.md) · [Data index](DATA_INDEX.md) · [Implementation map](docs/IMPLEMENTATION_MAP.md) · [Citation](CITATION.cff) · [Archived evidence (DOI)](https://doi.org/10.5281/zenodo.25796825)
 
 ## Choose a starting point
 
@@ -41,7 +41,9 @@ The release contains **8,928 recorded missions**, plus a fixed-input study with 
 
 THR and TD-A*-Windows have equal E1 delivery totals but different successful instances. BM-MCTS-style adapts bimodal tree sampling to the shared rescue task. Complete method conditions, paired outcomes, uncertainty estimates, execution records and computational costs are indexed in [DATA_INDEX.md](DATA_INDEX.md).
 
-Compilation benefits depend on the cost of constructing windows and how often they are reused. For one long Ground action under one issued forecast, the recorded median Direct/Windows speedup changes from 0.41× at one departure-time query to 3.22× at eight and 12.17× at thirty-two. These are occupancy-query workloads, separate from whole-mission outcomes. Additional RAS topology checks are a separate study; they do not alter the original v1.0 data or these analysis units.
+Compilation benefits depend on the cost of constructing windows and how often they are reused. For one long Ground action under one issued forecast, the recorded median Direct/Windows speedup changes from 0.41× at one departure-time query to 3.22× at eight and 12.17× at thirty-two. These are occupancy-query workloads, separate from whole-mission outcomes. A forecast refresh halfway through eight queries reduces the corresponding speedup to 1.51×. The useful budget is same-action reuse within a decision cache lifetime; each new decision starts a fresh cache. Additional RAS topology checks and MCTS budget measurements are separate studies; they do not alter the original v1.0 data or these analysis units.
+
+An independent 48-input MCTS budget study retains all five simulation counts (32/64/128/256/512), completing 45/42/45/42/44 missions respectively; THR completes 43 and TD-A*-Windows 45. All paired completion-difference intervals against THR span zero. At 32 simulations the pooled decision p90 is 662 ms, versus 176 ms for THR and 188 ms for TD-A*-Windows. Thus lower budgets narrow the original fixed-256 latency gap, without a monotonic completion gain. [Complete data, frozen protocol and reconstruction](data/ras-mcts-budget/README.md).
 
 ## Runtime and reproducibility
 

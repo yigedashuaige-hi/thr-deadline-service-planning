@@ -30,16 +30,20 @@ The E1 case records an actual LAND actuator rejection. Its issued forecast and p
 
 ## Manuscripts and later evidence
 
-`paper/` and [docs/PAPER_MAP.md](docs/PAPER_MAP.md) preserve the ICAPS submission and its own figure numbering. The current RAS manuscript is **Planning Rescue Missions for Ground–Air Robots under Dynamic Hazards and Deadlines**; its approved public PDF and final figure map have not yet been published here.
+`paper/` and [docs/PAPER_MAP.md](docs/PAPER_MAP.md) preserve the ICAPS submission and its own figure numbering. The current RAS manuscript is **Planning Rescue Missions for Ground–Air Robots under Dynamic Hazards and Deadlines**; its [public manuscript](paper/ras/Manuscript.pdf) and [Technical Supplement](paper/ras/Technical_Supplement.pdf) are available in this repository.
 
-The RAS topology study covers 18 independent inputs across three graph families and 25/49/100 vertices. All outcomes belong to a separate, complete supplemental attachment. It measures planning calls rather than executed delivery and does not establish a new universal speedup. The author-approved archive will link that study's protocol, full input/result matrix and source hashes separately from v1.0.
+The RAS topology study covers 18 independent inputs across three graph families and 25/49/100 vertices. All outcomes belong to a separate, complete supplemental attachment. It measures planning calls rather than executed delivery and does not establish a new universal speedup. The complete attachment below includes that study's protocol, full input/result matrix and source hashes separately from v1.0.
 
 ## Raw data size and integrity
 
 The raw stream has 32 parts, 50,491 logical files, 1,572,797,851 compressed bytes and 69,224,949,906 logical bytes. A selective extraction still scans all parts. Use [data/raw/INDEX.csv](data/raw/INDEX.csv) to choose a case before extraction. No additional raw download is needed to inspect the tabulated outcomes.
 
-[MANIFEST.json](MANIFEST.json) binds the original scientific trees and key implementations. The controlled-study package additionally supplies [SHA256SUMS](data/compilation_regimes/SHA256SUMS) and [RAW_SOURCE_BINDINGS.json](data/compilation_regimes/RAW_SOURCE_BINDINGS.json). The stable archive plan retains these files and adds downloadable-file checksums without rewriting historical evidence.
+[MANIFEST.json](MANIFEST.json) binds the original scientific trees and key implementations. The controlled-study package additionally supplies [SHA256SUMS](data/compilation_regimes/SHA256SUMS) and [RAW_SOURCE_BINDINGS.json](data/compilation_regimes/RAW_SOURCE_BINDINGS.json). The [published Zenodo archive](https://doi.org/10.5281/zenodo.25796825) retains these files with downloadable-file checksums without rewriting historical evidence.
 
 ## Independent RAS topology study
 
 [Complete topology data archive](data/ras-topology/RAS_Supplementary_Data.zip): all 18 inputs, 216 timed calls, 72 separately profiled calls, complete analysis and an independent read-only reconstruction script. This dataset is separate from v1.0 E0/E1 and is not pooled with its results. The archive includes licensing notices and a manifest.
+
+## Independent RAS MCTS budget study
+
+[Complete study guide](data/ras-mcts-budget/README.md) · [Full data and source ZIP](data/ras-mcts-budget/RAS_MCTS_Budget_Data.zip) · [All-condition summary](data/ras-mcts-budget/analysis/summary.csv) · [All 336 episode outcomes](data/ras-mcts-budget/analysis/episodes.csv). The 48 inputs are metadata-selected reused E1 instances, with seven conditions each. All budgets, failures, source bindings, actual simulation counts and raw logs are included. The independent archive also contains a read-only reconstruction of existing E1 joint-success resource comparisons. Neither study is pooled with the original E0/E1 totals.

@@ -86,3 +86,11 @@ This runs the 62 original checks supplied with the E0/E1 snapshots, covering fin
 ## Scientific identity
 
 The scientific release is **v1.0**, Git commit `fe2d5d2a6d3f9b39b54570c69fe1b0cd2eee434c`. [MANIFEST.json](MANIFEST.json) records source-tree identities and key module/protocol SHA-256 values. [docs/EXPERIMENT_PROVENANCE.md](docs/EXPERIMENT_PROVENANCE.md) maps earlier experimental implementation identifiers to their actual files. Documentation and manuscript updates do not retag v1.0 or rewrite recorded data.
+
+## Independent MCTS budget evidence
+
+Download and extract [RAS_MCTS_Budget_Data.zip](data/ras-mcts-budget/RAS_MCTS_Budget_Data.zip), then follow `RAS_MCTS_Budget_Data/results/ras-mcts-budget-20270102/README.md`. Read-only analysis runs no planner. The complete archive includes the unchanged frozen planning/runtime sources, all 336 formal episodes, the excluded launch check, both latency definitions, paired uncertainty and all joint-success resource summaries. The protocol and fresh-run instructions keep this exploratory subset separate from original E0/E1.
+
+## Long-term evidence archive
+
+[Zenodo DOI](https://doi.org/10.5281/zenodo.25796825) supplies the complete original v1.0 code/indexed evidence, topology attachment and all 32 raw fragments. See [archive contents and integrity checks](docs/RELEASE_AND_ARCHIVE.md).

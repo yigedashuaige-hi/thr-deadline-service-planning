@@ -4,3 +4,6 @@ outputs/
 .venv/
 *.egg-info/
 results/reproductions/
+
+# Complete independent measured outputs are distributed in data/ras-mcts-budget/.
+results/ras-mcts-budget-20270102/

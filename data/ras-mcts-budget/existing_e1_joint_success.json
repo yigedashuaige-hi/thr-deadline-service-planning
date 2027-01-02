@@ -1,0 +1,28 @@
+{
+  "source": "data/e1/episodes.csv",
+  "source_sha256": "4516cac789ec405fcf779c758a6fb359829c3121c74d129712db35af7cef342f",
+  "scope": "original E1 main, paired joint-success descriptive medians; no new E1 runs",
+  "comparisons": [
+    {
+      "comparator": "Forward",
+      "joint_success_n": 249,
+      "median_THR_minus_comparator_energy_j": -3.5495903030978297,
+      "median_THR_minus_comparator_slack_s": 0.23685763199999954,
+      "median_THR_minus_comparator_planning_ms": -148.37530900000002
+    },
+    {
+      "comparator": "BM-MCTS-style",
+      "joint_success_n": 480,
+      "median_THR_minus_comparator_energy_j": -60.16502926321755,
+      "median_THR_minus_comparator_slack_s": 1.0844093085000015,
+      "median_THR_minus_comparator_planning_ms": -1801.0179925000002
+    },
+    {
+      "comparator": "TD-Astar-Windows",
+      "joint_success_n": 496,
+      "median_THR_minus_comparator_energy_j": 0.022934211936444626,
+      "median_THR_minus_comparator_slack_s": 0.0013802965000007106,
+      "median_THR_minus_comparator_planning_ms": 0.1824095000000483
+    }
+  ]
+}
